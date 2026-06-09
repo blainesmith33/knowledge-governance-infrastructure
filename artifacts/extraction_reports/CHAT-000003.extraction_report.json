@@ -1,0 +1,171 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000003",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000003",
+  "manifest_id": "MANIFEST-CHAT-000003",
+  "raw_chat_filename": "CHAT-000003.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "Policy-Governed AI Infrastructure Synthesis & Verification Engine",
+      "description": "An AI-assisted platform that converts high-level cloud infrastructure intent into validated, policy-constrained, auditable Infrastructure-as-Code artifacts with approval gates.",
+      "evidence_excerpt": "Policy-Governed AI Infrastructure Synthesis & Verification Engine",
+      "confidence": "HIGH",
+      "notes": "This is the named project abstract generated in the raw evidence."
+    },
+    {
+      "label": "Verified Infrastructure Synthesis",
+      "description": "A fundable framing that distinguishes the idea from commodity AI Terraform generation by emphasizing governance, verification, reproducibility, and reviewability.",
+      "evidence_excerpt": "The grantable core: Verified Infrastructure Synthesis",
+      "confidence": "HIGH",
+      "notes": "This appears to be the primary grantable project concept behind the proposed system."
+    },
+    {
+      "label": "Phase 1 secure IaC MVP",
+      "description": "A concrete MVP scope covering an intent spec schema, Spec-to-Terraform compiler, verification harness, approval workflow, and secure reference blueprints.",
+      "evidence_excerpt": "A strong “Phase 1” MVP",
+      "confidence": "HIGH",
+      "notes": "The raw evidence presents this as a realistic 3-6 month equivalent scope."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Policy-locked generation",
+      "description": "Infrastructure generation should treat organizational and security constraints as first-class inputs.",
+      "evidence_excerpt": "Policy-locked generation: org/security constraints are first-class",
+      "confidence": "HIGH",
+      "notes": "Examples include network boundaries, encryption, IAM least privilege, tagging, region allowlists, and logging baselines."
+    },
+    {
+      "label": "Deterministic and auditable outputs",
+      "description": "The same inputs should produce the same plan, with every output bound to inputs, policies, tool versions, and provider versions.",
+      "evidence_excerpt": "same inputs → same plan",
+      "confidence": "HIGH",
+      "notes": "This aligns strongly with KGI continuity and traceability principles."
+    },
+    {
+      "label": "Machine-verifiable correctness",
+      "description": "Generated IaC should pass validation, planning, static security tooling, policy checks, and produce a compliance report.",
+      "evidence_excerpt": "Machine-verifiable correctness",
+      "confidence": "HIGH",
+      "notes": "The evidence names terraform validate, terraform plan, OPA/Conftest, tfsec/checkov, and custom rules."
+    },
+    {
+      "label": "Human approval gates",
+      "description": "The system should emit plans and diffs but must not apply infrastructure without explicit approval.",
+      "evidence_excerpt": "nothing applies without explicit approval",
+      "confidence": "HIGH",
+      "notes": "This preserves authoritative separation between advisory AI output and deployment decisions."
+    },
+    {
+      "label": "Closed-loop refinement",
+      "description": "When validation fails, the system repairs generated code and reruns checks until a defined stop state is reached.",
+      "evidence_excerpt": "if validation fails, the system repairs the code",
+      "confidence": "HIGH",
+      "notes": "The evidence states this as a differentiator from simple code generation."
+    },
+    {
+      "label": "AI-generated IaC as commodity risk",
+      "description": "The evidence warns that pitching the system as only AI-written Terraform is weak because major platforms already provide similar generation features.",
+      "evidence_excerpt": "Don’t pitch it as “AI writes Terraform.”",
+      "confidence": "HIGH",
+      "notes": "This informs positioning and project boundary decisions."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Grant-style project abstract",
+      "description": "A proposal-oriented abstract describing problem statement, objective, innovation, technical approach, deliverables, impact, metrics, and funding justification.",
+      "evidence_excerpt": "Project Abstract",
+      "confidence": "HIGH",
+      "notes": "The raw chat includes a complete grant-style abstract."
+    },
+    {
+      "label": "Intent specification schema",
+      "description": "A formal schema for describing desired infrastructure requirements, constraints, and security posture.",
+      "evidence_excerpt": "A spec schema for “desired infra”",
+      "confidence": "HIGH",
+      "notes": "This is listed as a Phase 1 MVP component and later as the Intent Specification Layer."
+    },
+    {
+      "label": "IaC synthesis engine",
+      "description": "A generation layer that creates Terraform or equivalent IaC modules pinned to provider versions and policy constraints.",
+      "evidence_excerpt": "AI-assisted generation of Terraform or equivalent IaC modules",
+      "confidence": "HIGH",
+      "notes": "This is listed under Technical Approach."
+    },
+    {
+      "label": "Verification harness",
+      "description": "A validation pipeline using static analysis, policy-as-code checks, security scanners, and simulated deployment plans.",
+      "evidence_excerpt": "Verification Harness",
+      "confidence": "HIGH",
+      "notes": "This is a core deliverable and validation component."
+    },
+    {
+      "label": "Approval and audit framework",
+      "description": "A workflow that logs inputs, generated artifacts, validation outputs, and human approvals immutably.",
+      "evidence_excerpt": "Approval & Audit Framework",
+      "confidence": "HIGH",
+      "notes": "This artifact captures authoritative approval and audit lineage."
+    },
+    {
+      "label": "Reference infrastructure blueprints",
+      "description": "Example secure infrastructure templates such as secure VM, network enclave, secure app subnet, secure storage, or storage baseline.",
+      "evidence_excerpt": "Reference infrastructure blueprints",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence lists multiple examples but does not define exact blueprint contents."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "KGI-style governance and infrastructure automation",
+      "description": "The project emphasizes evidence-grade audit trails, deterministic outputs, human approval, and artifact lineage, overlapping with knowledge governance concerns.",
+      "evidence_excerpt": "Evidence-grade audit trails suitable for regulated environments",
+      "confidence": "HIGH",
+      "notes": "The evidence does not name KGI, but the overlap with governance and traceability is directly evidenced."
+    },
+    {
+      "label": "AI code generation and policy-as-code validation",
+      "description": "The system combines AI-assisted IaC generation with policy enforcement and static/security validation.",
+      "evidence_excerpt": "AI-assisted generation of Terraform or equivalent IaC modules",
+      "confidence": "HIGH",
+      "notes": "This overlap is central to the proposed system."
+    },
+    {
+      "label": "Grant framing and technical architecture",
+      "description": "The raw evidence contains both fundability positioning and implementation architecture components.",
+      "evidence_excerpt": "Why grants like it",
+      "confidence": "HIGH",
+      "notes": "The chat moves from project viability to a grant abstract with technical approach and evaluation metrics."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Exact cloud provider scope",
+      "reason": "The user mentions Microsoft Azure and the abstract says at least one major cloud provider, but final supported provider scope is not locked.",
+      "evidence_excerpt": "supporting at least one major cloud provider"
+    },
+    {
+      "label": "Exact IaC language target",
+      "reason": "Terraform is the main example, but the evidence also says Terraform or equivalent IaC modules and the user says Terraform yaml or whatever.",
+      "evidence_excerpt": "Terraform or equivalent IaC modules"
+    },
+    {
+      "label": "Grant program or funding source",
+      "reason": "The chat asks whether the idea is grantable, but no specific grant program, eligibility criteria, or funder is identified.",
+      "evidence_excerpt": "Does that sound like a grantable actually functional project?"
+    },
+    {
+      "label": "Implementation ownership and umbrella placement",
+      "reason": "The user asks whether this belongs under an umbrella, but the exact umbrella taxonomy is not defined in the evidence.",
+      "evidence_excerpt": "another project to put under this umbrella"
+    },
+    {
+      "label": "Security baseline details",
+      "reason": "Security controls are named as examples, but concrete baseline rules are not specified.",
+      "evidence_excerpt": "network boundaries, encryption, IAM least privilege, tagging, region allowlists, logging baselines"
+    }
+  ],
+  "created_at": "2026-06-09T21:44:59Z",
+  "schema_version": "mvs-1"
+}
