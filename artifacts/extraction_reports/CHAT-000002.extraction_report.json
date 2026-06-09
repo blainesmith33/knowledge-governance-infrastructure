@@ -1,0 +1,166 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000002",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000002",
+  "manifest_id": "MANIFEST-CHAT-000002",
+  "raw_chat_filename": "CHAT-000002.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "CICS batched drift audit execution",
+      "description": "Run the CICS reconstruction using an eleven-batch model where each batch is handled in its own chat and produces a persisted batch output.",
+      "evidence_excerpt": "CICS will be processed using:",
+      "confidence": "HIGH",
+      "notes": "The raw evidence defines CICS reconstruction as the current locked phase using CICS-Audit-B01 through CICS-Audit-B11."
+    },
+    {
+      "label": "Chat Reconstruction / Drift Audit Orchestrator continuation",
+      "description": "Continue the orchestration role in a new chat that validates batch outputs, maintains externally supplied global state, and prevents premature synthesis.",
+      "evidence_excerpt": "This chat is:",
+      "confidence": "HIGH",
+      "notes": "The hand-off explicitly defines the new chat as the Audit Orchestrator / Governance Layer."
+    },
+    {
+      "label": "CICS gap ledger preparation",
+      "description": "After all CICS batches complete, consolidate unresolved gaps into a CICS unresolved gap ledger.",
+      "evidence_excerpt": "Once all batches complete:",
+      "confidence": "HIGH",
+      "notes": "This is a later-phase project that depends on completed batch outputs."
+    },
+    {
+      "label": "Cross-project drift reconciliation",
+      "description": "Produce drift-free canonical definitions across PEIS, CICS, and later projects after project-specific synthesis phases are complete.",
+      "evidence_excerpt": "Produce:",
+      "confidence": "MEDIUM",
+      "notes": "The global objective is stated, but execution is explicitly deferred until CICS completion."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Deterministic chat-to-filesystem mapping",
+      "description": "Use fixed-width chat names that map one-to-one to batch folders and output files.",
+      "evidence_excerpt": "So now you have a 1:1 mapping:",
+      "confidence": "HIGH",
+      "notes": "The evidence recommends CICS-Audit-B01 mapped to batch_01, and similarly for later batches."
+    },
+    {
+      "label": "One batch equals one chat equals one output file",
+      "description": "Each batch execution unit must remain isolated in one chat and one persisted output file.",
+      "evidence_excerpt": "One batch = one chat = one output file",
+      "confidence": "HIGH",
+      "notes": "The evidence marks this as an important rule."
+    },
+    {
+      "label": "Externalized memory",
+      "description": "Prior batch summaries and state must be supplied explicitly by the user; hidden model memory is non-authoritative.",
+      "evidence_excerpt": "This system operates under:",
+      "confidence": "HIGH",
+      "notes": "This is central to the orchestrator's operating model."
+    },
+    {
+      "label": "Phase separation",
+      "description": "Batch validation, gap ledger creation, gap resolution, synthesis, and cross-project comparison are separate phases that must not be collapsed.",
+      "evidence_excerpt": "This chat MUST prevent:",
+      "confidence": "HIGH",
+      "notes": "The evidence repeatedly forbids premature reconstruction, synthesis, and cross-project comparison."
+    },
+    {
+      "label": "Authoritative gap handling model",
+      "description": "Gap handling proceeds through gap identification in an immutable ledger followed by isolated forced decisions during resolution.",
+      "evidence_excerpt": "Gap handling is a two-phase, no-shortcut process:",
+      "confidence": "HIGH",
+      "notes": "The addendum labels this protocol authoritative and mandatory for future audits."
+    },
+    {
+      "label": "Unknown over silent assumption",
+      "description": "Every ambiguity must become a gap, and missing information must not be assumed or silently resolved.",
+      "evidence_excerpt": "Every ambiguity MUST become a GAP",
+      "confidence": "HIGH",
+      "notes": "This directly supports the KGI rule that unknown is preferred over guessing."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "CICS batch naming convention",
+      "description": "Locked naming convention for CICS audit chats using CICS-Audit-B01 through CICS-Audit-B11.",
+      "evidence_excerpt": "CICS-Audit-B01",
+      "confidence": "HIGH",
+      "notes": "This is a reusable convention artifact for future batch execution."
+    },
+    {
+      "label": "Batch output file convention",
+      "description": "Convention for storing each batch result under /cics_audit/batches/batch_NN/batch_NN_output.txt.",
+      "evidence_excerpt": "/cics_audit/batches/batch_01/batch_01_output.txt",
+      "confidence": "HIGH",
+      "notes": "The evidence gives the path for batch_01 and implies fixed-width continuation."
+    },
+    {
+      "label": "Batch chat header template",
+      "description": "Optional traceability header containing BATCH_ID, CHAT_RANGE, and INPUT_SOURCE.",
+      "evidence_excerpt": "BATCH_ID: 01",
+      "confidence": "MEDIUM",
+      "notes": "The evidence marks this as optional but very useful."
+    },
+    {
+      "label": "Chat Reconstruction / Drift Audit Orchestrator hand-off",
+      "description": "A hand-off document defining context, role, objectives, phase constraints, batch model, responsibilities, and success conditions for the orchestrator chat.",
+      "evidence_excerpt": "HAND-OFF — CHAT RECONSTRUCTION / DRIFT AUDIT ORCHESTRATOR",
+      "confidence": "HIGH",
+      "notes": "This is the central artifact produced by the raw chat."
+    },
+    {
+      "label": "Gap Handling Protocol addendum",
+      "description": "Authoritative addendum specifying gap identification, ledger requirements, forced decision resolution, validation criteria, and failure modes.",
+      "evidence_excerpt": "ADDENDUM — GAP HANDLING PROTOCOL (AUTHORITATIVE)",
+      "confidence": "HIGH",
+      "notes": "This artifact extends the orchestrator hand-off with mandatory PEIS-derived gap handling rules."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "PEIS audit protocol applied to CICS",
+      "description": "The PEIS audit methodology is declared authoritative and mandatory for CICS, creating a direct methodological dependency.",
+      "evidence_excerpt": "Audit methodology has been validated on PEIS",
+      "confidence": "HIGH",
+      "notes": "This overlap is methodological rather than a merger of PEIS and CICS content."
+    },
+    {
+      "label": "Chat reconstruction and drift audit governance",
+      "description": "The chat reconstruction project provides the orchestration layer for drift audit execution and validation.",
+      "evidence_excerpt": "Audit Orchestrator / Governance Layer",
+      "confidence": "HIGH",
+      "notes": "This overlap should preserve role separation: orchestrator validates and guides, batch chats execute."
+    },
+    {
+      "label": "Batch outputs and gap ledger phase",
+      "description": "Batch outputs identify local gaps and cross-batch flags that later feed the unresolved gap ledger.",
+      "evidence_excerpt": "prepare for cross-project synthesis",
+      "confidence": "MEDIUM",
+      "notes": "The relationship is clear, but specific batch outputs are not included in this raw evidence."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Batch 01 output content",
+      "reason": "The orchestrator hand-off waits for Batch 01 output, but that output is not included in this raw evidence.",
+      "evidence_excerpt": "Wait for:"
+    },
+    {
+      "label": "Full CICS chat corpus",
+      "reason": "The evidence states approximately 33 chats and 11 batches, but the raw CICS chats themselves are not provided here.",
+      "evidence_excerpt": "~33 chats total"
+    },
+    {
+      "label": "Exact persisted filesystem state",
+      "reason": "The evidence references batch outputs, gap ledgers, and synthesis documents as authoritative inputs, but does not provide their current files.",
+      "evidence_excerpt": "Authoritative inputs:"
+    },
+    {
+      "label": "Leading export-wrapper source semantics",
+      "reason": "The raw evidence begins with repeated export-wrapper metadata, but the wrapper format's origin and semantics are not explained.",
+      "evidence_excerpt": "Pasted text.txt"
+    }
+  ],
+  "created_at": "2026-06-09T21:15:01Z",
+  "schema_version": "mvs-1"
+}
