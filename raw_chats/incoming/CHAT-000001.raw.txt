@@ -1,0 +1,194 @@
+ok, I have a new drive I'm trying to use KDE partition manager, and I want to format it with my steam os and encrypt it with LUKS2. but I've tried on 2 different occasions and it doesn't remember my password because it immediately says it's incorrect when I try to access the drive. can you please walk me through step by step how to do it on the steam deck so I can format this drive and confirm encryption works?
+
+Yes. Below is a Steam Deck–appropriate, “forensically safe” step-by-step that (a) eliminates the most common KDE Partition Manager pitfalls on SteamOS and (b) gives you an unambiguous pass/fail verification that LUKS2 encryption is actually working and that the passphrase is correct.
+
+I’m going to give you two paths:
+
+Path A (recommended): CLI with cryptsetup (most reliable on SteamOS; avoids GUI quirks)
+Path B: KDE Partition Manager (works, but you must follow a few critical details)
+
+If you do Path A, you can still mount it in Dolphin normally afterward.
+
+Before you start: common causes of “password immediately incorrect”
+
+This specific symptom is most often one of these:
+
+You created LUKS, then overwrote it by formatting the partition again (e.g., made ext4 after encrypting, but not inside the LUKS mapping).
+Wrong target device/partition (encrypted a different partition than the one you’re later trying to unlock).
+Keyboard layout / input method mismatch (Gaming Mode vs Desktop Mode; US vs UK; dead keys; caps/num lock). With special characters, this is a frequent Steam Deck gotcha.
+KDE Partition Manager wrote a different scheme than expected (e.g., LUKS1 vs LUKS2, or encryption container created but filesystem not placed inside it correctly).
+
+The steps below explicitly prevent all four.
+
+Path A (recommended): Do it with cryptsetup (SteamOS Desktop Mode)
+1) Go to Desktop Mode and open Konsole
+Steam button → Power → Switch to Desktop
+Open Konsole
+2) Identify the correct drive (do not guess)
+
+Run:
+
+lsblk -o NAME,SIZE,TYPE,FSTYPE,LABEL,MOUNTPOINTS,MODEL
+
+You should see something like sda, sdb, or nvme... and a partition like sdb1.
+
+If you want extra certainty, run:
+
+sudo fdisk -l
+
+Make sure you know the exact target partition (example I’ll use: /dev/sdb1). If it’s a whole-disk device with no partitions yet, it might be /dev/sdb.
+
+3) Unmount anything that auto-mounted
+
+If the drive shows a mountpoint, unmount it:
+
+sudo umount /dev/sdb1 2>/dev/null || true
+
+(Replace sdb1 with your real partition.)
+
+4) Create a GPT partition table and one primary partition (if needed)
+
+If the disk is new or you want to wipe/recreate partitions cleanly:
+
+WARNING: this erases the disk you target. Double-check /dev/sdb.
+
+sudo parted -s /dev/sdb mklabel gpt
+sudo parted -s -a optimal /dev/sdb mkpart primary 0% 100%
+
+Now re-check:
+
+lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS /dev/sdb
+
+You should now have /dev/sdb1.
+
+5) Encrypt the partition as LUKS2 (use a “safe” passphrase first)
+
+To eliminate keyboard/layout issues, start with a passphrase that uses only letters and digits for the first attempt (you can add a complex one later).
+
+sudo cryptsetup luksFormat --type luks2 /dev/sdb1
+Type YES when prompted.
+Enter your passphrase.
+6) Immediately verify that LUKS header exists (this catches “I overwrote it” mistakes)
+sudo cryptsetup luksDump /dev/sdb1 | head -n 30
+
+You should clearly see Version: 2 and LUKS metadata. If this fails, you did not create LUKS on that partition.
+
+7) Open the encrypted container (this is the moment your password must work)
+sudo cryptsetup open /dev/sdb1 deckcrypt
+
+If this prompts for passphrase and then succeeds, you have cryptographically verified that your passphrase is correct and the header is intact.
+
+Now confirm the mapping exists:
+
+lsblk -o NAME,TYPE,SIZE,FSTYPE,MOUNTPOINTS | grep -E 'sdb1|deckcrypt'
+
+You should see something like /dev/mapper/deckcrypt.
+
+8) Create a filesystem INSIDE the opened LUKS mapping (critical)
+
+This is the step many GUI flows accidentally get wrong.
+
+Example with ext4:
+
+sudo mkfs.ext4 -L STEAMOS_ENC /dev/mapper/deckcrypt
+
+(You can use btrfs instead if you prefer; ext4 is simplest/reliable.)
+
+9) Close it, then re-open it to confirm your passphrase works consistently
+
+Unmount (if mounted), then close:
+
+sudo cryptsetup close deckcrypt
+
+Now re-open:
+
+sudo cryptsetup open /dev/sdb1 deckcrypt
+
+If it opens again, your passphrase is definitely correct and stable.
+
+10) Mount it and test read/write
+
+Create a mountpoint and mount:
+
+this is the current state of KDE after I encrypted the drive the first time. I'm going to unmount and delete the drive so we can format it.
+OK, I now have this set up but I don't know which file extension to pick, but I have it where I want it otherwise
+THIS THING IS FUCKING BROKEN! I'm not yelling at you, I just knew I wasn't doing anything wrong. it will not format the drive correctly this way.
+it worked
+there will be more
+
+* You successfully created the partition with **ext4** (no LUKS encryption). * There’s a password prompt for authentication.
+
+no this was partition creation window. it was not saying I had successfully created the partition. after applying the partition, it doesn't work. there is something else going on.
+now the drive is mounted. but I cannot create a new folder inside, and cannot drag things to it.
+so when you say <drive-name> are you talking about the label, or the name on the left
+ok, I'm having problems again rofl. ok, I created another LUKS 2 partition and it is giving me this error when I try to unlock it.
+
+Correct. You don’t have to do anything else.
+
+With the timer in place:
+
+On boot
+On Gaming ↔ Desktop switches (which cause remounts)
+On fresh LUKS unlocks
+On hot-plug of external drives
+
+…SteamOS will mount them as root:root (that’s how udisks works), and within a few seconds the timer will automatically:
+
+chown deck:deck /run/media/deck/<mount>
+chmod 755 /run/media/deck/<mount>
+
+So from your point of view:
+
+• You unlock the drive
+• It appears in Dolphin
+• It is writable
+• No manual fixes
+• No more “why did it lose permissions again”
+
+The only time you’d ever need to think about it again is if:
+
+You do a major SteamOS update that wipes custom systemd units, or
+You deliberately change mount paths away from /run/media/deck
+
+Otherwise, you’re done.
+
+I really don't want to try to look through this chat to figure it out, but I don't have write permissions on a drive I just formatted again
+
+No problem — don’t dig through the chat.
+We’ll just fix it immediately.
+
+Your formatted drive will always mount under:
+
+/run/media/deck/<something>
+
+So do this one-liner — it fixes permissions on every mounted removable drive at once:
+
+sudo chown -R deck:deck /run/media/deck/*
+
+That’s it.
+
+Then try writing to the drive again in Dolphin.
+
+If that doesn’t fix it (rare), run this so I can see the exact state:
+
+lsblk
+
+But start with the one-liner above — that usually resolves it instantly.
+
+right now it says "/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/"
+
+Good — that’s the exact mount point.
+
+Just run this:
+
+sudo chown -R deck:deck "/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521"
+
+Quotes are important because of the long UUID path.
+
+After that, you should immediately be able to:
+
+create folders
+drag files
+write normally in Dolphin
+
+No reboot or remount needed.

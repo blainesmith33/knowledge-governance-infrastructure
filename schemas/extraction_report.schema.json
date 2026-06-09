@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extraction Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_id",
+    "artifact_type",
+    "chat_id",
+    "manifest_id",
+    "raw_chat_filename",
+    "extraction_status",
+    "candidate_projects",
+    "candidate_concepts",
+    "candidate_artifacts",
+    "candidate_overlaps",
+    "unknowns",
+    "created_at",
+    "schema_version"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^EXTRACTION-CHAT-[0-9]{6}$"
+    },
+    "artifact_type": {
+      "const": "extraction_report"
+    },
+    "chat_id": {
+      "type": "string",
+      "pattern": "^CHAT-[0-9]{6}$"
+    },
+    "manifest_id": {
+      "type": "string",
+      "pattern": "^MANIFEST-CHAT-[0-9]{6}$"
+    },
+    "raw_chat_filename": {
+      "type": "string",
+      "pattern": "^CHAT-[0-9]{6}\\.raw\\.txt$"
+    },
+    "extraction_status": {
+      "enum": ["EXTRACTED", "NEEDS_REVISION", "UNKNOWN"]
+    },
+    "candidate_projects": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidate_entry" }
+    },
+    "candidate_concepts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidate_entry" }
+    },
+    "candidate_artifacts": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidate_entry" }
+    },
+    "candidate_overlaps": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/candidate_entry" }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/unknown_entry" }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "const": "mvs-1"
+    }
+  },
+  "$defs": {
+    "candidate_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "description",
+        "evidence_excerpt",
+        "confidence",
+        "notes"
+      ],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "evidence_excerpt": { "type": "string", "minLength": 1 },
+        "confidence": {
+          "enum": ["LOW", "MEDIUM", "HIGH", "UNKNOWN"]
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "unknown_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "reason",
+        "evidence_excerpt"
+      ],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string", "minLength": 1 },
+        "evidence_excerpt": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

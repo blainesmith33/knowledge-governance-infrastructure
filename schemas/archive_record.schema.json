@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Archive Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_id",
+    "artifact_type",
+    "chat_id",
+    "manifest_id",
+    "extraction_report_id",
+    "review_record_id",
+    "routing_packet_id",
+    "archive_status",
+    "archive_notes",
+    "created_at",
+    "schema_version"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^ARCHIVE-CHAT-[0-9]{6}$"
+    },
+    "artifact_type": {
+      "const": "archive_record"
+    },
+    "chat_id": {
+      "type": "string",
+      "pattern": "^CHAT-[0-9]{6}$"
+    },
+    "manifest_id": {
+      "type": "string",
+      "pattern": "^MANIFEST-CHAT-[0-9]{6}$"
+    },
+    "extraction_report_id": {
+      "type": "string",
+      "pattern": "^EXTRACTION-CHAT-[0-9]{6}$"
+    },
+    "review_record_id": {
+      "type": "string",
+      "pattern": "^REVIEW-CHAT-[0-9]{6}$"
+    },
+    "routing_packet_id": {
+      "type": "string",
+      "pattern": "^ROUTING-CHAT-[0-9]{6}$"
+    },
+    "archive_status": {
+      "enum": ["ARCHIVED", "NEEDS_REVISION", "UNKNOWN"]
+    },
+    "archive_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "const": "mvs-1"
+    }
+  }
+}
