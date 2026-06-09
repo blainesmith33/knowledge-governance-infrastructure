@@ -1,0 +1,177 @@
+{
+  "artifact_id": "ROUTING-CHAT-000004",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000004",
+  "extraction_report_id": "EXTRACTION-CHAT-000004",
+  "review_record_id": "REVIEW-CHAT-000004",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "Behaviorally adaptive AI sales system",
+      "routing_destination": "Project: behaviorally adaptive AI sales system",
+      "routing_reason": "The raw evidence frames this as a new AI sales system category based on behavioral modeling and adaptive persuasion.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Behaviorally adaptive persuasion systems."
+    },
+    {
+      "item_label": "Personalized sales communication adaptation and onboarding assistance",
+      "routing_destination": "Project: personalized sales adaptation and onboarding assistant",
+      "routing_reason": "The evidence identifies this as the strongest realistic initial concept and distinguishes it from the futuristic live-coach vision.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "personalized sales communication adaptation and onboarding assistance"
+    },
+    {
+      "item_label": "Cutco representative training and script adaptation assistant",
+      "routing_destination": "Project: Cutco sales training adaptation assistant",
+      "routing_reason": "The evidence explicitly references company-approved Cutco/product/sales content as source truth for a v1 system.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Company-approved Cutco/product/sales content is loaded as the source of truth."
+    },
+    {
+      "item_label": "Advanced live AI sales coaching ecosystem",
+      "routing_destination": "Project: future live AI sales coaching ecosystem",
+      "routing_reason": "The item describes a larger future system with realtime, wearable, low-latency, and multimodal layers.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "fully mature ecosystem vision"
+    },
+    {
+      "item_label": "Behavioral adaptation in sales",
+      "routing_destination": "Concept: adaptive customer behavior modeling",
+      "routing_reason": "The item defines the core customer-state modeling dimensions that make the sales system distinct from a product FAQ bot.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "The advantage is dynamically modeling:"
+    },
+    {
+      "item_label": "Tone mirroring and conversational alignment",
+      "routing_destination": "Concept: conversational tone adaptation",
+      "routing_reason": "The evidence describes deliberately and consistently mirroring customer style, tone, technical depth, and pacing.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "A good human salesperson subconsciously mirrors the customer."
+    },
+    {
+      "item_label": "Governed persuasive AI",
+      "routing_destination": "Concept: governance boundaries for adaptive persuasion",
+      "routing_reason": "The evidence states that persuasive adaptive AI becomes dangerous without governance boundaries.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "A persuasive adaptive AI without governance becomes dangerous very quickly."
+    },
+    {
+      "item_label": "AI sales global learning loop",
+      "routing_destination": "Concept: organizational sales learning loop",
+      "routing_reason": "The evidence describes learning across many conversations to analyze objections, failures, successful paths, regional language, and product confusion.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI sales systems can learn globally."
+    },
+    {
+      "item_label": "Buildable now versus mature ecosystem vision",
+      "routing_destination": "Concept: phased feasibility boundary",
+      "routing_reason": "The evidence explicitly separates current achievable features from future realtime multimodal layers.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "The distinction is between:"
+    },
+    {
+      "item_label": "Approved meaning preservation",
+      "routing_destination": "Concept: approved sales-message preservation",
+      "routing_reason": "The evidence emphasizes adapting wording while preserving approved meaning and preventing inaccurate claims.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "preserving the approved meaning"
+    },
+    {
+      "item_label": "AI sales system concept description",
+      "routing_destination": "Artifact: AI sales system concept note",
+      "routing_reason": "The initiating user message contains a discrete concept description for an AI sales system.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "I thought of a new ai system. Sales."
+    },
+    {
+      "item_label": "V1 sales adaptation workflow",
+      "routing_destination": "Artifact: v1 sales adaptation workflow",
+      "routing_reason": "The evidence lists a concrete v1 workflow from rep samples through adapted scripts, roleplay, and feedback.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "The first realistic version could be:"
+    },
+    {
+      "item_label": "Skepticism response statement",
+      "routing_destination": "Artifact: sales AI skepticism response",
+      "routing_reason": "The evidence provides a concise positioning response to skepticism about the buildability and scope of the system.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "A strong answer to skepticism would be:"
+    },
+    {
+      "item_label": "Buildability scope ladder",
+      "routing_destination": "Artifact: AI sales buildability scope ladder",
+      "routing_reason": "The evidence structures features into near-term, moderately complex, and advanced/future layers.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Very Achievable Near-Term"
+    },
+    {
+      "item_label": "Cutco team introduction bio",
+      "routing_destination": "Artifact: Cutco team introduction bio",
+      "routing_reason": "The raw evidence contains a complete introduction post artifact for Blaine joining a Cutco team.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Hi everyone, I’m Blaine."
+    },
+    {
+      "item_label": "AI sales and KGI-style governance",
+      "routing_destination": "Overlap: adaptive sales AI and governance",
+      "routing_reason": "The evidence explicitly connects governance-heavy philosophy to preventing dangerous adaptive persuasion.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "This is exactly why your governance-heavy philosophy is relevant."
+    },
+    {
+      "item_label": "Sales enablement and training/onboarding",
+      "routing_destination": "Overlap: sales enablement and training support",
+      "routing_reason": "The concept moves from broad autonomous sales toward training, onboarding, roleplay, and confidence support.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "personalized onboarding"
+    },
+    {
+      "item_label": "Customer personalization and persistent memory",
+      "routing_destination": "Overlap: customer personalization and memory governance",
+      "routing_reason": "The broad sales system uses persistent customer memory and personalization, which requires governance controls.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "maintain persistent customer memory across sessions"
+    },
+    {
+      "item_label": "Cutco work context and AI sales system ideation",
+      "routing_destination": "Overlap: Cutco onboarding context and AI sales concept",
+      "routing_reason": "The chat includes both the AI sales system idea and a Cutco team introduction artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "here at Cutco"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Specific product scope",
+      "reason": "Cutco is mentioned, but the evidence does not fully specify whether the system is limited to Cutco or broader sales contexts.",
+      "evidence_excerpt": "Company-approved Cutco/product/sales content"
+    },
+    {
+      "item_label": "Use of LoRA",
+      "reason": "The user mentions LoRA, but the evidence does not validate a specific LoRA training design or necessity for v1.",
+      "evidence_excerpt": "and LoRa to train the ai"
+    },
+    {
+      "item_label": "Regulatory and consent requirements",
+      "reason": "Disclosure, consent, and regulatory scrutiny are identified as risks, but no jurisdiction, policy, or compliance framework is specified.",
+      "evidence_excerpt": "regulatory scrutiny"
+    },
+    {
+      "item_label": "Manipulation boundary definitions",
+      "reason": "Forbidden manipulation classes and behavioral adaptation limits are named, but their exact definitions are not provided.",
+      "evidence_excerpt": "Explicit forbidden manipulation classes"
+    },
+    {
+      "item_label": "Deployment mode",
+      "reason": "The evidence distinguishes onboarding/training, realtime assistant, earbud cues, and smart-glasses layers, but no final deployment mode is selected.",
+      "evidence_excerpt": "Do NOT try to build:"
+    },
+    {
+      "item_label": "Customer data retention model",
+      "reason": "Persistent customer memory is described as valuable, but retention, deletion, consent, and access controls are not specified.",
+      "evidence_excerpt": "Persistent memory controls"
+    }
+  ],
+  "created_at": "2026-06-09T22:05:09Z",
+  "schema_version": "mvs-1"
+}
