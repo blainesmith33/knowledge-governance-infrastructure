@@ -1,0 +1,91 @@
+{
+"$schema": "https://json-schema.org/draft/2020-12/schema",
+"title": "Routing Packet",
+"type": "object",
+"additionalProperties": false,
+"required": [
+"artifact_id",
+"artifact_type",
+"chat_id",
+"extraction_report_id",
+"review_record_id",
+"routing_status",
+"routes",
+"unrouted_items",
+"created_at",
+"schema_version"
+],
+"properties": {
+"artifact_id": {
+"type": "string",
+"pattern": "^ROUTING-CHAT-[0-9]{6}$"
+},
+"artifact_type": {
+"const": "routing_packet"
+},
+"chat_id": {
+"type": "string",
+"pattern": "^CHAT-[0-9]{6}$"
+},
+"extraction_report_id": {
+"type": "string",
+"pattern": "^EXTRACTION-CHAT-[0-9]{6}$"
+},
+"review_record_id": {
+"type": "string",
+"pattern": "^REVIEW-CHAT-[0-9]{6}$"
+},
+"routing_status": {
+"enum": ["ROUTED", "PARTIALLY_ROUTED", "UNROUTED", "UNKNOWN"]
+},
+"routes": {
+"type": "array",
+"items": { "$ref": "#/$defs/route_entry" }
+},
+"unrouted_items": {
+"type": "array",
+"items": { "$ref": "#/$defs/unrouted_entry" }
+},
+"created_at": {
+"type": "string",
+"format": "date-time"
+},
+"schema_version": {
+"const": "mvs-1"
+}
+},
+"$defs": {
+"route_entry": {
+"type": "object",
+"additionalProperties": false,
+"required": [
+"item_label",
+"routing_destination",
+"routing_reason",
+"ownership_claim",
+"evidence_excerpt"
+],
+"properties": {
+"item_label": { "type": "string", "minLength": 1 },
+"routing_destination": { "type": "string", "minLength": 1 },
+"routing_reason": { "type": "string", "minLength": 1 },
+"ownership_claim": { "const": "NONE" },
+"evidence_excerpt": { "type": "string", "minLength": 1 }
+}
+},
+"unrouted_entry": {
+"type": "object",
+"additionalProperties": false,
+"required": [
+"item_label",
+"reason",
+"evidence_excerpt"
+],
+"properties": {
+"item_label": { "type": "string", "minLength": 1 },
+"reason": { "type": "string", "minLength": 1 },
+"evidence_excerpt": { "type": "string", "minLength": 1 }
+}
+}
+}
+}

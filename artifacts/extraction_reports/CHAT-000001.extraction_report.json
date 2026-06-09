@@ -1,0 +1,138 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000001",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000001",
+  "manifest_id": "MANIFEST-CHAT-000001",
+  "raw_chat_filename": "CHAT-000001.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "Steam Deck encrypted external drive setup",
+      "description": "Format a new drive on SteamOS and configure LUKS2 encryption so the passphrase can be verified and the drive can be mounted reliably.",
+      "evidence_excerpt": "I want to format it with my steam os and encrypt it with LUKS2",
+      "confidence": "HIGH",
+      "notes": "Primary thread goal; includes formatting, LUKS2 setup, verification, and mounting."
+    },
+    {
+      "label": "SteamOS removable drive permissions fix",
+      "description": "Resolve write permission problems after a formatted or encrypted removable drive mounts under /run/media/deck.",
+      "evidence_excerpt": "I don't have write permissions on a drive I just formatted again",
+      "confidence": "HIGH",
+      "notes": "Later part of the chat shifts to ownership and write access on the mounted drive."
+    },
+    {
+      "label": "Automatic mount ownership remediation",
+      "description": "Use a systemd timer or similar recurring mechanism to correct root-owned removable drive mounts after boot, mode switches, unlocks, or hot-plug events.",
+      "evidence_excerpt": "within a few seconds the timer will automatically",
+      "confidence": "MEDIUM",
+      "notes": "The raw chat references an already-created timer but does not include its full implementation."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "LUKS2 container before filesystem",
+      "description": "The filesystem must be created inside the opened LUKS mapping, not directly on the encrypted partition after LUKS formatting.",
+      "evidence_excerpt": "Create a filesystem INSIDE the opened LUKS mapping",
+      "confidence": "HIGH",
+      "notes": "Identified as a critical step and likely source of KDE Partition Manager confusion."
+    },
+    {
+      "label": "Passphrase verification via cryptsetup open",
+      "description": "Opening the LUKS device immediately after luksFormat confirms that the passphrase works and the LUKS header is intact.",
+      "evidence_excerpt": "this is the moment your password must work",
+      "confidence": "HIGH",
+      "notes": "The chat frames this as an unambiguous pass/fail verification."
+    },
+    {
+      "label": "SteamOS udisks root-owned mounts",
+      "description": "SteamOS can mount removable drives as root:root, causing write failures for the deck user until ownership is corrected.",
+      "evidence_excerpt": "SteamOS will mount them as root:root",
+      "confidence": "HIGH",
+      "notes": "Used to explain why Dolphin could not create folders or drag files to the drive."
+    },
+    {
+      "label": "Keyboard layout passphrase mismatch",
+      "description": "Special characters and input layout differences can cause a correct-looking LUKS passphrase to fail on Steam Deck.",
+      "evidence_excerpt": "Keyboard layout / input method mismatch",
+      "confidence": "MEDIUM",
+      "notes": "Listed as a common cause, but not confirmed as the user's actual issue."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "cryptsetup LUKS2 formatting procedure",
+      "description": "Step-by-step CLI procedure using lsblk, parted, cryptsetup luksFormat, luksDump, cryptsetup open, mkfs.ext4, close, reopen, and mount testing.",
+      "evidence_excerpt": "Path A (recommended): CLI with cryptsetup",
+      "confidence": "HIGH",
+      "notes": "This is the most complete procedural artifact in the raw chat."
+    },
+    {
+      "label": "Drive ownership one-liner",
+      "description": "A command to recursively assign mounted removable drives under /run/media/deck to deck:deck.",
+      "evidence_excerpt": "sudo chown -R deck:deck /run/media/deck/*",
+      "confidence": "HIGH",
+      "notes": "Directly actionable command presented as the immediate fix."
+    },
+    {
+      "label": "Specific mountpoint ownership command",
+      "description": "A chown command targeting the user's concrete mounted UUID path.",
+      "evidence_excerpt": "sudo chown -R deck:deck \"/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521\"",
+      "confidence": "HIGH",
+      "notes": "Derived from the exact mountpoint provided in the chat."
+    },
+    {
+      "label": "Automatic permission timer",
+      "description": "A timer that periodically applies chown deck:deck and chmod 755 to /run/media/deck mounts.",
+      "evidence_excerpt": "chmod 755 /run/media/deck/<mount>",
+      "confidence": "MEDIUM",
+      "notes": "The behavior is described, but the unit files are not included in this raw excerpt."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Formatting/encryption and permissions troubleshooting",
+      "description": "The drive setup project overlaps with a permissions repair workflow because successful mounting still left the drive unwritable.",
+      "evidence_excerpt": "now the drive is mounted. but I cannot create a new folder inside",
+      "confidence": "HIGH",
+      "notes": "The chat transitions from LUKS setup failure to post-format write access problems."
+    },
+    {
+      "label": "KDE Partition Manager and CLI cryptsetup workflows",
+      "description": "The same drive encryption goal is approached through both KDE Partition Manager and command-line cryptsetup.",
+      "evidence_excerpt": "Path B: KDE Partition Manager",
+      "confidence": "MEDIUM",
+      "notes": "KDE is discussed as a problematic path while CLI is recommended as more reliable."
+    },
+    {
+      "label": "Manual permission fix and automated timer",
+      "description": "The immediate chown command overlaps with the timer-based recurring ownership correction described earlier.",
+      "evidence_excerpt": "No manual fixes",
+      "confidence": "MEDIUM",
+      "notes": "Both address the same root-owned mount behavior at different levels of automation."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Exact target device",
+      "reason": "The procedure uses example device names, but the raw chat does not preserve the actual disk identifier selected by the user.",
+      "evidence_excerpt": "example I’ll use: /dev/sdb1"
+    },
+    {
+      "label": "Exact KDE unlock error",
+      "reason": "The user mentions an error when unlocking a LUKS2 partition, but the error text is not included in the raw chat.",
+      "evidence_excerpt": "it is giving me this error when I try to unlock it"
+    },
+    {
+      "label": "Timer implementation details",
+      "reason": "The chat describes timer behavior, but does not include the service or timer unit contents.",
+      "evidence_excerpt": "With the timer in place"
+    },
+    {
+      "label": "Final encryption state",
+      "reason": "The chat confirms write permission repair steps, but does not explicitly confirm whether the final formatted drive remained LUKS2 encrypted.",
+      "evidence_excerpt": "I don't have write permissions on a drive I just formatted again"
+    }
+  ],
+  "created_at": "2026-06-09T18:21:55Z",
+  "schema_version": "mvs-1"
+}

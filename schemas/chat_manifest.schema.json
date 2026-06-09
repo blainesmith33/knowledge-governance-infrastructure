@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "chat_manifest.schema.json",
+  "title": "Chat Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_id",
+    "artifact_type",
+    "chat_id",
+    "source_label",
+    "raw_chat_path",
+    "lifecycle_state",
+    "ownership_claim"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "mvs-1"
+    },
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^MANIFEST-CHAT-[0-9]{6}$"
+    },
+    "artifact_type": {
+      "const": "chat_manifest"
+    },
+    "chat_id": {
+      "type": "string",
+      "pattern": "^CHAT-[0-9]{6}$"
+    },
+    "source_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raw_chat_path": {
+      "type": "string",
+      "pattern": "^raw_chats/incoming/CHAT-[0-9]{6}\\.raw\\.txt$"
+    },
+    "lifecycle_state": {
+      "const": "REGISTERED"
+    },
+    "ownership_claim": {
+      "const": "NONE"
+    }
+  }
+}

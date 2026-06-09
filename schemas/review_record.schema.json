@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Review Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_id",
+    "artifact_type",
+    "chat_id",
+    "extraction_report_id",
+    "review_status",
+    "reviewer",
+    "review_notes",
+    "created_at",
+    "schema_version"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^REVIEW-CHAT-[0-9]{6}$"
+    },
+    "artifact_type": {
+      "const": "review_record"
+    },
+    "chat_id": {
+      "type": "string",
+      "pattern": "^CHAT-[0-9]{6}$"
+    },
+    "extraction_report_id": {
+      "type": "string",
+      "pattern": "^EXTRACTION-CHAT-[0-9]{6}$"
+    },
+    "review_status": {
+      "enum": ["APPROVED", "REJECTED", "NEEDS_REVISION", "UNKNOWN"]
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_notes": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "const": "mvs-1"
+    }
+  }
+}
