@@ -1,0 +1,156 @@
+{
+  "artifact_id": "ROUTING-CHAT-000002",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000002",
+  "extraction_report_id": "EXTRACTION-CHAT-000002",
+  "review_record_id": "REVIEW-CHAT-000002",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "CICS batched drift audit execution",
+      "routing_destination": "Project: CICS reconstruction batch audit",
+      "routing_reason": "The item defines the active CICS audit execution model using eleven separate batch chats and persisted batch outputs.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "CICS will be processed using:"
+    },
+    {
+      "item_label": "Chat Reconstruction / Drift Audit Orchestrator continuation",
+      "routing_destination": "Project: Chat Reconstruction audit orchestration",
+      "routing_reason": "The hand-off defines the continuation role for a governance-layer chat that validates batch outputs without performing reconstruction.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Audit Orchestrator / Governance Layer"
+    },
+    {
+      "item_label": "CICS gap ledger preparation",
+      "routing_destination": "Project: CICS unresolved gap ledger",
+      "routing_reason": "The evidence explicitly identifies a later consolidation phase into a CICS unresolved gap ledger once all batches complete.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "CICS UNRESOLVED GAP LEDGER"
+    },
+    {
+      "item_label": "Deterministic chat-to-filesystem mapping",
+      "routing_destination": "Concept: deterministic audit artifact naming",
+      "routing_reason": "The concept governs how UI chat names map to filesystem batch folders and output artifacts.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "So now you have a 1:1 mapping:"
+    },
+    {
+      "item_label": "One batch equals one chat equals one output file",
+      "routing_destination": "Concept: batch execution isolation",
+      "routing_reason": "The item is a governance rule for maintaining deterministic traceability across batch execution units.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "One batch = one chat = one output file"
+    },
+    {
+      "item_label": "Externalized memory",
+      "routing_destination": "Concept: externalized audit state",
+      "routing_reason": "The item defines the memory model: user-supplied summaries and files are authoritative while hidden model memory is not.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "externalized memory"
+    },
+    {
+      "item_label": "Phase separation",
+      "routing_destination": "Concept: audit phase governance",
+      "routing_reason": "The evidence repeatedly forbids premature reconstruction, synthesis, and cross-project comparison.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "prevent:"
+    },
+    {
+      "item_label": "Authoritative gap handling model",
+      "routing_destination": "Concept: gap ledger and forced-decision protocol",
+      "routing_reason": "The addendum defines mandatory two-phase gap handling that preserves ambiguity until a later forced decision phase.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Gap handling is a two-phase, no-shortcut process:"
+    },
+    {
+      "item_label": "Unknown over silent assumption",
+      "routing_destination": "Concept: no silent ambiguity",
+      "routing_reason": "The item captures the rule that ambiguity must be made explicit as a gap instead of guessed or silently resolved.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Every ambiguity MUST become a GAP"
+    },
+    {
+      "item_label": "CICS batch naming convention",
+      "routing_destination": "Artifact: CICS batch chat naming convention",
+      "routing_reason": "The item provides a concrete reusable naming convention for CICS batch chats.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "CICS-Audit-B01"
+    },
+    {
+      "item_label": "Batch output file convention",
+      "routing_destination": "Artifact: CICS batch output path convention",
+      "routing_reason": "The item provides a concrete filesystem output convention for batch results.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "/cics_audit/batches/batch_01/batch_01_output.txt"
+    },
+    {
+      "item_label": "Batch chat header template",
+      "routing_destination": "Artifact: batch traceability header template",
+      "routing_reason": "The optional header fields support human and machine traceability for batch chats.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "BATCH_ID: 01"
+    },
+    {
+      "item_label": "Chat Reconstruction / Drift Audit Orchestrator hand-off",
+      "routing_destination": "Artifact: drift audit orchestrator hand-off",
+      "routing_reason": "The raw evidence contains a discrete hand-off document for continuing the orchestrator role in a new chat.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "HAND-OFF — CHAT RECONSTRUCTION / DRIFT AUDIT ORCHESTRATOR"
+    },
+    {
+      "item_label": "Gap Handling Protocol addendum",
+      "routing_destination": "Artifact: authoritative gap handling protocol",
+      "routing_reason": "The raw evidence contains a discrete addendum defining mandatory gap handling rules for future audits.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "ADDENDUM — GAP HANDLING PROTOCOL (AUTHORITATIVE)"
+    },
+    {
+      "item_label": "PEIS audit protocol applied to CICS",
+      "routing_destination": "Overlap: PEIS-derived methodology for CICS audit",
+      "routing_reason": "The evidence explicitly says the PEIS audit methodology is validated and authoritative for future project audits including CICS.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Audit methodology has been validated on PEIS"
+    },
+    {
+      "item_label": "Chat reconstruction and drift audit governance",
+      "routing_destination": "Overlap: chat reconstruction governance and drift audit orchestration",
+      "routing_reason": "The orchestrator role belongs to chat reconstruction while governing the drift audit process.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Audit Orchestrator / Governance Layer"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Cross-project drift reconciliation",
+      "reason": "The global objective is stated, but the evidence also forbids cross-project analysis until CICS is complete, so concrete routing should remain deferred.",
+      "evidence_excerpt": "Until CICS synthesis is complete:"
+    },
+    {
+      "item_label": "Batch outputs and gap ledger phase",
+      "reason": "The relationship is described, but no actual batch output or gap ledger artifact is included in the raw evidence.",
+      "evidence_excerpt": "Once all batches complete:"
+    },
+    {
+      "item_label": "Batch 01 output content",
+      "reason": "The raw evidence explicitly waits for Batch 01 output; the output itself is absent.",
+      "evidence_excerpt": "Wait for:"
+    },
+    {
+      "item_label": "Full CICS chat corpus",
+      "reason": "The full set of approximately 33 CICS chats is referenced but not supplied.",
+      "evidence_excerpt": "~33 chats total"
+    },
+    {
+      "item_label": "Exact persisted filesystem state",
+      "reason": "Referenced authoritative inputs are not present in this chat evidence.",
+      "evidence_excerpt": "Authoritative inputs:"
+    },
+    {
+      "item_label": "Leading export-wrapper source semantics",
+      "reason": "The wrapper metadata is present and recorded, but its exporter/source semantics are not explained in the evidence.",
+      "evidence_excerpt": "Pasted text.txt"
+    }
+  ],
+  "created_at": "2026-06-09T21:15:01Z",
+  "schema_version": "mvs-1"
+}

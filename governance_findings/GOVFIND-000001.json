@@ -1,0 +1,43 @@
+{
+  "artifact_id": "GOVFIND-000001",
+  "artifact_type": "governance_finding",
+  "source_chat_id": "CHAT-000002",
+  "purpose": "Record the taxonomy concern discovered during review without modifying KGI schemas, workflow, routing logic, or existing artifacts.",
+  "finding": "CHAT-000002 contains evidence that appears to fit classifications beyond the currently observed categories of Project, Concept, Artifact, and Overlap.",
+  "observed_candidate_categories": [
+    "Process",
+    "Governance Pattern",
+    "Methodology",
+    "Decision"
+  ],
+  "status": "OPEN",
+  "evidence_summary": [
+    {
+      "source": "CHAT-000002 raw evidence",
+      "evidence_excerpt": "CICS will be processed using:",
+      "summary": "The evidence describes a batch-based audit model, indicating process-like content."
+    },
+    {
+      "source": "CHAT-000002 raw evidence",
+      "evidence_excerpt": "Audit Orchestrator / Governance Layer",
+      "summary": "The evidence describes an orchestration and governance role, indicating governance-pattern content."
+    },
+    {
+      "source": "CHAT-000002 raw evidence",
+      "evidence_excerpt": "Gap handling is a two-phase, no-shortcut process:",
+      "summary": "The evidence describes a mandatory gap-handling methodology."
+    },
+    {
+      "source": "CHAT-000002 raw evidence",
+      "evidence_excerpt": "Recommended Naming Convention (Lock This)",
+      "summary": "The evidence records a locked naming convention, indicating decision-like content."
+    },
+    {
+      "source": "CHAT-000002 taxonomy audit report",
+      "evidence_excerpt": "CHAT-000002 is primarily governance and audit methodology content, not a traditional project-definition chat.",
+      "summary": "The taxonomy audit identified that the current routing packet may be forcing governance and methodology content into project, concept, artifact, and overlap classifications."
+    }
+  ],
+  "schema_status": "UNVALIDATED_NO_SCHEMA_PRESENT",
+  "notes": "This note preserves the finding for future governance review only. It does not propose schema changes, taxonomy changes, or KGI redesign."
+}
