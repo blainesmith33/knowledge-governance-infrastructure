@@ -1,0 +1,13 @@
+{
+  "artifact_id": "ARCHIVE-CHAT-000003",
+  "artifact_type": "archive_record",
+  "chat_id": "CHAT-000003",
+  "manifest_id": "MANIFEST-CHAT-000003",
+  "extraction_report_id": "EXTRACTION-CHAT-000003",
+  "review_record_id": "REVIEW-CHAT-000003",
+  "routing_packet_id": "ROUTING-CHAT-000003",
+  "archive_status": "ARCHIVED",
+  "archive_notes": "CHAT-000003 completed manifest, extraction, review, routing, and archive record creation.",
+  "created_at": "2026-06-09T21:44:59Z",
+  "schema_version": "mvs-1"
+}
