@@ -1,0 +1,430 @@
+ChatGPT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Uploaded image
+
+Uploaded image
+
+Uploaded image
+
+6d4cdbb4-b403-4079-9b62-9f668296fd07.png
+
+cf8a9ad4-5a1b-4c4b-b2d6-068e1a663a82.png
+I decieded to go with Phone_Mirror
+
+530e496b-0722-430d-924e-b74d0e9e4f51.png
+
+7831d1be-dde8-468c-bd19-38abff6b4cfd.png
+
+Uploaded image
+
+Uploaded image
+
+762ab66f-0abc-4087-9742-5f2ef97e9178.png
+
+92f329fd-49fb-4d99-be47-c656f8bd77d9.png
+ya, you're tripping, it doesn't work that way on mine.
+
+0f7b2333-3a6c-4fc2-bae6-28930b604586.png
+
+39befb83-1b29-432a-a4c6-abda73a64e27.png
+
+f7a9375e-7850-4b0e-bbdd-ead0f5e3a113.png
+
+637b201d-272f-4bdd-ac7c-f09ac7e31354.png
+
+2f5a941e-e8ce-4405-b8ef-4ccac444ea98.png
+
+You likely denied (or “Only this time” expired / got toggled off) the Notifications permission, and now Android is killing the foreground-service path, which re-triggers the MediaProjection SecurityException.
+
+We fix this deterministically by:
+
+Force notification permission ON for the app
+
+Reset capture + notification prompts so you can re-allow cleanly
+
+Re-run
+
+Step 1 — Turn on Notifications for Phone_Mirror
+On the S21+:
+
+Settings → Apps → Phone_Mirror → Notifications → Allow notifications = ON
+
+Also open Notification categories and make sure at least one category is ON (if shown).
+
+Step 2 — Reset the “Start now” / permission state (so it re-prompts)
+On the S21+:
+
+Settings → Apps → Phone_Mirror → Force stop → Storage → Clear cache
+(Do NOT clear storage unless you want a full reset—cache is enough.)
+
+Step 3 — Re-run and watch for two prompts
+Run the app again and press Start Capture.
+
+You should get, in this order:
+
+Notifications permission prompt → Allow
+
+Screen capture prompt (“Start now”) → Start now
+
+If it crashes again immediately after you hit “Start now”, then paste the new Logcat exception line (the first java.lang...) — because at that point we’re dealing with a different policy block.
+
+Fast check (one screen)
+If you want the quickest confirmation:
+Settings → Apps → Phone_Mirror → Permissions
+
+Ensure Notifications is allowed (Android 13+ shows it separately; sometimes under Notifications rather than Permissions).
+
+Do those three steps and tell me only one thing:
+
+Did you see the notification permission prompt again, yes/no?
+
+
+---------------------------- PROCESS STARTED (6849) for package com.blaine.phonemirror ----------------------------
+2026-02-26 16:42:39.536  6849-6849  nativeloader            com.blaine.phonemirror               D  Configuring clns-7 for other apk /data/app/~~KI1OKftjrcMYo9YW-cVI5A==/com.blaine.phonemirror-s0cdARtM6FM9DIPFpO4sGw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~KI1OKftjrcMYo9YW-cVI5A==/com.blaine.phonemirror-s0cdARtM6FM9DIPFpO4sGw==/lib/arm64:/data/app/~~KI1OKftjrcMYo9YW-cVI5A==/com.blaine.phonemirror-s0cdARtM6FM9DIPFpO4sGw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.blaine.phonemirror
+2026-02-26 16:42:39.542  6849-6849  GraphicsEnvironment     com.blaine.phonemirror               V  Currently set values for:
+2026-02-26 16:42:39.542  6849-6849  GraphicsEnvironment     com.blaine.phonemirror               V    angle_gl_driver_selection_pkgs=[]
+2026-02-26 16:42:39.542  6849-6849  GraphicsEnvironment     com.blaine.phonemirror               V    angle_gl_driver_selection_values=[]
+2026-02-26 16:42:39.542  6849-6849  GraphicsEnvironment     com.blaine.phonemirror               V  Global.Settings values are invalid: number of packages: 0, number of values: 0
+2026-02-26 16:42:39.542  6849-6849  GraphicsEnvironment     com.blaine.phonemirror               V  App is not on the allowlist for updatable production driver.
+2026-02-26 16:42:39.580  6849-6849  ActivityThread          com.blaine.phonemirror               D  com.blaine.phonemirror will use render engine as VK
+2026-02-26 16:42:39.581  6849-6849  HWUI                    com.blaine.phonemirror               D  HWUI - treat SMPTE_170M as sRGB
+2026-02-26 16:42:39.584  6849-6870  HWUI                    com.blaine.phonemirror               D  CacheManager constructor. deviceInfo=(1080, 1920)
+2026-02-26 16:42:39.585  6849-6870  AdrenoGLES-0            com.blaine.phonemirror               I  QUALCOMM build                   : 9ad1b67875, Ib48d2dada6
+                                                                                                    Build Date                       : 05/11/25
+                                                                                                    OpenGL ES Shader Compiler Version: EV031.35.01.12
+                                                                                                    Local Branch                     : 
+                                                                                                    Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.UM.9.14.11.00.00.571.148
+                                                                                                    Remote Branch                    : NONE
+                                                                                                    Reconstruct Branch               : NOTHING
+2026-02-26 16:42:39.585  6849-6870  AdrenoGLES-0            com.blaine.phonemirror               I  Build Config                     : S P 10.0.7 AArch64
+2026-02-26 16:42:39.585  6849-6870  AdrenoGLES-0            com.blaine.phonemirror               I  Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+2026-02-26 16:42:39.590  6849-6870  AdrenoGLES-0            com.blaine.phonemirror               I  PFP: 0x016dc094, ME: 0x00000000
+2026-02-26 16:42:39.603  6849-6849  DecorView               com.blaine.phonemirror               I  setWindowBackground: isPopOver=false color=fffafafa d=android.graphics.drawable.ColorDrawable@4961d93
+2026-02-26 16:42:39.621  6849-6849  ViewRootImpl            com.blaine.phonemirror               I  dVRR is disabled
+2026-02-26 16:42:39.621  6849-6849  HardwareRenderer        com.blaine.phonemirror               D  onDisplayChanged. displayId=0 current wxh=1080x2400 mLargest wxh=0x0
+2026-02-26 16:42:39.621  6849-6849  HardwareRenderer        com.blaine.phonemirror               D  Set largestWidth and largestHeight as logical resolution. (1080x2400)
+2026-02-26 16:42:39.621  6849-6870  HWUI                    com.blaine.phonemirror               D  setMaxSurfaceArea requested wxh=(1080,2400) requestedSurfaceArea(2592000) mMaxSurfaceArea(2073600)
+2026-02-26 16:42:39.621  6849-6870  NativeCust...ncyManager com.blaine.phonemirror               D  [NativeCFMS] BpCustomFrequencyManager::BpCustomFrequencyManager()
+2026-02-26 16:42:39.625  6849-6849  InputTransport          com.blaine.phonemirror               D  Input channel constructed: '42ce034', fd=122
+2026-02-26 16:42:39.626  6849-6849  InsetsController        com.blaine.phonemirror               I  onStateChanged: host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity, from=android.view.ViewRootImpl.setView:1999, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2400), mDisplayCutout=DisplayCutout{insets=Rect(0, 75 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(512, 0 - 569, 75), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.8125} cutoutSpec={M 0, 0 H -10.13333333333333 V 26.66666666666667 H 10.13333333333333 V 0 H 0 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2299)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2299)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2400), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 75) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {a2120001 mType=navigationBars mFrame=[0,2265][1080,2400] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {a2120004 mType=systemGestures mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {a2120005 mType=mandatorySystemGestures mFrame=[0,2265][1080,2400] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {a2120006 mType=tappableElement mFrame=[0,2265][1080,2400] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {a2120024 mType=systemGestures mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {fcf60000 mType=statusBars mFrame=[0,0][1080,75] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {fcf60005 mType=mandatorySystemGestures mFrame=[0,0][1080,109] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {fcf60006 mType=tappableElement mFrame=[0,0][1080,75] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,0][0,0] mVisible=false mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,75] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+2026-02-26 16:42:39.627  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  synced displayState. AttachInfo displayState=2
+2026-02-26 16:42:39.627  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  setView = com.android.internal.policy.DecorView@4dedd48 IsHRR=false TM=true
+2026-02-26 16:42:39.627  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  Starting IDS observe window
+2026-02-26 16:42:39.628  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  Getting Shared Preference for android.app.Application@1225c7a uid = 10451
+2026-02-26 16:42:39.630  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  App android.app.Application@1225c7a has not finished training
+2026-02-26 16:42:39.631  6849-6870  HWUI                    com.blaine.phonemirror               D  HWUI - treat SMPTE_170M as sRGB
+2026-02-26 16:42:39.631  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  Closing IDS observe window
+2026-02-26 16:42:39.631  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  Getting Shared Preference for android.app.Application@1225c7a uid = 10451
+2026-02-26 16:42:39.631  6849-6849  IDS_TAG                 com.blaine.phonemirror               I  IDS count updated to 2 for android.app.Application@1225c7a
+2026-02-26 16:42:39.788  6849-6849  ine.phonemirror         com.blaine.phonemirror               E  Unable to open libpenguin.so: dlopen failed: library "libpenguin.so" not found.
+2026-02-26 16:42:39.789  6849-6849  BufferQueueProducer     com.blaine.phonemirror               I  [](id:1ac100000000,api:0,p:0,c:6849) setDequeueTimeout:2077252342
+2026-02-26 16:42:39.789  6849-6849  BLASTBufferQueue_Java   com.blaine.phonemirror               I  new BLASTBufferQueue, mName= VRI[MainActivity]@340a75c mNativeObject= 0xb400006f79a6aeb0 sc.mNativeObject= 0xb400007039a63250 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3397 android.view.ViewRootImpl.relayoutWindow:11361 android.view.ViewRootImpl.performTraversals:4544 android.view.ViewRootImpl.doTraversal:3708 android.view.ViewRootImpl$TraversalRunnable.run:12542 android.view.Choreographer$CallbackRecord.run:1751 android.view.Choreographer$CallbackRecord.run:1760 android.view.Choreographer.doCallbacks:1216 android.view.Choreographer.doFrame:1142 android.view.Choreographer$FrameDisplayEventReceiver.run:1707 
+2026-02-26 16:42:39.789  6849-6849  BLASTBufferQueue_Java   com.blaine.phonemirror               I  update, w= 1080 h= 2400 mName = VRI[MainActivity]@340a75c mNativeObject= 0xb400006f79a6aeb0 sc.mNativeObject= 0xb400007039a63250 format= -1 caller= android.graphics.BLASTBufferQueue.<init>:88 android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3397 android.view.ViewRootImpl.relayoutWindow:11361 android.view.ViewRootImpl.performTraversals:4544 android.view.ViewRootImpl.doTraversal:3708 android.view.ViewRootImpl$TraversalRunnable.run:12542 
+2026-02-26 16:42:39.789  6849-6849  libc                    com.blaine.phonemirror               W  Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+2026-02-26 16:42:39.790  6849-6849  libc                    com.blaine.phonemirror               W  Access denied finding property "vendor.gpp.create_frc_extension"
+2026-02-26 16:42:39.790  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) relayoutAsync=false req=(1080,2400)0 dur=6 res=0x3 s={true 0xb400006ee9a94f80} ch=true seqId=0
+2026-02-26 16:42:39.790  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  performConfigurationChange setNightDimText nightDimLevel=0
+2026-02-26 16:42:39.791  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  mThreadedRenderer.initialize() mSurface={isValid=true 0xb400006ee9a94f80} hwInitialized=true
+2026-02-26 16:42:39.797  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  reportNextDraw android.view.ViewRootImpl.performTraversals:5193 android.view.ViewRootImpl.doTraversal:3708 android.view.ViewRootImpl$TraversalRunnable.run:12542 android.view.Choreographer$CallbackRecord.run:1751 android.view.Choreographer$CallbackRecord.run:1760 
+2026-02-26 16:42:39.797  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  Setup new sync=wmsSync-VRI[MainActivity]@340a75c#0
+2026-02-26 16:42:39.797  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  Creating new active sync group VRI[MainActivity]@340a75c#1
+2026-02-26 16:42:39.798  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  registerCallbacksForSync syncBuffer=false
+2026-02-26 16:42:39.804  6849-6878  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  Received frameDrawingCallback syncResult=0 frameNum=1.
+2026-02-26 16:42:39.804  6849-6878  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  mWNT: t=0xb400006eb9a89410 mBlastBufferQueue=0xb400006f79a6aeb0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$11.onFrameDraw:15016 android.view.ThreadedRenderer$1.onFrameDraw:761 <bottom of call stack> 
+2026-02-26 16:42:39.804  6849-6878  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  Setting up sync and frameCommitCallback
+2026-02-26 16:42:39.809  6849-6870  BLASTBufferQueue        com.blaine.phonemirror               I  [VRI[MainActivity]@340a75c#0](f:0,a:0,s:0) onFrameAvailable the first frame is available
+2026-02-26 16:42:39.809  6849-6870  SurfaceComposerClient   com.blaine.phonemirror               I  apply transaction with the first frame. layerId: 1880, bufferData(ID: 29416231010307, frameNumber: 1)
+2026-02-26 16:42:39.809  6849-6870  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+2026-02-26 16:42:39.810  6849-6870  HWUI                    com.blaine.phonemirror               D  CFMS:: SetUp Pid : 6849    Tid : 6870
+2026-02-26 16:42:39.810  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  reportDrawFinished seqId=0
+2026-02-26 16:42:39.817  6849-6849  InsetsSourceConsumer    com.blaine.phonemirror               I  applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity
+2026-02-26 16:42:39.817  6849-6849  InsetsSourceConsumer    com.blaine.phonemirror               I  applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity
+2026-02-26 16:42:39.828  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               D  mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xb400006ee9a94f80}
+2026-02-26 16:42:39.829  6849-6849  InputMethodManagerUtils com.blaine.phonemirror               D  startInputInner - Id : 0
+2026-02-26 16:42:39.829  6849-6849  InputMethodManager      com.blaine.phonemirror               I  startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+2026-02-26 16:42:39.844  6849-6866  InputTransport          com.blaine.phonemirror               D  Input channel constructed: 'ClientS', fd=142
+2026-02-26 16:42:39.851  6849-6849  InsetsSourceConsumer    com.blaine.phonemirror               I  applyRequestedVisibilityToControl: visible=false, type=ime, host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity
+2026-02-26 16:42:39.910  6849-6857  ine.phonemirror         com.blaine.phonemirror               I  Compiler allocated 7408KB to compile void android.view.ViewRootImpl.performTraversals()
+2026-02-26 16:42:41.684  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  ViewPostIme pointer 0
+2026-02-26 16:42:41.695  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@340a75c
+2026-02-26 16:42:41.709  6849-6849  VRI[MainAc...y]@340a75c com.blaine.phonemirror               I  ViewPostIme pointer 1
+2026-02-26 16:42:41.759  6849-6849  ImeFocusController      com.blaine.phonemirror               I  onPreWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+2026-02-26 16:42:41.759  6849-6849  ImeFocusController      com.blaine.phonemirror               I  onPostWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+2026-02-26 16:42:44.468  6849-6849  InsetsSourceConsumer    com.blaine.phonemirror               I  applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity
+2026-02-26 16:42:44.469  6849-6849  InsetsSourceConsumer    com.blaine.phonemirror               I  applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.blaine.phonemirror/com.blaine.phonemirror.MainActivity
+2026-02-26 16:42:44.475  6849-6849  PhoneMirror             com.blaine.phonemirror               I  POST_NOTIFICATIONS granted=true
+2026-02-26 16:42:44.479  6849-6849  PhoneMirror             com.blaine.phonemirror               I  Capture stopped.
+2026-02-26 16:42:44.485  6849-6849  AndroidRuntime          com.blaine.phonemirror               D  Shutting down VM
+2026-02-26 16:42:44.487  6849-6849  AndroidRuntime          com.blaine.phonemirror               E  FATAL EXCEPTION: main
+                                                                                                    Process: com.blaine.phonemirror, PID: 6849
+                                                                                                    android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{498339d u0 com.blaine.phonemirror/.ProjectionService c:com.blaine.phonemirror}
+                                                                                                    	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2495)
+                                                                                                    	at android.app.ActivityThread.throwRemoteServiceException(ActivityThread.java:2463)
+                                                                                                    	at android.app.ActivityThread.-$$Nest$mthrowRemoteServiceException(Unknown Source:0)
+                                                                                                    	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2816)
+                                                                                                    	at android.os.Handler.dispatchMessage(Handler.java:107)
+                                                                                                    	at android.os.Looper.loopOnce(Looper.java:257)
+                                                                                                    	at android.os.Looper.loop(Looper.java:342)
+                                                                                                    	at android.app.ActivityThread.main(ActivityThread.java:9634)
+                                                                                                    	at java.lang.reflect.Method.invoke(Native Method)
+                                                                                                    	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+                                                                                                    	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+---------------------------- PROCESS ENDED (6849) for package com.blaine.phonemirror ----------------------------
+
+Stopped thinking
+
+I need to have you give me a clean hand-off of what we are doing, what we have done, and what needs to be done please.
+
+Below is a clean technical hand-off of the Phone-to-Tablet mirror app effort so far. This is strictly operational status — no fluff.
+
+PHONE_MIRROR PROJECT — HAND-OFF SUMMARY
+1. Objective (Confirmed)
+Build a custom Android screen-mirror app so you can:
+
+Run games (ex: MTG Arena) on a Galaxy S21+
+
+Stream display to a Fire Tablet HD 10 (7th gen)
+
+Eventually support:
+
+Wireless mirroring via hotspot / LAN
+
+Low-latency interaction
+
+Control input passthrough (future phase)
+
+Primary motivation:
+
+Tablet lacks native app support
+
+Want a portable second display solution without proprietary apps.
+
+2. Current Architecture Direction
+Sender device (Galaxy S21+)
+Android app:
+
+Uses MediaProjection API
+
+Captures screen frames
+
+Runs foreground service for projection
+
+Intended output:
+
+Later: stream to tablet over network
+
+Receiver device (Fire Tablet)
+Not implemented yet.
+
+Expected eventual role:
+
+Receive video stream
+
+Render decoded frames
+
+Optionally send touch input back.
+
+3. Work Completed So Far
+Environment Setup
+✔ Android Studio installed and configured
+✔ New Kotlin project created (Phone_Mirror)
+✔ Device debugging confirmed working on S21+
+✔ Permissions workflow partially implemented
+✔ Foreground service skeleton created
+✔ MediaProjection request flow implemented
+
+Code State Improvements (today)
+Previously:
+
+Missing service declaration
+
+Manifest errors
+
+Kotlin unresolved references
+
+Projection service not defined
+
+Now:
+
+Manifest compiles cleanly
+
+Service class exists
+
+Notification permission handled
+
+App builds without red compile errors
+
+That is meaningful progress.
+
+4. Current Blocking Issue (Primary)
+Crash Root Cause
+ForegroundServiceDidNotStartInTimeException
+
+Specifically:
+
+Context.startForegroundService() did not then call Service.startForeground()
+Meaning:
+
+Android requires:
+
+Start foreground service
+
+Immediately call:
+
+startForeground(notificationId, notification)
+Your service is starting but NOT promoting to foreground fast enough or correctly.
+
+Android kills it.
+
+That prevents MediaProjection initialization.
+
+5. Secondary Observations From Logs
+These are NOT fatal:
+
+libpenguin.so not found → irrelevant artifact
+
+Graphics warnings → normal
+
+Notification permission now granted ✔
+
+Core issue remains service lifecycle timing.
+
+6. What Must Be Fixed Next (Concrete)
+A. ProjectionService implementation
+Must guarantee:
+
+Notification channel creation
+
+Immediate startForeground() call inside onCreate() or onStartCommand()
+
+No conditional delays
+
+No async wait before foreground promotion
+
+This is mandatory on Android 13–15.
+
+B. MediaProjection sequencing
+Correct order:
+
+User approves screen capture intent
+
+Start foreground service
+
+Promote to foreground immediately
+
+THEN create MediaProjection instance
+
+THEN create VirtualDisplay
+
+Right now that ordering is off.
+
+C. Notification robustness
+Samsung firmware is strict.
+
+Foreground notification must:
+
+Be ongoing
+
+Have proper importance level
+
+Use channel with at least LOW importance.
+
+7. What Is NOT Done Yet
+Receiver tablet side:
+Not started:
+
+Streaming transport protocol
+
+Decoder pipeline
+
+Rendering surface
+
+Input return channel
+
+This is Phase 2.
+
+8. Immediate Next Steps (Recommended Order)
+Step 1 — Stabilize sender app
+Goal:
+
+No crash after capture approval
+
+Foreground notification visible
+
+Screen capture active internally
+
+Without this, nothing else matters.
+
+Step 2 — Add basic frame output
+Even logging frame rate or dummy surface.
+
+Proof capture works.
+
+Step 3 — Implement transport layer
+Likely:
+
+WebRTC (best latency)
+or
+
+TCP MJPEG (simpler first pass)
+
+Step 4 — Tablet receiver app
+Separate Android project.
+
+9. Risk Factors / Known Friction Points
+You’re working against:
+
+Samsung OneUI service restrictions
+
+FireOS ecosystem fragmentation
+
+MediaProjection permission strictness
+
+None of this is unusual.
+
+10. Current Status Snapshot
+Project phase: Early sender implementation
+Build status: Compiles clean
+Runtime status: Crashes on foreground service timing
+Primary blocker: Service lifecycle compliance
+Receiver side: Not started
+
+11. Bottom Line Assessment
+You are NOT stuck.
+
+You are exactly at:
+
+First Android foreground media capture implementation hurdle.
+
+This is a normal stage.
+
+Fixing the service foreground promotion will unlock:
+
+Stable capture
+
+Real streaming work
+
+If you want next:
+
+I can produce a correct ProjectionService full file replacement
+
+Or a clean architecture roadmap
+
+Or help plan the tablet receiver.
+
+Just say.
+
+

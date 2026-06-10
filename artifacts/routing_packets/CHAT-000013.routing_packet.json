@@ -1,0 +1,151 @@
+{
+  "artifact_id": "ROUTING-CHAT-000013",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000013",
+  "extraction_report_id": "EXTRACTION-CHAT-000013",
+  "review_record_id": "REVIEW-CHAT-000013",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "Phone_Mirror",
+      "routing_destination": "Project: Phone_Mirror",
+      "routing_reason": "The evidence names Phone_Mirror as the custom Android screen-mirror project.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "PHONE_MIRROR PROJECT — HAND-OFF SUMMARY"
+    },
+    {
+      "item_label": "Phone_Mirror sender app",
+      "routing_destination": "Subproject: Phone_Mirror sender app",
+      "routing_reason": "The evidence identifies the Galaxy S21+ sender app as the active implementation area.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Sender device (Galaxy S21+)"
+    },
+    {
+      "item_label": "Phone_Mirror receiver app",
+      "routing_destination": "Subproject: Phone_Mirror receiver app",
+      "routing_reason": "The evidence identifies the Fire Tablet receiver role as future work.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Receiver device (Fire Tablet)"
+    },
+    {
+      "item_label": "Android MediaProjection screen capture",
+      "routing_destination": "Concept: Android MediaProjection screen capture",
+      "routing_reason": "The evidence identifies MediaProjection as the capture API.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Uses MediaProjection API"
+    },
+    {
+      "item_label": "Foreground service lifecycle compliance",
+      "routing_destination": "Process: foreground service lifecycle compliance",
+      "routing_reason": "The evidence identifies immediate foreground service promotion as the current blocker.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Context.startForegroundService() did not then call Service.startForeground()"
+    },
+    {
+      "item_label": "MediaProjection sequencing",
+      "routing_destination": "Process: MediaProjection sequencing",
+      "routing_reason": "The evidence provides the required sequence for capture initialization.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Correct order:"
+    },
+    {
+      "item_label": "Low-latency mirroring architecture",
+      "routing_destination": "Concept: low-latency mirroring architecture",
+      "routing_reason": "The evidence names wireless mirroring, low-latency interaction, and future input passthrough as eventual support goals.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Eventually support:"
+    },
+    {
+      "item_label": "Phase-based implementation",
+      "routing_destination": "Process: phased Phone_Mirror implementation",
+      "routing_reason": "The evidence recommends stabilizing sender capture before frame output, transport, and receiver work.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Immediate Next Steps (Recommended Order)"
+    },
+    {
+      "item_label": "Phone_Mirror handoff summary",
+      "routing_destination": "Artifact: Phone_Mirror handoff summary",
+      "routing_reason": "The raw evidence is a clean technical handoff of the project effort so far.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Below is a clean technical hand-off of the Phone-to-Tablet mirror app effort so far."
+    },
+    {
+      "item_label": "Logcat crash excerpt",
+      "routing_destination": "Artifact: Logcat crash excerpt",
+      "routing_reason": "The evidence includes a fatal exception trace for the current runtime blocker.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "FATAL EXCEPTION: main"
+    },
+    {
+      "item_label": "ProjectionService fix requirements",
+      "routing_destination": "Artifact: ProjectionService fix requirements",
+      "routing_reason": "The evidence lists concrete ProjectionService implementation requirements.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "ProjectionService implementation"
+    },
+    {
+      "item_label": "Current status snapshot",
+      "routing_destination": "Artifact: current Phone_Mirror status snapshot",
+      "routing_reason": "The evidence provides project phase, build status, runtime status, primary blocker, and receiver status.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Current Status Snapshot"
+    },
+    {
+      "item_label": "Sender app and MediaProjection lifecycle",
+      "routing_destination": "Overlap: sender app and MediaProjection lifecycle",
+      "routing_reason": "The evidence links sender app function to foreground service and MediaProjection sequencing.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "THEN create MediaProjection instance"
+    },
+    {
+      "item_label": "Phone_Mirror and gaming use case",
+      "routing_destination": "Overlap: Phone_Mirror and gaming use case",
+      "routing_reason": "The evidence ties the project to running games on a phone while using the tablet as a display.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Run games (ex: MTG Arena) on a Galaxy S21+"
+    },
+    {
+      "item_label": "Transport layer and receiver app",
+      "routing_destination": "Overlap: transport layer and receiver app",
+      "routing_reason": "The evidence links future receiver implementation to transport protocol selection.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "WebRTC (best latency)"
+    },
+    {
+      "item_label": "Android implementation and device policy friction",
+      "routing_destination": "Overlap: Android implementation and device policy friction",
+      "routing_reason": "The evidence identifies Samsung, FireOS, and MediaProjection restrictions as known friction points.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Risk Factors / Known Friction Points"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Final transport protocol",
+      "reason": "The evidence lists WebRTC and TCP MJPEG as options but does not select one.",
+      "evidence_excerpt": "WebRTC (best latency)"
+    },
+    {
+      "item_label": "Receiver implementation details",
+      "reason": "The receiver tablet side is explicitly not started.",
+      "evidence_excerpt": "Receiver tablet side: Not started:"
+    },
+    {
+      "item_label": "Control input passthrough design",
+      "reason": "Control input passthrough is described as a future phase, not implemented or specified.",
+      "evidence_excerpt": "Control input passthrough (future phase)"
+    },
+    {
+      "item_label": "ProjectionService exact code fix",
+      "reason": "The evidence identifies required behavior but does not include the final replacement code.",
+      "evidence_excerpt": "I can produce a correct ProjectionService full file replacement"
+    },
+    {
+      "item_label": "Whether foreground service timing fix is complete",
+      "reason": "The evidence says the runtime status still crashes on foreground service timing.",
+      "evidence_excerpt": "Runtime status: Crashes on foreground service timing"
+    }
+  ],
+  "created_at": "2026-06-10T04:45:05Z",
+  "schema_version": "mvs-1"
+}
