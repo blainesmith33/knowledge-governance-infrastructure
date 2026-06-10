@@ -1,0 +1,132 @@
+{
+  "artifact_id": "ROUTING-CHAT-000012",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000012",
+  "extraction_report_id": "EXTRACTION-CHAT-000012",
+  "review_record_id": "REVIEW-CHAT-000012",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "Voice Work Protocol",
+      "routing_destination": "Process: Voice Work Protocol",
+      "routing_reason": "The evidence frames this as a possible protocol for structured voice-based conceptual work.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "we can design a \"Voice Work Protocol v1.0\" tailored specifically to:"
+    },
+    {
+      "item_label": "Voice-first refinement for existing projects",
+      "routing_destination": "Process: voice-first project refinement",
+      "routing_reason": "The evidence proposes using voice refinement across existing projects but does not select a target.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Tell me which project you want optimized for voice-first refinement."
+    },
+    {
+      "item_label": "Cognitive offloading during dead time",
+      "routing_destination": "Concept: cognitive offloading during dead time",
+      "routing_reason": "The evidence identifies cognitive offloading during dead time as the objective.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Your objective is cognitive offloading during dead time, not document production."
+    },
+    {
+      "item_label": "Voice mode as conceptual layer only",
+      "routing_destination": "Governance Pattern: voice mode as conceptual layer only",
+      "routing_reason": "The evidence explicitly restricts voice mode to conceptual work rather than precision-dependent canonical work.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Voice mode = conceptual layer only."
+    },
+    {
+      "item_label": "Structured voice sessions",
+      "routing_destination": "Process: structured voice session pattern",
+      "routing_reason": "The evidence provides a structured pattern for voice sessions.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Use this pattern:"
+    },
+    {
+      "item_label": "Decision output discipline",
+      "routing_destination": "Governance Pattern: decision output discipline",
+      "routing_reason": "The evidence defines bounded outputs for voice sessions.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "During voice sessions, aim for:"
+    },
+    {
+      "item_label": "Exploratory versus operational voice use",
+      "routing_destination": "Decision: exploratory versus operational voice use",
+      "routing_reason": "The evidence identifies this as a future decision point.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Decide whether voice use is exploratory or operational."
+    },
+    {
+      "item_label": "Voice interaction configuration options",
+      "routing_destination": "Artifact: voice interaction configuration options",
+      "routing_reason": "The evidence compares native app voice mode, assistant launch routines, and automation options.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "There are two practical configurations depending on how integrated you want it."
+    },
+    {
+      "item_label": "Voice session pattern",
+      "routing_destination": "Artifact: voice session pattern",
+      "routing_reason": "The evidence provides a reusable pattern for voice session structure.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Use this pattern:"
+    },
+    {
+      "item_label": "Voice mode exclusion list",
+      "routing_destination": "Artifact: voice mode exclusion list",
+      "routing_reason": "The evidence lists categories that should not be attempted in voice mode.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Do not attempt:"
+    },
+    {
+      "item_label": "Future morning review options",
+      "routing_destination": "Artifact: future morning review options",
+      "routing_reason": "The evidence lists future options for deciding whether and how to formalize the workflow.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "When you’re ready in the morning, we can:"
+    },
+    {
+      "item_label": "Voice workflow and KGI governance discipline",
+      "routing_destination": "Overlap: voice workflow and KGI governance discipline",
+      "routing_reason": "The evidence connects voice work to forensic-grade discipline and bounded structure.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Given your preference for forensic-grade discipline, you need structure even in voice mode."
+    },
+    {
+      "item_label": "Voice workflow and existing project portfolio",
+      "routing_destination": "Overlap: voice workflow and existing project portfolio",
+      "routing_reason": "The evidence names existing project areas as possible targets for voice-first refinement.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "tailored specifically to:"
+    },
+    {
+      "item_label": "Voice work and later document execution",
+      "routing_destination": "Overlap: voice work and later document execution",
+      "routing_reason": "The evidence frames voice work as pre-structuring later keyboard-based execution.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Then when you return to the Steam Deck, execution becomes mechanical rather than exploratory."
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Whether Voice Work Protocol is adopted",
+      "reason": "The user explicitly described the idea as a brainstorming concept and deferred further work until morning.",
+      "evidence_excerpt": "This was kinda a brainstorming concept. Let me get back to you in the morning"
+    },
+    {
+      "item_label": "Allowed voice-session outputs",
+      "reason": "The evidence proposes decision outputs and lock summaries but also excludes precision-dependent canonical work; exact allowed outputs are not finalized.",
+      "evidence_excerpt": "Define strict boundaries for what is allowed in voice sessions."
+    },
+    {
+      "item_label": "Project target for voice-first refinement",
+      "reason": "The raw evidence lists possible target projects but no project is selected.",
+      "evidence_excerpt": "Tell me which project you want optimized for voice-first refinement."
+    },
+    {
+      "item_label": "Automation depth",
+      "reason": "The evidence mentions native voice mode, assistant routines, and automation stacks but does not select an implementation approach.",
+      "evidence_excerpt": "There are two practical configurations depending on how integrated you want it."
+    }
+  ],
+  "created_at": "2026-06-10T04:36:43Z",
+  "schema_version": "mvs-1"
+}
