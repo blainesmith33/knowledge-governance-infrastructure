@@ -1,0 +1,143 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000012",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000012",
+  "manifest_id": "MANIFEST-CHAT-000012",
+  "raw_chat_filename": "CHAT-000012.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "Voice Work Protocol",
+      "description": "A proposed protocol for using voice interaction with ChatGPT to perform structured conceptual work during downtime before later document or implementation work.",
+      "evidence_excerpt": "we can design a \"Voice Work Protocol v1.0\" tailored specifically to:",
+      "confidence": "MEDIUM",
+      "notes": "The evidence frames this as a possible future protocol, not as a completed or adopted project."
+    },
+    {
+      "label": "Voice-first refinement for existing projects",
+      "description": "A possible workflow for applying voice-based conceptual refinement to ALIP, UMB governance, grant portfolio structuring, Aletheia Forensis continuation, and hardware build planning.",
+      "evidence_excerpt": "Tell me which project you want optimized for voice-first refinement.",
+      "confidence": "LOW",
+      "notes": "The evidence lists possible target areas but does not select or implement one."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Cognitive offloading during dead time",
+      "description": "Using voice interaction to clarify concepts and decisions during low-document-production time so later keyboard work becomes more mechanical.",
+      "evidence_excerpt": "Your objective is cognitive offloading during dead time, not document production.",
+      "confidence": "HIGH",
+      "notes": "This is the central concept in the raw evidence."
+    },
+    {
+      "label": "Voice mode as conceptual layer only",
+      "description": "Voice interaction is framed as suitable for conceptual exploration and pre-structuring, but not for precision-dependent canonical work.",
+      "evidence_excerpt": "Voice mode = conceptual layer only.",
+      "confidence": "HIGH",
+      "notes": "The evidence explicitly states this boundary."
+    },
+    {
+      "label": "Structured voice sessions",
+      "description": "Voice sessions should begin with a declared session type, produce bounded outputs, and end with a lock summary.",
+      "evidence_excerpt": "Start each session with:",
+      "confidence": "HIGH",
+      "notes": "The evidence provides a structured pattern for voice work."
+    },
+    {
+      "label": "Decision output discipline",
+      "description": "Voice sessions should aim for binary decisions, locked definitions, explicit exclusions, risk identification, and structured outlines.",
+      "evidence_excerpt": "During voice sessions, aim for:",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies desired outputs from voice sessions."
+    },
+    {
+      "label": "Exploratory versus operational voice use",
+      "description": "The raw evidence says future work should decide whether voice use is exploratory or operational before formalizing a protocol.",
+      "evidence_excerpt": "Decide whether voice use is exploratory or operational.",
+      "confidence": "HIGH",
+      "notes": "This creates a clear unresolved classification boundary."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Voice interaction configuration options",
+      "description": "A comparison of native ChatGPT voice mode, assistant-level launch routines, and automation-tool workflows for Android and Galaxy Buds 2 Pro.",
+      "evidence_excerpt": "There are two practical configurations depending on how integrated you want it.",
+      "confidence": "HIGH",
+      "notes": "The evidence provides configuration options and constraints."
+    },
+    {
+      "label": "Voice session pattern",
+      "description": "A proposed pattern consisting of declaring session type, forcing decision outputs, and ending with a verbal lock summary.",
+      "evidence_excerpt": "Use this pattern:",
+      "confidence": "HIGH",
+      "notes": "This is a procedural artifact candidate, not a finalized SOP."
+    },
+    {
+      "label": "Voice mode exclusion list",
+      "description": "A list of work categories not appropriate for voice mode, including schema drafting, code review, file path decisions, tree edits, long canonical documents, and determinism envelope declarations.",
+      "evidence_excerpt": "Do not attempt:",
+      "confidence": "HIGH",
+      "notes": "The evidence directly lists excluded work."
+    },
+    {
+      "label": "Future morning review options",
+      "description": "A list of future decisions and tests for whether the voice workflow should be exploratory, operational, bounded by a minimal protocol, or useful for throughput.",
+      "evidence_excerpt": "When you’re ready in the morning, we can:",
+      "confidence": "HIGH",
+      "notes": "These are future options, not completed work."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Voice workflow and KGI governance discipline",
+      "description": "The evidence connects voice-based work to forensic-grade discipline by requiring structure even during exploratory voice sessions.",
+      "evidence_excerpt": "Given your preference for forensic-grade discipline, you need structure even in voice mode.",
+      "confidence": "HIGH",
+      "notes": "This overlap connects productivity workflow to governance discipline."
+    },
+    {
+      "label": "Voice workflow and existing project portfolio",
+      "description": "The evidence proposes that voice-first refinement could be tailored to ALIP, UMB governance, grant portfolio structuring, Aletheia Forensis continuation, and hardware build planning.",
+      "evidence_excerpt": "tailored specifically to:",
+      "confidence": "HIGH",
+      "notes": "The connection is explicit but not yet operationalized."
+    },
+    {
+      "label": "Voice work and later document execution",
+      "description": "The evidence frames voice work as pre-resolving conceptual structure so later Steam Deck work can focus on execution.",
+      "evidence_excerpt": "Then when you return to the Steam Deck, execution becomes mechanical rather than exploratory.",
+      "confidence": "HIGH",
+      "notes": "This overlap defines the handoff between voice thinking and written artifacts."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Whether Voice Work Protocol is adopted",
+      "reason": "The user explicitly described the idea as a brainstorming concept and deferred further work until morning.",
+      "evidence_excerpt": "This was kinda a brainstorming concept. Let me get back to you in the morning"
+    },
+    {
+      "label": "Exploratory or operational status",
+      "reason": "The raw evidence says this still needs to be decided.",
+      "evidence_excerpt": "Decide whether voice use is exploratory or operational."
+    },
+    {
+      "label": "Allowed voice-session outputs",
+      "reason": "The evidence proposes decision outputs and lock summaries but also excludes precision-dependent canonical work; exact allowed outputs are not finalized.",
+      "evidence_excerpt": "Define strict boundaries for what is allowed in voice sessions."
+    },
+    {
+      "label": "Project target for voice-first refinement",
+      "reason": "The raw evidence lists possible target projects but no project is selected.",
+      "evidence_excerpt": "Tell me which project you want optimized for voice-first refinement."
+    },
+    {
+      "label": "Automation depth",
+      "reason": "The evidence mentions native voice mode, assistant routines, and automation stacks but does not select an implementation approach.",
+      "evidence_excerpt": "There are two practical configurations depending on how integrated you want it."
+    }
+  ],
+  "created_at": "2026-06-10T04:36:43Z",
+  "schema_version": "mvs-1"
+}

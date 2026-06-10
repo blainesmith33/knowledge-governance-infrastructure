@@ -1,0 +1,11 @@
+{
+  "artifact_id": "REVIEW-CHAT-000012",
+  "artifact_type": "review_record",
+  "chat_id": "CHAT-000012",
+  "extraction_report_id": "EXTRACTION-CHAT-000012",
+  "review_status": "APPROVED",
+  "reviewer": "HUMAN_REVIEW",
+  "review_notes": "Extraction report reviewed during pilot processing. Evidence binding present. Unknowns appropriately recorded, including adoption status, exploratory versus operational status, allowed voice-session outputs, selected project target, and automation depth. No evidence fabrication detected. The extraction preserves the chat as exploratory workflow design rather than an adopted operational protocol. Approved for routing and archive processing.",
+  "created_at": "2026-06-10T04:36:43Z",
+  "schema_version": "mvs-1"
+}
