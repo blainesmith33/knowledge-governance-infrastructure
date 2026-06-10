@@ -1,0 +1,123 @@
+{
+  "artifact_id": "ROUTING-CHAT-000007",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000007",
+  "extraction_report_id": "EXTRACTION-CHAT-000007",
+  "review_record_id": "REVIEW-CHAT-000007",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "3/8-inch tamper-resistant fastener selection",
+      "routing_destination": "Project: 3/8-inch tamper-resistant fastener selection",
+      "routing_reason": "The chat centers on selecting 3/8-inch security bolts or related fasteners requiring special tools.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "are there any 3/8\" diameter security bolts that require a special tool to remove?"
+    },
+    {
+      "item_label": "Tamper-resistant fastener category",
+      "routing_destination": "Concept: tamper-resistant fastener category",
+      "routing_reason": "The evidence defines the general class of fasteners requiring special driver bits or sockets.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "tamper-resistant or tamper-proof fasteners"
+    },
+    {
+      "item_label": "Removable versus permanent security fasteners",
+      "routing_destination": "Concept: removable versus permanent fastener tradeoff",
+      "routing_reason": "The evidence distinguishes special-tool removable fasteners from permanent or destructive-removal options.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Whether it needs to be removable or permanent"
+    },
+    {
+      "item_label": "Special tool does not equal high security",
+      "routing_destination": "Concept: special-driver tamper resistance limitation",
+      "routing_reason": "The evidence warns that anyone with the correct bit can remove some security bolts.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Anyone with the correct bit can remove it"
+    },
+    {
+      "item_label": "Pin-in Torx 3/8-16 security bolt option",
+      "routing_destination": "Artifact: Pin-in Torx 3/8-16 security bolt option",
+      "routing_reason": "The evidence identifies Pin-in Torx as a common 3/8-16 security bolt requiring a hollow Torx bit.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Pin-in Torx (Security Torx)"
+    },
+    {
+      "item_label": "Spanner or snake-eye bolt option",
+      "routing_destination": "Artifact: spanner or snake-eye bolt option",
+      "routing_reason": "The evidence identifies two-hole spanner bolts requiring a two-pin driver bit.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Spanner / Snake-Eye Bolts"
+    },
+    {
+      "item_label": "Security hex bolt option",
+      "routing_destination": "Artifact: security hex bolt option",
+      "routing_reason": "The evidence identifies Allen-style center-pin security hex bolts requiring a hollow security hex bit.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Security Hex (Allen with Center Pin)"
+    },
+    {
+      "item_label": "Tri-wing or triangle drive option",
+      "routing_destination": "Artifact: tri-wing or triangle drive option",
+      "routing_reason": "The evidence identifies tri-wing or triangle drives as special-driver fastener options.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Tri-Wing / Triangle Drives"
+    },
+    {
+      "item_label": "One-way security bolt option",
+      "routing_destination": "Artifact: one-way security bolt option",
+      "routing_reason": "The evidence identifies one-way bolts as normally non-removable and requiring destructive removal tools.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "One-Way Security Bolts"
+    },
+    {
+      "item_label": "More difficult removal options",
+      "routing_destination": "Artifact: higher-tamper-resistance fastener options",
+      "routing_reason": "The evidence recommends Pin-Torx button heads, tri-groove security nuts, or breakaway shear bolts for harder removal.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "If you want something actually difficult to remove"
+    },
+    {
+      "item_label": "Security fastener selection and application requirements",
+      "routing_destination": "Overlap: fastener selection and application constraints",
+      "routing_reason": "The evidence says a specific recommendation depends on what is being secured, removability, and bolt length.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "What you're securing (panel, machine, structure, etc.)"
+    },
+    {
+      "item_label": "Structural strength and tamper resistance",
+      "routing_destination": "Overlap: structural use and tamper resistance",
+      "routing_reason": "The evidence describes Pin-in Torx as strong for structural use while also noting removal limitations.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Very strong (good for structural use)"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Application being secured",
+      "reason": "The raw evidence asks what is being secured but does not include the user's answer.",
+      "evidence_excerpt": "What you're securing (panel, machine, structure, etc.)"
+    },
+    {
+      "item_label": "Removable or permanent requirement",
+      "reason": "The evidence says fastener choice depends on whether removal is needed, but that requirement is not supplied.",
+      "evidence_excerpt": "Whether it needs to be removable or permanent"
+    },
+    {
+      "item_label": "Bolt length",
+      "reason": "The evidence asks for bolt length before recommending a specific fastener, but no length is provided.",
+      "evidence_excerpt": "Bolt length"
+    },
+    {
+      "item_label": "Thread pitch and material",
+      "reason": "The evidence references 3/8-16 as common, but the user's exact thread pitch, material, grade, and environment are not specified.",
+      "evidence_excerpt": "3/8-16 thread sizes"
+    },
+    {
+      "item_label": "Required tamper resistance level",
+      "reason": "The evidence distinguishes moderate tamper resistance from more difficult or permanent options, but the required level is not defined.",
+      "evidence_excerpt": "something actually difficult to remove"
+    }
+  ],
+  "created_at": "2026-06-10T03:11:29Z",
+  "schema_version": "mvs-1"
+}

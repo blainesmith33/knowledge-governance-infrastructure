@@ -1,0 +1,118 @@
+ChatGPT
+
+
+
+
+
+
+
+
+
+
+
+
+
+are there any 3/8" diameter security bolts that require a special tool to remove?
+
+Yes. 3/8-inch diameter security bolts absolutely exist and many styles require special driver bits or sockets to install or remove. These are generally called tamper-resistant or tamper-proof fasteners. 
+
+Below are the common 3/8" security bolt types you’ll encounter.
+
+1. Pin-in Torx (Security Torx)
+Most common security bolt in larger sizes like 3/8-16.
+
+Looks like a normal Torx star
+
+Has a small pin in the center
+
+Requires a Torx bit with a hole in the middle
+
+Example: 3/8-16 tamper-resistant Torx with center post bolts exist and are specifically designed so they cannot be removed with standard tools. 
+
+Pros
+
+Very strong (good for structural use)
+
+Common and easy to source
+
+Cons
+
+Anyone with the correct bit can remove it
+
+2. Spanner / Snake-Eye Bolts
+Also called two-hole security bolts.
+
+Head has two small holes
+
+Requires a spanner bit with two pins
+
+Used on public fixtures, signs, bathroom partitions, etc. 
+
+Pros
+
+Cheap
+
+Moderately tamper resistant
+
+Cons
+
+Not extremely secure if someone has the bit
+
+3. Security Hex (Allen with Center Pin)
+Looks like a regular Allen socket
+
+Has a pin in the center
+
+Requires a hollow security hex bit
+
+This prevents standard Allen keys from engaging the bolt. 
+
+4. Tri-Wing / Triangle Drives
+Three-lobed or triangular recess
+
+Requires a special tri-wing driver
+
+Often used in electronics or equipment housings. 
+
+5. One-Way Security Bolts
+Installed with a flat screwdriver
+
+Cannot be removed normally
+
+Requires destructive removal tools
+
+These are used where permanent installation is desired. 
+
+✅ Yes — 3/8-16 security bolts exist in many of these styles, especially:
+
+Pin-Torx
+
+Pin-Hex
+
+Spanner (snake-eye)
+
+Tri-groove / tri-wing
+
+One-way bolts
+
+They are commonly sold in 3/8-16 thread sizes, which is the standard 3/8-inch bolt thread.
+
+💡 If you want something actually difficult to remove, the best options are usually:
+
+Pin-Torx 3/8-16 button head
+
+Tri-groove security nuts
+
+Breakaway shear bolts (permanent)
+
+✔️ If you want, tell me:
+
+What you're securing (panel, machine, structure, etc.)
+
+Whether it needs to be removable or permanent
+
+Bolt length
+
+…and I can recommend the best specific 3/8 security fastener for the job.
+
+

@@ -1,0 +1,129 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000007",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000007",
+  "manifest_id": "MANIFEST-CHAT-000007",
+  "raw_chat_filename": "CHAT-000007.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "3/8-inch tamper-resistant fastener selection",
+      "description": "Identify suitable 3/8-inch security bolts or related fasteners requiring special tools, based on removability, strength, and application constraints.",
+      "evidence_excerpt": "are there any 3/8\" diameter security bolts that require a special tool to remove?",
+      "confidence": "HIGH",
+      "notes": "The chat is a focused selection/advisory exchange rather than a full project definition."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Tamper-resistant fastener category",
+      "description": "Security bolts that require special driver bits or sockets are generally called tamper-resistant or tamper-proof fasteners.",
+      "evidence_excerpt": "These are generally called tamper-resistant or tamper-proof fasteners.",
+      "confidence": "HIGH",
+      "notes": "This is the umbrella concept for the fastener types discussed."
+    },
+    {
+      "label": "Removable versus permanent security fasteners",
+      "description": "Different security fastener choices trade off authorized removability against difficulty of removal.",
+      "evidence_excerpt": "Whether it needs to be removable or permanent",
+      "confidence": "HIGH",
+      "notes": "The evidence distinguishes removable options like special-driver bolts from permanent options such as breakaway shear bolts."
+    },
+    {
+      "label": "Special tool does not equal high security",
+      "description": "Fasteners may require special tools while still being removable by anyone who has the correct bit or socket.",
+      "evidence_excerpt": "Anyone with the correct bit can remove it",
+      "confidence": "HIGH",
+      "notes": "This caveat is explicitly stated for Pin-in Torx and generally applies to other bit-based security fasteners."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Pin-in Torx 3/8-16 security bolt option",
+      "description": "A tamper-resistant Torx bolt with a center post requiring a Torx bit with a hole in the middle.",
+      "evidence_excerpt": "Pin-in Torx (Security Torx)",
+      "confidence": "HIGH",
+      "notes": "The evidence says this is common in larger sizes like 3/8-16 and can be strong for structural use."
+    },
+    {
+      "label": "Spanner or snake-eye bolt option",
+      "description": "A two-hole security bolt requiring a spanner bit with two pins.",
+      "evidence_excerpt": "Spanner / Snake-Eye Bolts",
+      "confidence": "HIGH",
+      "notes": "The evidence says these are used on public fixtures, signs, bathroom partitions, and similar applications."
+    },
+    {
+      "label": "Security hex bolt option",
+      "description": "An Allen-style socket with a center pin requiring a hollow security hex bit.",
+      "evidence_excerpt": "Security Hex (Allen with Center Pin)",
+      "confidence": "HIGH",
+      "notes": "The evidence explains that the center pin prevents standard Allen keys from engaging."
+    },
+    {
+      "label": "Tri-wing or triangle drive option",
+      "description": "A security drive using a three-lobed or triangular recess requiring a special tri-wing driver.",
+      "evidence_excerpt": "Tri-Wing / Triangle Drives",
+      "confidence": "MEDIUM",
+      "notes": "The evidence mentions these as common in electronics or equipment housings."
+    },
+    {
+      "label": "One-way security bolt option",
+      "description": "A bolt installed with a flat screwdriver that cannot be removed normally and requires destructive removal tools.",
+      "evidence_excerpt": "One-Way Security Bolts",
+      "confidence": "HIGH",
+      "notes": "The evidence presents this as appropriate where permanent installation is desired."
+    },
+    {
+      "label": "More difficult removal options",
+      "description": "Suggested stronger options include Pin-Torx 3/8-16 button head, tri-groove security nuts, and breakaway shear bolts.",
+      "evidence_excerpt": "If you want something actually difficult to remove",
+      "confidence": "HIGH",
+      "notes": "These are recommendations from the raw evidence, conditional on the user's application and removability needs."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Security fastener selection and application requirements",
+      "description": "The best security fastener depends on what is being secured, whether removal is required, and the bolt length.",
+      "evidence_excerpt": "What you're securing (panel, machine, structure, etc.)",
+      "confidence": "HIGH",
+      "notes": "The evidence asks for application details before selecting a specific fastener."
+    },
+    {
+      "label": "Structural strength and tamper resistance",
+      "description": "Some options, such as Pin-in Torx, are described as strong and suitable for structural use while still having removal caveats.",
+      "evidence_excerpt": "Very strong (good for structural use)",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence does not define load requirements or specific materials."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Application being secured",
+      "reason": "The raw evidence asks what is being secured but does not include the user's answer.",
+      "evidence_excerpt": "What you're securing (panel, machine, structure, etc.)"
+    },
+    {
+      "label": "Removable or permanent requirement",
+      "reason": "The evidence says fastener choice depends on whether removal is needed, but that requirement is not supplied.",
+      "evidence_excerpt": "Whether it needs to be removable or permanent"
+    },
+    {
+      "label": "Bolt length",
+      "reason": "The evidence asks for bolt length before recommending a specific fastener, but no length is provided.",
+      "evidence_excerpt": "Bolt length"
+    },
+    {
+      "label": "Thread pitch and material",
+      "reason": "The evidence references 3/8-16 as common, but the user's exact thread pitch, material, grade, and environment are not specified.",
+      "evidence_excerpt": "3/8-16 thread sizes"
+    },
+    {
+      "label": "Required tamper resistance level",
+      "reason": "The evidence distinguishes moderate tamper resistance from more difficult or permanent options, but the required level is not defined.",
+      "evidence_excerpt": "something actually difficult to remove"
+    }
+  ],
+  "created_at": "2026-06-10T03:11:29Z",
+  "schema_version": "mvs-1"
+}
