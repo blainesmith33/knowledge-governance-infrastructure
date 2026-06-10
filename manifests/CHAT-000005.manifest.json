@@ -1,0 +1,10 @@
+{
+  "schema_version": "mvs-1",
+  "artifact_id": "MANIFEST-CHAT-000005",
+  "artifact_type": "chat_manifest",
+  "chat_id": "CHAT-000005",
+  "source_label": "AFGI DMIPI Canonical Project Directories",
+  "raw_chat_path": "raw_chats/incoming/CHAT-000005.raw.txt",
+  "lifecycle_state": "REGISTERED",
+  "ownership_claim": "NONE"
+}

@@ -1,0 +1,11 @@
+{
+  "artifact_id": "REVIEW-CHAT-000006",
+  "artifact_type": "review_record",
+  "chat_id": "CHAT-000006",
+  "extraction_report_id": "EXTRACTION-CHAT-000006",
+  "review_status": "APPROVED",
+  "reviewer": "HUMAN_REVIEW",
+  "review_notes": "Extraction report reviewed during pilot processing. Evidence binding present. Unknowns appropriately recorded, including Steam Deck model selection, first-game selection, benchmark policy, determinism threshold, acceptance metrics, AI automation authority, and community profile authority. No evidence fabrication detected. Classification boundaries between project, profile artifact, architecture component, process, and governance principle remain governance-sensitive but acceptable for continued workflow processing. Approved for routing and archive processing.",
+  "created_at": "2026-06-10T02:23:39Z",
+  "schema_version": "mvs-1"
+}

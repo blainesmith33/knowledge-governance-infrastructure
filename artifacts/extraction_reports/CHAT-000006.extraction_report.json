@@ -1,0 +1,209 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000006",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000006",
+  "manifest_id": "MANIFEST-CHAT-000006",
+  "raw_chat_filename": "CHAT-000006.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "AI-assisted hardware-aware game optimization ecosystem",
+      "description": "A system that optimizes games for specific hardware and user preferences through telemetry, diagnosis, validated profiles, and personalized tradeoff management.",
+      "evidence_excerpt": "AI-assisted hardware-aware game optimization ecosystem",
+      "confidence": "HIGH",
+      "notes": "The raw evidence says the concept evolved beyond an FPS optimizer into this broader ecosystem."
+    },
+    {
+      "label": "Steam Deck single-game optimization v0",
+      "description": "A constrained first implementation targeting Steam Deck hardware and one game to build a deterministic optimization framework.",
+      "evidence_excerpt": "build a deterministic optimization framework around one controlled hardware target and one game",
+      "confidence": "HIGH",
+      "notes": "The raw evidence explicitly recommends this as the tractable project hand-off scope."
+    },
+    {
+      "label": "Evidence-backed personalized optimization",
+      "description": "A project framing centered on benchmark evidence, hardware capability reasoning, user preference negotiation, and reproducible optimization artifacts.",
+      "evidence_excerpt": "evidence-backed personalized optimization",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies this as the real product rather than AI changing settings."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Performance-quality spectrum",
+      "description": "Game optimization should support multiple validated targets rather than a single optimal profile.",
+      "evidence_excerpt": "What users really want is a performance–quality spectrum.",
+      "confidence": "HIGH",
+      "notes": "The evidence lists Performance, Balanced, Quality, Cinematic, Battery Saver, and Thermal Quiet."
+    },
+    {
+      "label": "Subjective preference modeling",
+      "description": "Optimization should account for user tolerance around stutter, blur, shadows, lighting, reflections, FPS, thermals, and image clarity.",
+      "evidence_excerpt": "The system should understand subjective tolerance.",
+      "confidence": "HIGH",
+      "notes": "This is a core distinction from conventional brute-force optimization."
+    },
+    {
+      "label": "Evidence-based optimization loop",
+      "description": "A controlled workflow observes performance, diagnoses issues, proposes changes, waits for user approval, applies, benchmarks, compares, and stores results.",
+      "evidence_excerpt": "observe → diagnose → propose → user approve → apply → benchmark → compare → store result",
+      "confidence": "HIGH",
+      "notes": "The raw evidence emphasizes user control and avoiding blind auto-tuning."
+    },
+    {
+      "label": "Hardware profile separation",
+      "description": "The system should separately model hardware and environment details such as CPU, GPU, VRAM, RAM, storage, OS, drivers, thermals, display specs, and device class.",
+      "evidence_excerpt": "1. Hardware Profile",
+      "confidence": "HIGH",
+      "notes": "This is one of three major data structures/components identified in the recap."
+    },
+    {
+      "label": "Game capability profile separation",
+      "description": "The system should explicitly model what settings, renderers, launch options, config files, benchmark procedures, dependencies, and problematic settings a game supports.",
+      "evidence_excerpt": "what settings ARE actually available with each game",
+      "confidence": "HIGH",
+      "notes": "The evidence warns against AI guessing available settings blindly."
+    },
+    {
+      "label": "Optimization result profile",
+      "description": "Validated recommendations should bind a specific hardware target, game, user goal, settings, measured performance, compatibility, and benchmark evidence.",
+      "evidence_excerpt": "3. Optimization Result Profile",
+      "confidence": "HIGH",
+      "notes": "This captures the output artifact model discussed in the raw evidence."
+    },
+    {
+      "label": "Community profiles as advisory until locally validated",
+      "description": "Shared profiles should not be authoritative until validated locally because cooling, power limits, drivers, and hardware implementations vary.",
+      "evidence_excerpt": "community profiles should probably be advisory until locally validated",
+      "confidence": "HIGH",
+      "notes": "This preserves authority separation for profile reuse."
+    },
+    {
+      "label": "Steam Deck as controlled v0 hardware target",
+      "description": "Steam Deck is strategically useful because of constrained hardware, thermal/power limits, Proton complexity, and user demand for per-game tuning.",
+      "evidence_excerpt": "Starting with the Steam Deck OLED or Steam Deck is strategically strong",
+      "confidence": "HIGH",
+      "notes": "The evidence recommends locking either LCD or OLED initially rather than supporting both unless necessary."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Multiple optimization target profiles",
+      "description": "Named optimization targets including Performance, Balanced, Quality, Cinematic, Battery Saver, and Thermal Quiet.",
+      "evidence_excerpt": "multiple validated targets:",
+      "confidence": "HIGH",
+      "notes": "These are profile categories rather than one universal optimum."
+    },
+    {
+      "label": "Settings impact knowledge table",
+      "description": "An example internal knowledge structure ranking settings by FPS cost, VRAM cost, visual impact, artifacts, CPU impact, and stutter likelihood.",
+      "evidence_excerpt": "Setting\tFPS Cost\tVisual Impact\tCommon Artifacts",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes examples such as shadows, texture quality, volumetric fog, and ray tracing reflections."
+    },
+    {
+      "label": "Hardware profile",
+      "description": "A structured data artifact describing the system hardware and environment.",
+      "evidence_excerpt": "Hardware Profile",
+      "confidence": "HIGH",
+      "notes": "The evidence lists included fields such as CPU, GPU, VRAM, RAM, storage, OS, drivers, thermals, and display specs."
+    },
+    {
+      "label": "Game capability profile",
+      "description": "A structured data artifact describing supported game settings, renderers, config paths, upscaling options, launch options, benchmark procedures, dependencies, and known problematic settings.",
+      "evidence_excerpt": "Game Capability Profile",
+      "confidence": "HIGH",
+      "notes": "This prevents blind guessing about what each game supports."
+    },
+    {
+      "label": "Optimization result profile",
+      "description": "A validated recommendation artifact for a specific hardware, game, and user target, including measured performance and benchmark evidence.",
+      "evidence_excerpt": "Optimization Result Profile",
+      "confidence": "HIGH",
+      "notes": "This is the reusable profile output artifact."
+    },
+    {
+      "label": "v0 subsystem architecture",
+      "description": "A subsystem list for hardware identity, game capability schema, telemetry and benchmark capture, optimization engine, profile artifact system, user preference layer, and governance/reproducibility.",
+      "evidence_excerpt": "Strong v0 Architecture",
+      "confidence": "HIGH",
+      "notes": "This is the architecture hand-off for the new project."
+    },
+    {
+      "label": "Candidate first-game list",
+      "description": "Potential first games for the Steam Deck v0, including Cyberpunk 2077, Baldur's Gate 3, Skyrim Special Edition, Red Dead Redemption 2, Helldivers 2, and Starfield.",
+      "evidence_excerpt": "Good candidates:",
+      "confidence": "MEDIUM",
+      "notes": "The evidence recommends Cyberpunk 2077 or Baldur's Gate 3, but no final game is selected."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Game optimization and KGI-style governance",
+      "description": "The optimization workflow overlaps with governance because it emphasizes evidence, user approval, determinism, reproducibility, and artifact authority.",
+      "evidence_excerpt": "This aligns heavily with your broader governance/determinism philosophy.",
+      "confidence": "HIGH",
+      "notes": "The raw evidence explicitly connects the optimization loop to governance and determinism."
+    },
+    {
+      "label": "Benchmarking framework and AI reasoning layer",
+      "description": "The system combines measurement-heavy benchmarking with AI interpretation of user preferences and tradeoff reasoning.",
+      "evidence_excerpt": "AI assisting interpretation and tradeoff reasoning",
+      "confidence": "HIGH",
+      "notes": "The evidence distinguishes the real product from AI changing settings."
+    },
+    {
+      "label": "Steam Deck optimization and Linux/Proton complexity",
+      "description": "The project overlaps game tuning, handheld constraints, SteamOS, Proton versions, and Linux-specific performance factors.",
+      "evidence_excerpt": "Proton versions (Linux/Steam Deck)",
+      "confidence": "HIGH",
+      "notes": "Steam Deck is treated as a strong first target partly because of Proton complexity."
+    },
+    {
+      "label": "Community profile sharing and local validation",
+      "description": "Shared optimization profiles overlap community knowledge with local evidence validation and authority controls.",
+      "evidence_excerpt": "Users could download profiles",
+      "confidence": "HIGH",
+      "notes": "The evidence says local validation remains necessary even for similar hardware."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Steam Deck model selection",
+      "reason": "The evidence recommends locking Steam Deck LCD or Steam Deck OLED initially, but does not choose one.",
+      "evidence_excerpt": "Steam Deck LCD or"
+    },
+    {
+      "label": "First game selection",
+      "reason": "Several games are listed and Cyberpunk 2077 or Baldur's Gate 3 are recommended, but no final game is selected.",
+      "evidence_excerpt": "My recommendation:"
+    },
+    {
+      "label": "Benchmark route policy",
+      "reason": "The evidence asks whether benchmark runs should use a fixed gameplay path, replay, or built-in benchmark, but does not decide.",
+      "evidence_excerpt": "Fixed gameplay path?"
+    },
+    {
+      "label": "Determinism threshold",
+      "reason": "The evidence says determinism policy should be locked early, but does not define how reproducible benchmark runs must be.",
+      "evidence_excerpt": "How reproducible must benchmark runs be?"
+    },
+    {
+      "label": "Acceptance metrics thresholds",
+      "reason": "The evidence lists metrics like 1% lows, frame pacing, stutter frequency, and thermal stabilization, but does not define pass/fail thresholds.",
+      "evidence_excerpt": "Average FPS alone is insufficient."
+    },
+    {
+      "label": "AI automation authority",
+      "reason": "The controlled loop includes user approval, but the extent of automatic application versus proposal-only behavior is not fully specified for later versions.",
+      "evidence_excerpt": "user approve → apply"
+    },
+    {
+      "label": "Community profile authority model details",
+      "reason": "The evidence says community profiles should probably be advisory until locally validated, but does not define the full authority model.",
+      "evidence_excerpt": "Can community profiles be authoritative?"
+    }
+  ],
+  "created_at": "2026-06-10T02:23:39Z",
+  "schema_version": "mvs-1"
+}

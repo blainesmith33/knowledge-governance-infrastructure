@@ -1,0 +1,178 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000005",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000005",
+  "manifest_id": "MANIFEST-CHAT-000005",
+  "raw_chat_filename": "CHAT-000005.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "AI Financial Governance Infrastructure",
+      "description": "AFGI is identified as the grant-ready replacement for Imperium Aletheiae, with a canonical directory and proposed PROJECT_STATUS.md header.",
+      "evidence_excerpt": "AFGI — AI Financial Governance Infrastructure",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the formal name, mission, program alignment, and canonical directory path."
+    },
+    {
+      "label": "Deterministic Media Integrity & Processing Infrastructure",
+      "description": "DMIPI is identified as the grant-ready replacement for Aletheia Forensis, with a canonical directory scaffold matching the AFGI pattern.",
+      "evidence_excerpt": "DMIPI — Deterministic Media Integrity & Processing Infrastructure",
+      "confidence": "HIGH",
+      "notes": "The raw evidence confirms the project name and canonical directory creation, but does not include a DMIPI PROJECT_STATUS.md body."
+    },
+    {
+      "label": "Deterministic AI Governance & Infrastructure Research Initiative",
+      "description": "DAIGRI is identified as the umbrella program aligning ALIP, DAIDP, AFGI, and DMIPI.",
+      "evidence_excerpt": "Deterministic AI Governance & Infrastructure Research Initiative (DAIGRI)",
+      "confidence": "HIGH",
+      "notes": "The umbrella identity is confirmed in the final naming recap."
+    },
+    {
+      "label": "AI Laboratory & Infrastructure Program",
+      "description": "ALIP is referenced as an existing project and standard scaffold pattern for the AFGI and DMIPI directories.",
+      "evidence_excerpt": "ALIP — AI Laboratory & Infrastructure Program",
+      "confidence": "MEDIUM",
+      "notes": "ALIP appears as an existing project name and scaffold reference, not the direct work target of this chat."
+    },
+    {
+      "label": "Deterministic AI Infrastructure Diagnostics Platform",
+      "description": "DAIDP is referenced as an existing project, standard scaffold pattern, and AFGI dependency.",
+      "evidence_excerpt": "DAIDP — Deterministic AI Infrastructure Diagnostics Platform",
+      "confidence": "MEDIUM",
+      "notes": "DAIDP appears as an existing project name and dependency, not the direct work target of this chat."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Canonical project directories",
+      "description": "Grant-facing project names are converted into canonical filesystem directory names at the drive root.",
+      "evidence_excerpt": "Canonical directories (grant-facing names in directory form)",
+      "confidence": "HIGH",
+      "notes": "The evidence defines AFGI and DMIPI directory paths explicitly."
+    },
+    {
+      "label": "Standard project scaffold",
+      "description": "AFGI and DMIPI use a shared top-level scaffold mirroring ALIP/DAIDP style while avoiding over-prescription.",
+      "evidence_excerpt": "Standard scaffold function (mirrors ALIP/DAIDP style without over-prescribing)",
+      "confidence": "HIGH",
+      "notes": "The scaffold includes charter, project_index, governance, architecture, grants, intellectual_property, milestones, risk_register, documentation, schemas, logs, data, validation, operations, and cross_project_interfaces."
+    },
+    {
+      "label": "Authoritative versus project-local status",
+      "description": "PROJECT_STATUS.md is marked project-local and non-authoritative compared with authoritative program locks.",
+      "evidence_excerpt": "Authority: Project-local status file (non-authoritative vs _authoritative_program locks)",
+      "confidence": "HIGH",
+      "notes": "This preserves authority separation between local status and locked program identity."
+    },
+    {
+      "label": "Grant-ready naming replacement",
+      "description": "Internal/codename-style names are mapped to grant-appropriate formal project names.",
+      "evidence_excerpt": "converted internal/codename-style names into grant-appropriate formal names",
+      "confidence": "HIGH",
+      "notes": "The chat specifically names AFGI as replacement for Imperium Aletheiae and DMIPI as replacement for Aletheia Forensis."
+    },
+    {
+      "label": "Lock-sheet directory assignment",
+      "description": "Future lock-sheet updates are planned to replace UNASSIGNED with the new canonical directories and record the decision.",
+      "evidence_excerpt": "replace UNASSIGNED with these new canonical directories",
+      "confidence": "MEDIUM",
+      "notes": "The evidence says this is a next step; it does not show completed lock-sheet updates."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "AFGI canonical directory scaffold",
+      "description": "A created root directory for ai-financial-governance-infrastructure with standard top-level subfolders and required top-level files.",
+      "evidence_excerpt": "=== Top-level of AFGI ===",
+      "confidence": "HIGH",
+      "notes": "The directory listing confirms scaffold contents including CURRENT_STATE.txt and PROJECT_STATUS.md."
+    },
+    {
+      "label": "DMIPI canonical directory scaffold",
+      "description": "A created root directory for deterministic-media-integrity-processing-infrastructure with standard top-level subfolders and required top-level files.",
+      "evidence_excerpt": "=== Top-level of DMIPI ===",
+      "confidence": "HIGH",
+      "notes": "The directory listing confirms scaffold contents including CURRENT_STATE.txt and PROJECT_STATUS.md."
+    },
+    {
+      "label": "AFGI PROJECT_STATUS.md draft",
+      "description": "A proposed authoritative project header for AFGI PROJECT_STATUS.md containing formal name, mission, program alignment, current state, milestones, and traceability.",
+      "evidence_excerpt": "cat > \"$P\" << 'EOF'",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the full content to write, but does not include the verification output after running it."
+    },
+    {
+      "label": "Canonical directory creation shell block",
+      "description": "A shell command block that defines AUTH, AFGI_DIR, DMIPI_DIR, creates roots, scaffolds subfolders, touches top-level files, and prints listings.",
+      "evidence_excerpt": "Run this block:",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the command block and partial/confirmed output."
+    },
+    {
+      "label": "Project naming recap",
+      "description": "A recap confirming the umbrella program and formal names for ALIP, DAIDP, AFGI, and DMIPI.",
+      "evidence_excerpt": "finalized these formal project names:",
+      "confidence": "HIGH",
+      "notes": "This is a summary artifact in the raw chat."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "AFGI and DAIDP dependency relationship",
+      "description": "AFGI is aligned to DAIGRI and lists DAIDP as a governance/diagnostics dependency.",
+      "evidence_excerpt": "DAIDP (governance/diagnostics platform)",
+      "confidence": "HIGH",
+      "notes": "The dependency is stated in the AFGI PROJECT_STATUS.md content."
+    },
+    {
+      "label": "AFGI and ALIP dependency relationship",
+      "description": "AFGI lists ALIP as a laboratory validation environment dependency.",
+      "evidence_excerpt": "ALIP (laboratory validation environment)",
+      "confidence": "HIGH",
+      "notes": "The dependency is stated in the AFGI PROJECT_STATUS.md content."
+    },
+    {
+      "label": "AFGI and DMIPI scaffold alignment",
+      "description": "AFGI and DMIPI are created together with matching canonical project scaffolds.",
+      "evidence_excerpt": "Create both roots",
+      "confidence": "HIGH",
+      "notes": "The chat treats the two directory creations as a paired migration step."
+    },
+    {
+      "label": "Formal public names and internal codename replacements",
+      "description": "AFGI and DMIPI are mapped from older internal project names into grant-ready formal names.",
+      "evidence_excerpt": "grant-ready replacement for Imperium Aletheiae",
+      "confidence": "HIGH",
+      "notes": "This overlap connects naming governance, migration, and grant-facing project identity."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Created canonical directories output clipped",
+      "reason": "The raw evidence states the Created canonical directories lines were clipped, although top-level listings confirm both roots are present.",
+      "evidence_excerpt": "Your pasted output clipped the “Created canonical directories” lines"
+    },
+    {
+      "label": "AFGI PROJECT_STATUS.md execution result",
+      "reason": "The raw evidence includes the command to write AFGI PROJECT_STATUS.md, but does not include the requested verification output after running it.",
+      "evidence_excerpt": "Paste the output here."
+    },
+    {
+      "label": "DMIPI PROJECT_STATUS.md content",
+      "reason": "The raw evidence says the next step is DMIPI PROJECT_STATUS.md, but its contents are not included.",
+      "evidence_excerpt": "next step = DMIPI PROJECT_STATUS.md"
+    },
+    {
+      "label": "Lock sheet update completion",
+      "reason": "The raw evidence states lock sheets will be updated later to replace UNASSIGNED, but does not show that update completed.",
+      "evidence_excerpt": "we’ll update the AFGI.md and DMIPI.md lock sheets"
+    },
+    {
+      "label": "Decision Record DR-0003 content",
+      "reason": "DR-0003 is referenced as the accompanying decision record, but its body is not included in the raw evidence.",
+      "evidence_excerpt": "record it via DR-0003"
+    }
+  ],
+  "created_at": "2026-06-10T01:58:31Z",
+  "schema_version": "mvs-1"
+}

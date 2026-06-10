@@ -1,0 +1,161 @@
+{
+  "artifact_id": "ROUTING-CHAT-000005",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000005",
+  "extraction_report_id": "EXTRACTION-CHAT-000005",
+  "review_record_id": "REVIEW-CHAT-000005",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "AI Financial Governance Infrastructure",
+      "routing_destination": "Project: AI Financial Governance Infrastructure",
+      "routing_reason": "The evidence identifies AFGI as a formal grant-ready project with mission, alignment, canonical directory, and status-file content.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AFGI — AI Financial Governance Infrastructure"
+    },
+    {
+      "item_label": "Deterministic Media Integrity & Processing Infrastructure",
+      "routing_destination": "Project: Deterministic Media Integrity & Processing Infrastructure",
+      "routing_reason": "The evidence identifies DMIPI as a formal grant-ready project with a canonical directory scaffold.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "DMIPI — Deterministic Media Integrity & Processing Infrastructure"
+    },
+    {
+      "item_label": "Deterministic AI Governance & Infrastructure Research Initiative",
+      "routing_destination": "Project: Deterministic AI Governance & Infrastructure Research Initiative",
+      "routing_reason": "The evidence identifies DAIGRI as the umbrella program aligning the named projects.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Deterministic AI Governance & Infrastructure Research Initiative (DAIGRI)"
+    },
+    {
+      "item_label": "Canonical project directories",
+      "routing_destination": "Concept: canonical project directory identity",
+      "routing_reason": "The evidence defines grant-facing names converted into canonical filesystem directories.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Canonical directories (grant-facing names in directory form)"
+    },
+    {
+      "item_label": "Standard project scaffold",
+      "routing_destination": "Concept: standard project scaffold convention",
+      "routing_reason": "The evidence defines a shared top-level scaffold that mirrors existing ALIP/DAIDP conventions.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "mirrors ALIP/DAIDP style without over-prescribing"
+    },
+    {
+      "item_label": "Authoritative versus project-local status",
+      "routing_destination": "Concept: authority separation for project status files",
+      "routing_reason": "The evidence explicitly marks PROJECT_STATUS.md as project-local and non-authoritative relative to program locks.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "non-authoritative vs _authoritative_program locks"
+    },
+    {
+      "item_label": "Grant-ready naming replacement",
+      "routing_destination": "Concept: grant-facing project naming",
+      "routing_reason": "The evidence describes converting internal or codename-style names into formal grant-appropriate names.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "converted internal/codename-style names into grant-appropriate formal names"
+    },
+    {
+      "item_label": "AFGI canonical directory scaffold",
+      "routing_destination": "Artifact: AFGI canonical directory scaffold",
+      "routing_reason": "The evidence includes a confirmed top-level listing for the AFGI scaffold.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "=== Top-level of AFGI ==="
+    },
+    {
+      "item_label": "DMIPI canonical directory scaffold",
+      "routing_destination": "Artifact: DMIPI canonical directory scaffold",
+      "routing_reason": "The evidence includes a confirmed top-level listing for the DMIPI scaffold.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "=== Top-level of DMIPI ==="
+    },
+    {
+      "item_label": "AFGI PROJECT_STATUS.md draft",
+      "routing_destination": "Artifact: AFGI PROJECT_STATUS.md draft",
+      "routing_reason": "The evidence includes full proposed content for the AFGI project status file.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "cat > \"$P\" << 'EOF'"
+    },
+    {
+      "item_label": "Canonical directory creation shell block",
+      "routing_destination": "Artifact: canonical directory creation command block",
+      "routing_reason": "The evidence includes a reusable shell block that creates the AFGI and DMIPI directory roots and scaffolds.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Run this block:"
+    },
+    {
+      "item_label": "Project naming recap",
+      "routing_destination": "Artifact: formal project naming recap",
+      "routing_reason": "The evidence includes a recap of umbrella and project names from the prior naming discussion.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "finalized these formal project names:"
+    },
+    {
+      "item_label": "AFGI and DAIDP dependency relationship",
+      "routing_destination": "Overlap: AFGI and DAIDP governance dependency",
+      "routing_reason": "The evidence lists DAIDP as a governance/diagnostics platform dependency for AFGI.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "DAIDP (governance/diagnostics platform)"
+    },
+    {
+      "item_label": "AFGI and ALIP dependency relationship",
+      "routing_destination": "Overlap: AFGI and ALIP validation dependency",
+      "routing_reason": "The evidence lists ALIP as the laboratory validation environment dependency for AFGI.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "ALIP (laboratory validation environment)"
+    },
+    {
+      "item_label": "AFGI and DMIPI scaffold alignment",
+      "routing_destination": "Overlap: AFGI and DMIPI scaffold alignment",
+      "routing_reason": "The evidence creates both project roots together with the same standard scaffold.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Create both roots"
+    },
+    {
+      "item_label": "Formal public names and internal codename replacements",
+      "routing_destination": "Overlap: public formal naming and internal codename migration",
+      "routing_reason": "The evidence maps AFGI and DMIPI from prior internal names into grant-ready formal names.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "grant-ready replacement for Imperium Aletheiae"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "AI Laboratory & Infrastructure Program",
+      "reason": "ALIP is referenced as an existing project and dependency, but it is not a direct work target of this chat.",
+      "evidence_excerpt": "ALIP — AI Laboratory & Infrastructure Program"
+    },
+    {
+      "item_label": "Deterministic AI Infrastructure Diagnostics Platform",
+      "reason": "DAIDP is referenced as an existing project and dependency, but it is not a direct work target of this chat.",
+      "evidence_excerpt": "DAIDP — Deterministic AI Infrastructure Diagnostics Platform"
+    },
+    {
+      "item_label": "Lock-sheet directory assignment",
+      "reason": "The lock-sheet update is described as a planned next step, but completion is not shown.",
+      "evidence_excerpt": "replace UNASSIGNED with these new canonical directories"
+    },
+    {
+      "item_label": "Created canonical directories output clipped",
+      "reason": "The output lines for created canonical directories were clipped even though later listings confirm both roots.",
+      "evidence_excerpt": "Your pasted output clipped the “Created canonical directories” lines"
+    },
+    {
+      "item_label": "AFGI PROJECT_STATUS.md execution result",
+      "reason": "The command and target content are present, but the verification output is absent.",
+      "evidence_excerpt": "Paste the output here."
+    },
+    {
+      "item_label": "DMIPI PROJECT_STATUS.md content",
+      "reason": "DMIPI PROJECT_STATUS.md is identified as the next step, but its content is not supplied.",
+      "evidence_excerpt": "next step = DMIPI PROJECT_STATUS.md"
+    },
+    {
+      "item_label": "Decision Record DR-0003 content",
+      "reason": "DR-0003 is referenced but not included.",
+      "evidence_excerpt": "record it via DR-0003"
+    }
+  ],
+  "created_at": "2026-06-10T01:58:31Z",
+  "schema_version": "mvs-1"
+}
