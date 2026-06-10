@@ -1,0 +1,116 @@
+{
+  "artifact_id": "ROUTING-CHAT-000009",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000009",
+  "extraction_report_id": "EXTRACTION-CHAT-000009",
+  "review_record_id": "REVIEW-CHAT-000009",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "ChatGPT conversation export workflow",
+      "routing_destination": "Project: ChatGPT conversation export workflow",
+      "routing_reason": "The evidence provides an official export procedure for retrieving conversation text and metadata.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "There is an official export. No scraping required."
+    },
+    {
+      "item_label": "Local chat export parsing pipeline",
+      "routing_destination": "Project: local ChatGPT export parsing pipeline",
+      "routing_reason": "The evidence identifies local parsing and conversion of exported data as possible next steps.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "How to parse the export programmatically"
+    },
+    {
+      "item_label": "Official export preferred over scraping",
+      "routing_destination": "Concept: official export preferred over scraping",
+      "routing_reason": "The evidence recommends official export as the cleanest and most durable path.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Best option (no scraping): use ChatGPT’s built-in export"
+    },
+    {
+      "item_label": "Provenance-preserving export",
+      "routing_destination": "Concept: provenance-preserving conversation export",
+      "routing_reason": "The evidence says export preserves timestamps, conversation IDs, message order, and structured metadata.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "The export preserves timestamps, conversation IDs, and message order."
+    },
+    {
+      "item_label": "Browser automation fragility",
+      "routing_destination": "Concept: browser automation fragility",
+      "routing_reason": "The evidence describes Playwright/Selenium scraping as fragile because UI changes and security prompts can break it.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Tools that “scrape” via Playwright/Selenium can work locally on Linux (SteamOS), but they’re fragile"
+    },
+    {
+      "item_label": "Avoid stealth or bypass automation",
+      "routing_destination": "Concept: avoid stealth or bypass automation",
+      "routing_reason": "The evidence warns that stealth automation or bypass techniques can create policy or terms risk.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "if Mistel uses “stealth” automation or bypass techniques, that can cross policy/terms lines quickly."
+    },
+    {
+      "item_label": "Official ChatGPT export procedure",
+      "routing_destination": "Artifact: official ChatGPT export procedure",
+      "routing_reason": "The evidence includes concrete steps for requesting an official ChatGPT data export.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Export Your ChatGPT Conversations (Official Method)"
+    },
+    {
+      "item_label": "Export contents expectation",
+      "routing_destination": "Artifact: ChatGPT export contents expectation",
+      "routing_reason": "The evidence describes typical files and metadata included in the export.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Typical export contents:"
+    },
+    {
+      "item_label": "Mistel assessment request",
+      "routing_destination": "Artifact: Mistel tool assessment request",
+      "routing_reason": "The evidence requests a repo URL or install snippet before making Steam Deck-specific claims about Mistel.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "paste the Mistel repo URL or a short snippet of its install instructions"
+    },
+    {
+      "item_label": "Chat export and KGI archive discipline",
+      "routing_destination": "Overlap: ChatGPT export and governance archive discipline",
+      "routing_reason": "The evidence ties official export to archival, parsing, ingestion, auditability, and reproducibility.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "suitable for archival, parsing, or ingestion into your governance/documentation pipeline"
+    },
+    {
+      "item_label": "Steam Deck local processing and official export",
+      "routing_destination": "Overlap: Steam Deck local processing and official export",
+      "routing_reason": "The evidence recommends official export as the acquisition method while allowing local parsing on Steam Deck afterward.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "If your constraint is “local only on Steam Deck”:"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Specific Mistel tool identity",
+      "reason": "The evidence says multiple things are called Mistel and asks for a repository URL or README snippet, but none is provided.",
+      "evidence_excerpt": "There are multiple things called “Mistel.”"
+    },
+    {
+      "item_label": "Mistel access method",
+      "reason": "The tool may be API-based or browser-automation-based, but the raw evidence does not establish which.",
+      "evidence_excerpt": "whether it’s API-based vs browser-automation"
+    },
+    {
+      "item_label": "Current ChatGPT export UI labels",
+      "reason": "The evidence says Data Controls may sometimes be labeled Privacy depending on UI version.",
+      "evidence_excerpt": "sometimes labeled Privacy depending on UI version"
+    },
+    {
+      "item_label": "Export delivery timing and link lifetime",
+      "reason": "The evidence gives typical timing and expiration language but does not guarantee exact delivery or expiration behavior.",
+      "evidence_excerpt": "usually within minutes, occasionally longer"
+    },
+    {
+      "item_label": "Local parsing implementation",
+      "reason": "The evidence offers local parsing as a next step but does not provide a concrete parser or conversion implementation.",
+      "evidence_excerpt": "How to convert it into clean Markdown/text"
+    }
+  ],
+  "created_at": "2026-06-10T03:49:13Z",
+  "schema_version": "mvs-1"
+}
