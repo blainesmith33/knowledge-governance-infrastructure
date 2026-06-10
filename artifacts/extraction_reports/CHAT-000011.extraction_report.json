@@ -1,0 +1,199 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000011",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000011",
+  "manifest_id": "MANIFEST-CHAT-000011",
+  "raw_chat_filename": "CHAT-000011.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "AI governance and infrastructure ecosystem",
+      "description": "A coherent ecosystem of AI governance, forensic infrastructure, creative AI infrastructure, local compute infrastructure, grant governance, and umbrella coordination.",
+      "evidence_excerpt": "You’re building a coherent AI governance + infrastructure ecosystem, not isolated projects.",
+      "confidence": "HIGH",
+      "notes": "This is the central synthesis of the raw evidence."
+    },
+    {
+      "label": "AI Forensic Governance Infrastructure",
+      "description": "A governance backbone for formal AI governance, artifact traceability, determinism enforcement, SOP discipline, and governed ChatGPT usage.",
+      "evidence_excerpt": "AI Forensic Governance Infrastructure (AFGI)",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as a governance OS for AI projects."
+    },
+    {
+      "label": "Digital Media Integrity Processing Infrastructure",
+      "description": "A technical forensic media platform for evidence fingerprinting, validation, identity resolution, duplicate detection, quality assessment, and deterministic workflows.",
+      "evidence_excerpt": "Digital Media Integrity Processing Infrastructure (DMIPI)",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as applied forensic AI infrastructure."
+    },
+    {
+      "label": "Aletheia Forensis System",
+      "description": "A flagship movie/media quality control archive implementation demonstrating deterministic artifact handling, schema enforcement, provenance tracking, and governance hardening.",
+      "evidence_excerpt": "Aletheia Forensis System",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies this as a reference implementation and credibility anchor."
+    },
+    {
+      "label": "CADENCE-AI",
+      "description": "An accessibility-focused AI-assisted music composition infrastructure project aligned with governed generative media workflows.",
+      "evidence_excerpt": "CADENCE-AI",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as a governance-compliant generative AI testbed."
+    },
+    {
+      "label": "AI Infrastructure Provisioning Platform",
+      "description": "A hardware and compute strategy layer for local inference, RAG, multi-model infrastructure, phased GPU workstations, and environmental planning.",
+      "evidence_excerpt": "AI Infrastructure Provisioning Platform (ALIP)",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as supporting operational autonomy and experimental scalability."
+    },
+    {
+      "label": "Grant Governance Framework",
+      "description": "A parallel operational layer for SOP-driven grant proposal lifecycle, defensibility, reproducibility, cross-project funding strategy, and institutional credibility.",
+      "evidence_excerpt": "Grant Governance Framework",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as an institutionalization layer."
+    },
+    {
+      "label": "UMB Cross-Project Governance Framework",
+      "description": "An organizational umbrella structure for shared templates, operating contracts, project intake, classification rules, coordination standards, and portfolio coherence.",
+      "evidence_excerpt": "UMB — Cross-Project Governance Framework",
+      "confidence": "HIGH",
+      "notes": "The evidence says this keeps projects aligned with governance standards."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Governance-first AI architecture",
+      "description": "Governance should be built into AI systems from the start rather than added later.",
+      "evidence_excerpt": "Governance-first architecture (not bolted on later)",
+      "confidence": "HIGH",
+      "notes": "This is a repeated strategic characteristic in the raw evidence."
+    },
+    {
+      "label": "Forensic-grade reliability",
+      "description": "AI outputs and workflows should be auditable, defensible, reproducible, and institutionally credible.",
+      "evidence_excerpt": "forensic-grade reliability, reproducibility, and institutional credibility",
+      "confidence": "HIGH",
+      "notes": "This is the common thread across projects."
+    },
+    {
+      "label": "Controlled autonomy under human oversight",
+      "description": "AI systems should operate with explicit human approval and oversight as a formal control layer.",
+      "evidence_excerpt": "Human oversight as a formal control layer",
+      "confidence": "HIGH",
+      "notes": "This aligns with the stated mission in the raw evidence."
+    },
+    {
+      "label": "Institutional funding credibility",
+      "description": "Grant-ready documentation, credibility, and funding strategy are part of the broader AI ecosystem.",
+      "evidence_excerpt": "Grant-ready documentation and credibility",
+      "confidence": "HIGH",
+      "notes": "This connects technical projects to grant governance."
+    },
+    {
+      "label": "Personal lab to institutional deployment pathway",
+      "description": "Infrastructure should be capable of scaling from personal lab experimentation to institutional deployment contexts.",
+      "evidence_excerpt": "Infrastructure capable of scaling from personal lab to institutional deployment",
+      "confidence": "HIGH",
+      "notes": "The raw evidence explicitly names this pathway."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Portfolio synthesis",
+      "description": "A structured summary of the user's active initiatives and their roles in a broader AI governance and infrastructure ecosystem.",
+      "evidence_excerpt": "Below is a precise synthesis across your active initiatives.",
+      "confidence": "HIGH",
+      "notes": "The raw evidence is itself a synthesis artifact."
+    },
+    {
+      "label": "Condensed system architecture",
+      "description": "A layered architecture grouping governance, technical implementation, infrastructure, and institutionalization layers.",
+      "evidence_excerpt": "Overall System Architecture (Condensed View)",
+      "confidence": "HIGH",
+      "notes": "The raw evidence provides the layer names and project assignments."
+    },
+    {
+      "label": "Plain-language ecosystem description",
+      "description": "A concise description of the user's work as a governed AI research and deployment ecosystem rather than hobby projects.",
+      "evidence_excerpt": "A fully governed AI research and deployment ecosystem",
+      "confidence": "HIGH",
+      "notes": "This is the final plain-language synthesis."
+    },
+    {
+      "label": "Future framing options",
+      "description": "Suggested next outputs include elevator description, funder-facing framing, ecosystem diagram explanation, risk/gap analysis, and priority roadmap synthesis.",
+      "evidence_excerpt": "If useful next, I can produce one of these:",
+      "confidence": "HIGH",
+      "notes": "These are offered options, not completed artifacts."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "AFGI and UMB governance relationship",
+      "description": "AFGI is described as the governance backbone while UMB provides cross-project coordination standards and shared operating contracts.",
+      "evidence_excerpt": "Governance Layer",
+      "confidence": "HIGH",
+      "notes": "Both are placed in the governance layer of the condensed architecture."
+    },
+    {
+      "label": "DMIPI and Aletheia Forensis relationship",
+      "description": "DMIPI is described as forensic media infrastructure, while Aletheia Forensis appears as a flagship or reference implementation within the ecosystem.",
+      "evidence_excerpt": "flagship implementation within that ecosystem",
+      "confidence": "HIGH",
+      "notes": "This relationship is explicit but may require later authority verification."
+    },
+    {
+      "label": "CADENCE-AI and governance-compliant generative AI",
+      "description": "CADENCE-AI extends governance principles into accessible creative AI and generative media workflows.",
+      "evidence_excerpt": "governance-compliant generative AI testbed",
+      "confidence": "HIGH",
+      "notes": "This shows cross-domain applicability of governance principles."
+    },
+    {
+      "label": "ALIP and all technical project execution",
+      "description": "ALIP supports operational autonomy and experimental scalability for the technical AI projects through local compute infrastructure.",
+      "evidence_excerpt": "This supports:",
+      "confidence": "HIGH",
+      "notes": "The evidence links ALIP to compute independence and throughput."
+    },
+    {
+      "label": "Grant governance and institutionalization",
+      "description": "Grant governance institutionalizes the ecosystem by making funding strategy, defensibility, and credibility part of operations.",
+      "evidence_excerpt": "An institutionalization layer for your AI ecosystem.",
+      "confidence": "HIGH",
+      "notes": "This connects portfolio strategy to technical credibility."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Authority status of synthesis",
+      "reason": "The raw evidence is a summary response, not an explicit lock sheet, charter, or binding governance artifact.",
+      "evidence_excerpt": "Please sum up what I am trying to build here with my projects."
+    },
+    {
+      "label": "AFGI naming authority",
+      "reason": "The raw evidence names AFGI in a portfolio synthesis, but this chat does not establish whether that name is a binding authoritative project name.",
+      "evidence_excerpt": "AI Forensic Governance Infrastructure (AFGI)"
+    },
+    {
+      "label": "DMIPI and Aletheia Forensis hierarchy",
+      "reason": "The raw evidence says Aletheia Forensis appears as a flagship implementation within the ecosystem but does not formally define its hierarchy relative to DMIPI.",
+      "evidence_excerpt": "This appears as a flagship implementation within that ecosystem."
+    },
+    {
+      "label": "Completed implementation claims",
+      "reason": "The raw evidence says Aletheia Forensis has completed implementation layers with locked subsystems, but this chat does not provide the underlying evidence for that completion.",
+      "evidence_excerpt": "Completed implementation layers with locked subsystems"
+    },
+    {
+      "label": "Exact active initiative list",
+      "reason": "The raw evidence summarizes active initiatives but does not establish whether the list is exhaustive or current.",
+      "evidence_excerpt": "across your active initiatives"
+    }
+  ],
+  "created_at": "2026-06-10T04:09:49Z",
+  "schema_version": "mvs-1"
+}

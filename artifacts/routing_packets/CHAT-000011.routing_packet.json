@@ -1,0 +1,193 @@
+{
+  "artifact_id": "ROUTING-CHAT-000011",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000011",
+  "extraction_report_id": "EXTRACTION-CHAT-000011",
+  "review_record_id": "REVIEW-CHAT-000011",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "AI governance and infrastructure ecosystem",
+      "routing_destination": "Project: AI governance and infrastructure ecosystem",
+      "routing_reason": "The evidence frames the work as a coherent ecosystem rather than isolated projects.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "You’re building a coherent AI governance + infrastructure ecosystem, not isolated projects."
+    },
+    {
+      "item_label": "AI Forensic Governance Infrastructure",
+      "routing_destination": "Project: AI Forensic Governance Infrastructure",
+      "routing_reason": "The evidence identifies AFGI as a primary technical infrastructure track and governance backbone.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI Forensic Governance Infrastructure (AFGI)"
+    },
+    {
+      "item_label": "Digital Media Integrity Processing Infrastructure",
+      "routing_destination": "Project: Digital Media Integrity Processing Infrastructure",
+      "routing_reason": "The evidence identifies DMIPI as a technical forensic media platform.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Digital Media Integrity Processing Infrastructure (DMIPI)"
+    },
+    {
+      "item_label": "Aletheia Forensis System",
+      "routing_destination": "Project: Aletheia Forensis System",
+      "routing_reason": "The evidence identifies Aletheia Forensis as a flagship implementation within the ecosystem.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Aletheia Forensis System"
+    },
+    {
+      "item_label": "CADENCE-AI",
+      "routing_destination": "Project: CADENCE-AI",
+      "routing_reason": "The evidence identifies CADENCE-AI as a distinct AI creative infrastructure project.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "CADENCE-AI"
+    },
+    {
+      "item_label": "AI Infrastructure Provisioning Platform",
+      "routing_destination": "Project: AI Infrastructure Provisioning Platform",
+      "routing_reason": "The evidence identifies ALIP as the hardware and compute strategy layer.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI Infrastructure Provisioning Platform (ALIP)"
+    },
+    {
+      "item_label": "Grant Governance Framework",
+      "routing_destination": "Project: Grant Governance Framework",
+      "routing_reason": "The evidence identifies a parallel grant governance operational layer.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant Governance Framework"
+    },
+    {
+      "item_label": "UMB Cross-Project Governance Framework",
+      "routing_destination": "Project: UMB Cross-Project Governance Framework",
+      "routing_reason": "The evidence identifies UMB as the organizational umbrella structure for cross-project governance.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "UMB — Cross-Project Governance Framework"
+    },
+    {
+      "item_label": "Governance-first AI architecture",
+      "routing_destination": "Concept: governance-first AI architecture",
+      "routing_reason": "The evidence identifies governance-first architecture as a core characteristic across projects.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Governance-first architecture (not bolted on later)"
+    },
+    {
+      "item_label": "Forensic-grade reliability",
+      "routing_destination": "Concept: forensic-grade AI reliability",
+      "routing_reason": "The evidence identifies forensic reliability, reproducibility, auditability, and credibility as the common thread.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "forensic-grade reliability, reproducibility, and institutional credibility"
+    },
+    {
+      "item_label": "Controlled autonomy under human oversight",
+      "routing_destination": "Concept: controlled AI autonomy under human oversight",
+      "routing_reason": "The evidence states that explicit human approval and oversight are formal control layers.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Human oversight as a formal control layer"
+    },
+    {
+      "item_label": "Institutional funding credibility",
+      "routing_destination": "Concept: institutional funding credibility",
+      "routing_reason": "The evidence links grant-ready documentation and credibility to the broader ecosystem.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant-ready documentation and credibility"
+    },
+    {
+      "item_label": "Personal lab to institutional deployment pathway",
+      "routing_destination": "Concept: personal lab to institutional deployment pathway",
+      "routing_reason": "The evidence identifies scaling from personal lab to institutional deployment as a key infrastructure characteristic.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Infrastructure capable of scaling from personal lab to institutional deployment"
+    },
+    {
+      "item_label": "Portfolio synthesis",
+      "routing_destination": "Artifact: portfolio synthesis",
+      "routing_reason": "The raw evidence is a structured synthesis across active initiatives.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Below is a precise synthesis across your active initiatives."
+    },
+    {
+      "item_label": "Condensed system architecture",
+      "routing_destination": "Artifact: condensed system architecture",
+      "routing_reason": "The evidence provides a layered architecture view of governance, implementation, infrastructure, and institutionalization.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Overall System Architecture (Condensed View)"
+    },
+    {
+      "item_label": "Plain-language ecosystem description",
+      "routing_destination": "Artifact: plain-language ecosystem description",
+      "routing_reason": "The evidence provides a concise description of the ecosystem as an AI research institution blueprint.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "A fully governed AI research and deployment ecosystem"
+    },
+    {
+      "item_label": "Future framing options",
+      "routing_destination": "Artifact: future framing options",
+      "routing_reason": "The evidence lists possible next outputs such as elevator description, funder framing, diagram explanation, risk/gap analysis, and roadmap synthesis.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "If useful next, I can produce one of these:"
+    },
+    {
+      "item_label": "AFGI and UMB governance relationship",
+      "routing_destination": "Overlap: AFGI and UMB governance relationship",
+      "routing_reason": "The evidence places AFGI and UMB together in the governance layer with different roles.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Governance Layer"
+    },
+    {
+      "item_label": "DMIPI and Aletheia Forensis relationship",
+      "routing_destination": "Overlap: DMIPI and Aletheia Forensis relationship",
+      "routing_reason": "The evidence describes Aletheia Forensis as a flagship implementation within the forensic media ecosystem.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "flagship implementation within that ecosystem"
+    },
+    {
+      "item_label": "CADENCE-AI and governance-compliant generative AI",
+      "routing_destination": "Overlap: CADENCE-AI and governed generative media",
+      "routing_reason": "The evidence says CADENCE-AI extends governance principles into accessible creative AI domains.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "governance-compliant generative AI testbed"
+    },
+    {
+      "item_label": "ALIP and all technical project execution",
+      "routing_destination": "Overlap: ALIP and technical project execution support",
+      "routing_reason": "The evidence frames ALIP as local compute infrastructure supporting operational autonomy and experimental scalability.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "This supports:"
+    },
+    {
+      "item_label": "Grant governance and institutionalization",
+      "routing_destination": "Overlap: grant governance and institutionalization",
+      "routing_reason": "The evidence says grant governance institutionalizes the AI ecosystem through funding strategy and credibility.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "An institutionalization layer for your AI ecosystem."
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Authority status of synthesis",
+      "reason": "The raw evidence is a summary response, not an explicit lock sheet, charter, or binding governance artifact.",
+      "evidence_excerpt": "Please sum up what I am trying to build here with my projects."
+    },
+    {
+      "item_label": "AFGI naming authority",
+      "reason": "The raw evidence names AFGI in a portfolio synthesis, but this chat does not establish whether that name is a binding authoritative project name.",
+      "evidence_excerpt": "AI Forensic Governance Infrastructure (AFGI)"
+    },
+    {
+      "item_label": "DMIPI and Aletheia Forensis hierarchy",
+      "reason": "The raw evidence says Aletheia Forensis appears as a flagship implementation within the ecosystem but does not formally define its hierarchy relative to DMIPI.",
+      "evidence_excerpt": "This appears as a flagship implementation within that ecosystem."
+    },
+    {
+      "item_label": "Completed implementation claims",
+      "reason": "The raw evidence says Aletheia Forensis has completed implementation layers with locked subsystems, but this chat does not provide the underlying evidence for that completion.",
+      "evidence_excerpt": "Completed implementation layers with locked subsystems"
+    },
+    {
+      "item_label": "Exact active initiative list",
+      "reason": "The raw evidence summarizes active initiatives but does not establish whether the list is exhaustive or current.",
+      "evidence_excerpt": "across your active initiatives"
+    }
+  ],
+  "created_at": "2026-06-10T04:09:49Z",
+  "schema_version": "mvs-1"
+}
