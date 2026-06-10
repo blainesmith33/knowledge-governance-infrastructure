@@ -1,0 +1,122 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000009",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000009",
+  "manifest_id": "MANIFEST-CHAT-000009",
+  "raw_chat_filename": "CHAT-000009.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "ChatGPT conversation export workflow",
+      "description": "Use ChatGPT's official account data export to retrieve conversation text and metadata for archival or local processing.",
+      "evidence_excerpt": "There is an official export. No scraping required.",
+      "confidence": "HIGH",
+      "notes": "The raw evidence presents official export as the safest and most durable path."
+    },
+    {
+      "label": "Local chat export parsing pipeline",
+      "description": "After official export, parse structured conversation files locally into clean text, Markdown, or governance archive inputs.",
+      "evidence_excerpt": "How to parse the export programmatically",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence offers this as a possible next step but does not provide implementation details."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Official export preferred over scraping",
+      "description": "Official data export is preferred because it avoids brittle scraping, policy risk, and UI selector breakage while preserving structured data.",
+      "evidence_excerpt": "Best option (no scraping): use ChatGPT’s built-in export",
+      "confidence": "HIGH",
+      "notes": "This is the core guidance repeated across the raw evidence."
+    },
+    {
+      "label": "Provenance-preserving export",
+      "description": "Structured export can preserve timestamps, conversation IDs, message order, and metadata useful for auditability and reproducibility.",
+      "evidence_excerpt": "The export preserves timestamps, conversation IDs, and message order.",
+      "confidence": "HIGH",
+      "notes": "This directly supports archival and governance workflows."
+    },
+    {
+      "label": "Browser automation fragility",
+      "description": "Browser automation using tools such as Playwright or Selenium can work locally but is fragile and may break due to UI changes or security prompts.",
+      "evidence_excerpt": "Tools that “scrape” via Playwright/Selenium can work locally on Linux (SteamOS), but they’re fragile",
+      "confidence": "HIGH",
+      "notes": "The evidence treats browser automation as second-best and riskier."
+    },
+    {
+      "label": "Avoid stealth or bypass automation",
+      "description": "Automation that uses stealth or bypass techniques can create policy or terms risk and should be avoided.",
+      "evidence_excerpt": "if Mistel uses “stealth” automation or bypass techniques, that can cross policy/terms lines quickly.",
+      "confidence": "HIGH",
+      "notes": "This is a governance boundary around extraction methods."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Official ChatGPT export procedure",
+      "description": "Step-by-step procedure: open Settings, go to Data Controls, click Export Data, confirm, and retrieve the emailed download link.",
+      "evidence_excerpt": "Export Your ChatGPT Conversations (Official Method)",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the exact user-facing export procedure."
+    },
+    {
+      "label": "Export contents expectation",
+      "description": "Typical export contents include JSON files with conversation text and metadata, possible HTML views, and account data.",
+      "evidence_excerpt": "Typical export contents:",
+      "confidence": "HIGH",
+      "notes": "The evidence describes expected export contents but uses typical/often language rather than guaranteeing exact contents."
+    },
+    {
+      "label": "Mistel assessment request",
+      "description": "A request to inspect the specific Mistel repository or README before giving Steam Deck-specific local execution guidance.",
+      "evidence_excerpt": "paste the Mistel repo URL or a short snippet of its install instructions",
+      "confidence": "HIGH",
+      "notes": "The raw evidence does not identify which Mistel project is meant."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Chat export and KGI archive discipline",
+      "description": "Official ChatGPT export aligns with auditability, reproducibility, archival, parsing, and ingestion into governance/documentation pipelines.",
+      "evidence_excerpt": "suitable for archival, parsing, or ingestion into your governance/documentation pipeline",
+      "confidence": "HIGH",
+      "notes": "The evidence explicitly connects export format to the user's governance workflow style."
+    },
+    {
+      "label": "Steam Deck local processing and official export",
+      "description": "The user wants local Steam Deck processing, while the evidence recommends official export followed by local parsing.",
+      "evidence_excerpt": "If your constraint is “local only on Steam Deck”:",
+      "confidence": "HIGH",
+      "notes": "This overlap separates acquisition method from local processing environment."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Specific Mistel tool identity",
+      "reason": "The evidence says multiple things are called Mistel and asks for a repository URL or README snippet, but none is provided.",
+      "evidence_excerpt": "There are multiple things called “Mistel.”"
+    },
+    {
+      "label": "Mistel access method",
+      "reason": "The tool may be API-based or browser-automation-based, but the raw evidence does not establish which.",
+      "evidence_excerpt": "whether it’s API-based vs browser-automation"
+    },
+    {
+      "label": "Current ChatGPT export UI labels",
+      "reason": "The evidence says Data Controls may sometimes be labeled Privacy depending on UI version.",
+      "evidence_excerpt": "sometimes labeled Privacy depending on UI version"
+    },
+    {
+      "label": "Export delivery timing and link lifetime",
+      "reason": "The evidence gives typical timing and expiration language but does not guarantee exact delivery or expiration behavior.",
+      "evidence_excerpt": "usually within minutes, occasionally longer"
+    },
+    {
+      "label": "Local parsing implementation",
+      "reason": "The evidence offers local parsing as a next step but does not provide a concrete parser or conversion implementation.",
+      "evidence_excerpt": "How to convert it into clean Markdown/text"
+    }
+  ],
+  "created_at": "2026-06-10T03:49:13Z",
+  "schema_version": "mvs-1"
+}
