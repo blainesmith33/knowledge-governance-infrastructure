@@ -1,0 +1,163 @@
+{
+  "artifact_id": "ROUTING-CHAT-000010",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000010",
+  "extraction_report_id": "EXTRACTION-CHAT-000010",
+  "review_record_id": "REVIEW-CHAT-000010",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "Grant Infrastructure & Funding Orchestration Layer",
+      "routing_destination": "Project: Grant Infrastructure & Funding Orchestration Layer",
+      "routing_reason": "The evidence proposes this as a functional name for a dedicated grant infrastructure project, while preserving that it is not formally locked.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant Infrastructure & Funding Orchestration Layer (GIFOL)"
+    },
+    {
+      "item_label": "Grant Operations Framework",
+      "routing_destination": "Project: Grant Operations Framework",
+      "routing_reason": "The evidence gives this as a simpler alternate name for the proposed grant operations framework.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant Operations Framework (GOF)"
+    },
+    {
+      "item_label": "UMB Cross-Project Governance Framework continuity chat",
+      "routing_destination": "Project: UMB Cross-Project Governance Framework continuity chat",
+      "routing_reason": "The evidence recommends this as the correct ChatGPT project slot for continuing the conversation.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "PROJECT: UMB — Cross-Project Governance Framework"
+    },
+    {
+      "item_label": "Grant activity as operational scaffolding",
+      "routing_destination": "Concept: grant activity as operational scaffolding",
+      "routing_reason": "The evidence says the grant layer should support projects and not become the flagship research project.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Treat it as operational scaffolding, not a research project."
+    },
+    {
+      "item_label": "Multi-project funding orchestration",
+      "routing_destination": "Concept: multi-project funding orchestration",
+      "routing_reason": "The evidence identifies central coordination across multiple initiatives as a reason to create a grant layer.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Multi-project funding orchestration"
+    },
+    {
+      "item_label": "Deliverable-to-subsystem mapping",
+      "routing_destination": "Concept: deliverable-to-subsystem mapping",
+      "routing_reason": "The evidence says mapping grant requirements to project subsystems prevents scope drift.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Map each grant requirement → project subsystem."
+    },
+    {
+      "item_label": "ChatGPT project classification as governance decision",
+      "routing_destination": "Concept: ChatGPT project classification governance",
+      "routing_reason": "The evidence distinguishes chat organization from disk storage and treats classification as a governance-layer decision.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "That’s a ChatGPT organizational decision, not a disk storage one."
+    },
+    {
+      "item_label": "Exploratory versus binding distinction",
+      "routing_destination": "Concept: exploratory versus binding migration classification",
+      "routing_reason": "The evidence explicitly classifies this chat as exploratory with directional alignment rather than binding.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Primarily exploratory with directional alignment."
+    },
+    {
+      "item_label": "Git index lock recovery",
+      "routing_destination": "Concept: Git index.lock recovery state",
+      "routing_reason": "The evidence shows a Git index lock failure and process check, but not a completed recovery.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "fatal: Unable to create"
+    },
+    {
+      "item_label": "Grant project subsystem outline",
+      "routing_destination": "Artifact: grant project subsystem outline",
+      "routing_reason": "The evidence provides named subsystem layers for a proposed grant project.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Core Subsystems of a Grant Project"
+    },
+    {
+      "item_label": "Minimum viable grant structure",
+      "routing_destination": "Artifact: minimum viable grant structure",
+      "routing_reason": "The evidence defines three initial artifacts for the grant layer.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Define only three artifacts initially:"
+    },
+    {
+      "item_label": "Chat classification header",
+      "routing_destination": "Artifact: ChatGPT classification header",
+      "routing_reason": "The evidence includes a copy-paste header for the next chat.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "CLASSIFICATION HEADER"
+    },
+    {
+      "item_label": "This-chat pre-migration audit",
+      "routing_destination": "Artifact: this-chat pre-migration audit",
+      "routing_reason": "The evidence contains a structured audit constrained to this chat only.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "This Chat Only — Decision Audit"
+    },
+    {
+      "item_label": "Git index.lock incident transcript",
+      "routing_destination": "Artifact: Git index.lock incident transcript",
+      "routing_reason": "The evidence includes terminal output showing the index.lock error and process check.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "index.lock': File exists."
+    },
+    {
+      "item_label": "Grant strategy and umbrella governance",
+      "routing_destination": "Overlap: grant strategy and umbrella governance",
+      "routing_reason": "The evidence recommends UMB Cross-Project Governance Framework because the chat covers cross-project grant positioning and governance implications.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Correct Project"
+    },
+    {
+      "item_label": "Grant operations and technical project phase planning",
+      "routing_destination": "Overlap: grant operations and subsystem phase planning",
+      "routing_reason": "The user's opening asks about correlating grant implementation with subsystem needs across project phases.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "correlates all the links between all the grant implementation through each subsystem"
+    },
+    {
+      "item_label": "Accessibility positioning and grant narrative",
+      "routing_destination": "Overlap: accessibility positioning and grant narrative",
+      "routing_reason": "The this-chat audit identifies accessibility as a conceptual cross-project grant narrative theme.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Accessibility should be considered across projects."
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Formal grant portfolio structure",
+      "reason": "The chat discusses a dedicated grant project, but the this-chat audit says no formal grant portfolio structure was finalized.",
+      "evidence_excerpt": "No charter, structure, or portfolio schema finalized."
+    },
+    {
+      "item_label": "Binding governance authority",
+      "reason": "The this-chat audit says authority was discussed conceptually but no formal authoritative governance artifact was created.",
+      "evidence_excerpt": "No authoritative governance artifact created."
+    },
+    {
+      "item_label": "SOP library creation in this chat",
+      "reason": "The this-chat audit says SOP work was referenced from other chats but no SOP documents were drafted or locked here.",
+      "evidence_excerpt": "No SOP documents drafted or locked here."
+    },
+    {
+      "item_label": "Umbrella structure change",
+      "reason": "The this-chat audit says no structural changes were finalized.",
+      "evidence_excerpt": "No structural changes."
+    },
+    {
+      "item_label": "Git index.lock resolution",
+      "reason": "The raw evidence shows the lock error and process check, but not whether the lock file was removed or the commit succeeded later.",
+      "evidence_excerpt": "it hangs after running that"
+    },
+    {
+      "item_label": "Exact final chat role",
+      "reason": "The migration classification recommendation says GOV or GRA hybrid, leaving a small classification ambiguity.",
+      "evidence_excerpt": "ROLE: GOV or GRA hybrid"
+    }
+  ],
+  "created_at": "2026-06-10T03:57:26Z",
+  "schema_version": "mvs-1"
+}

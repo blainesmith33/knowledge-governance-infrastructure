@@ -1,0 +1,169 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000010",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000010",
+  "manifest_id": "MANIFEST-CHAT-000010",
+  "raw_chat_filename": "CHAT-000010.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "Grant Infrastructure & Funding Orchestration Layer",
+      "description": "A proposed central grant operations framework that coordinates funding strategy, proposal standards, deliverable mapping, financial traceability, and reporting evidence across projects.",
+      "evidence_excerpt": "Grant Infrastructure & Funding Orchestration Layer (GIFOL)",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence recommends creating a dedicated grant infrastructure project, but later audit of this chat says no formal grant portfolio structure was locked in this chat."
+    },
+    {
+      "label": "Grant Operations Framework",
+      "description": "A simpler alternate name for the proposed grant operations framework.",
+      "evidence_excerpt": "Grant Operations Framework (GOF)",
+      "confidence": "MEDIUM",
+      "notes": "Presented as a project name suggestion, not a locked name."
+    },
+    {
+      "label": "UMB Cross-Project Governance Framework continuity chat",
+      "description": "A recommended ChatGPT classification slot for continuing grant positioning, lab formation, accessibility mandate, and cross-project governance work.",
+      "evidence_excerpt": "PROJECT: UMB — Cross-Project Governance Framework",
+      "confidence": "HIGH",
+      "notes": "The raw evidence gives a concrete classification header and says the discussion belongs in umbrella governance context."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Grant activity as operational scaffolding",
+      "description": "Grant infrastructure should support projects rather than become the flagship research project.",
+      "evidence_excerpt": "Treat it as operational scaffolding, not a research project.",
+      "confidence": "HIGH",
+      "notes": "This is a direct boundary around how to treat the proposed grant layer."
+    },
+    {
+      "label": "Multi-project funding orchestration",
+      "description": "A central grant layer can prevent duplicated proposals, inconsistent narratives, and funding misalignment across project phases.",
+      "evidence_excerpt": "Multi-project funding orchestration",
+      "confidence": "HIGH",
+      "notes": "The evidence states this is one condition under which a dedicated grant project makes sense."
+    },
+    {
+      "label": "Deliverable-to-subsystem mapping",
+      "description": "Grant requirements should map to specific project subsystems to prevent scope drift.",
+      "evidence_excerpt": "Map each grant requirement → project subsystem.",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies this as critical."
+    },
+    {
+      "label": "ChatGPT project classification as governance decision",
+      "description": "The conversation's placement in ChatGPT should be decided by role and project taxonomy rather than filesystem storage.",
+      "evidence_excerpt": "That’s a ChatGPT organizational decision, not a disk storage one.",
+      "confidence": "HIGH",
+      "notes": "This separates chat classification from repository/filesystem operations."
+    },
+    {
+      "label": "Exploratory versus binding distinction",
+      "description": "The current chat is evaluated as primarily exploratory with directional alignment, not binding governance commitment.",
+      "evidence_excerpt": "Primarily exploratory with directional alignment.",
+      "confidence": "HIGH",
+      "notes": "The later pre-migration audit explicitly corrects the scope to this chat only."
+    },
+    {
+      "label": "Git index lock recovery",
+      "description": "A Git index.lock error indicates a blocked commit state, with process checking used to assess whether another Git process is running.",
+      "evidence_excerpt": "fatal: Unable to create",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence includes the error and ps output but not a completed recovery action."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Grant project subsystem outline",
+      "description": "A conceptual outline containing funding intelligence, proposal standardization, deliverable mapping, financial traceability, and reporting/evidence archive layers.",
+      "evidence_excerpt": "Core Subsystems of a Grant Project",
+      "confidence": "HIGH",
+      "notes": "The raw evidence provides subsystem names and purposes."
+    },
+    {
+      "label": "Minimum viable grant structure",
+      "description": "A three-artifact starting point consisting of grant master index, template repository structure, and deliverable-to-subsystem mapping document.",
+      "evidence_excerpt": "Define only three artifacts initially:",
+      "confidence": "HIGH",
+      "notes": "The evidence recommends stopping there until a grant is actually in play."
+    },
+    {
+      "label": "Chat classification header",
+      "description": "A copy-paste classification header for the next ChatGPT chat: role GOV, project UMB Cross-Project Governance Framework, active status, and grant/lab formation context.",
+      "evidence_excerpt": "CLASSIFICATION HEADER",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the exact header fields."
+    },
+    {
+      "label": "This-chat pre-migration audit",
+      "description": "A structured decision audit answering whether this chat defined grant portfolio structure, first-class governance, SOP libraries, authority levels, umbrella changes, or binding commitments.",
+      "evidence_excerpt": "This Chat Only — Decision Audit",
+      "confidence": "HIGH",
+      "notes": "This artifact explicitly limits the evaluation to this chat."
+    },
+    {
+      "label": "Git index.lock incident transcript",
+      "description": "A terminal transcript showing a failed git add/commit due to an existing .git/index.lock and a process check showing gpg-agent but no Git process.",
+      "evidence_excerpt": "index.lock': File exists.",
+      "confidence": "HIGH",
+      "notes": "This is evidence of a local Git issue, not a KGI workflow action."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Grant strategy and umbrella governance",
+      "description": "The chat is recommended for UMB Cross-Project Governance Framework because it covers grant positioning, governance, credibility narrative, accessibility policy direction, and cross-project infrastructure.",
+      "evidence_excerpt": "Correct Project",
+      "confidence": "HIGH",
+      "notes": "The raw evidence explicitly excludes ALIP, DAIDP, CADENCE-AI, and BRS as primary classification targets."
+    },
+    {
+      "label": "Grant operations and technical project phase planning",
+      "description": "Grant strategy is discussed as correlating links between grant implementation and subsystem needs across project phases.",
+      "evidence_excerpt": "correlates all the links between all the grant implementation through each subsystem",
+      "confidence": "HIGH",
+      "notes": "This overlap is the user's initial framing."
+    },
+    {
+      "label": "Accessibility positioning and grant narrative",
+      "description": "The later audit identifies accessibility integration as a conceptual theme for grant narrative and cross-project positioning.",
+      "evidence_excerpt": "Accessibility should be considered across projects.",
+      "confidence": "MEDIUM",
+      "notes": "The raw evidence mentions accessibility in the audit but does not include the detailed accessibility discussion itself."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Formal grant portfolio structure",
+      "reason": "The chat discusses a dedicated grant project, but the this-chat audit says no formal grant portfolio structure was finalized.",
+      "evidence_excerpt": "No charter, structure, or portfolio schema finalized."
+    },
+    {
+      "label": "Binding governance authority",
+      "reason": "The this-chat audit says authority was discussed conceptually but no formal authoritative governance artifact was created.",
+      "evidence_excerpt": "No authoritative governance artifact created."
+    },
+    {
+      "label": "SOP library creation in this chat",
+      "reason": "The this-chat audit says SOP work was referenced from other chats but no SOP documents were drafted or locked here.",
+      "evidence_excerpt": "No SOP documents drafted or locked here."
+    },
+    {
+      "label": "Umbrella structure change",
+      "reason": "The this-chat audit says no structural changes were finalized.",
+      "evidence_excerpt": "No structural changes."
+    },
+    {
+      "label": "Git index.lock resolution",
+      "reason": "The raw evidence shows the lock error and process check, but not whether the lock file was removed or the commit succeeded later.",
+      "evidence_excerpt": "it hangs after running that"
+    },
+    {
+      "label": "Exact final chat role",
+      "reason": "The migration classification recommendation says GOV or GRA hybrid, leaving a small classification ambiguity.",
+      "evidence_excerpt": "ROLE: GOV or GRA hybrid"
+    }
+  ],
+  "created_at": "2026-06-10T03:57:26Z",
+  "schema_version": "mvs-1"
+}
