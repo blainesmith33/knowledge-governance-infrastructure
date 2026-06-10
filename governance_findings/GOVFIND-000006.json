@@ -1,0 +1,47 @@
+{
+  "artifact_id": "GOVFIND-000006",
+  "artifact_type": "governance_finding",
+  "source_chat_id": "CHAT-000008",
+  "purpose": "Record portfolio-governance, charter-authority, governance-artifact classification, and operational-governance concerns discovered during read-only content review without modifying KGI schemas, workflow logic, routing logic, or existing CHAT-000008 artifacts.",
+  "finding": "CHAT-000008 is broadly evidence-bound and schema-valid, but review identified recurring governance concerns involving portfolio hierarchy, governance artifact classification, charter authority boundaries, SOP library representation, and governance intent versus implemented control.",
+  "observed_concerns": [
+    {
+      "concern": "GRANT operational portfolio layer is routed as a project even though the evidence identifies it as a dedicated operational portfolio.",
+      "evidence_excerpt": "It is a dedicated operational portfolio.",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "GRANT SOP Master Index, Institutional Grant Governance Charter, and GRANT SOP Operational Implementation Layer are routed as projects even though the evidence frames them as governance artifacts, control artifacts, or operational frameworks.",
+      "evidence_excerpt": "This stabilizes: Governance coherence",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "Charter authority is treated too strongly without evidence of repository adoption, ratification, storage, or operational integration.",
+      "evidence_excerpt": "All grant governance artifacts derive authority from this document.",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: governance declarations inside chats may be mistaken for implemented authority structures.",
+      "evidence_excerpt": "Status: Foundational Governance Charter",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "SOP library appears to be a collection/ecosystem rather than a single artifact, creating potential completeness and discoverability ambiguity.",
+      "evidence_excerpt": "You have many SOPs but no:",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "Operational implementation layers may be confused with projects rather than governance frameworks.",
+      "evidence_excerpt": "Status: Operationalization Framework",
+      "source": "CHAT-000008 evidence and review finding"
+    },
+    {
+      "concern": "Auditability, provenance, and AI documentation requirements are governance objectives but should not be treated as implemented controls without supporting evidence.",
+      "evidence_excerpt": "AI involvement must be:",
+      "source": "CHAT-000008 evidence and review finding"
+    }
+  ],
+  "status": "OPEN",
+  "schema_status": "UNVALIDATED_NO_SCHEMA_PRESENT",
+  "notes": "This note preserves the finding for future governance review only. It does not propose schema changes, taxonomy changes, workflow changes, or KGI redesign."
+}

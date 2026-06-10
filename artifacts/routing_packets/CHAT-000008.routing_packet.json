@@ -1,0 +1,205 @@
+{
+  "artifact_id": "ROUTING-CHAT-000008",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000008",
+  "extraction_report_id": "EXTRACTION-CHAT-000008",
+  "review_record_id": "REVIEW-CHAT-000008",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "ChatGPT-assisted grant governance environment",
+      "routing_destination": "Project: ChatGPT-assisted grant governance environment",
+      "routing_reason": "The evidence identifies a forensic-grade SOP framework for using ChatGPT as a structured grant development and funding strategy environment.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "forensic-grade SOP framework for using ChatGPT as a structured grant development and funding strategy environment"
+    },
+    {
+      "item_label": "GRANT operational portfolio layer",
+      "routing_destination": "Project: GRANT operational portfolio layer",
+      "routing_reason": "The evidence establishes grant work as a dedicated operational portfolio layer distinct from umbrella and technical governance.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant work is not umbrella governance."
+    },
+    {
+      "item_label": "GRANT SOP Master Index",
+      "routing_destination": "Project: GRANT SOP Master Index",
+      "routing_reason": "The evidence identifies creating the Master Index as the immediate critical next step and authoritative control spine.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Create the GRANT SOP Master Index."
+    },
+    {
+      "item_label": "Institutional Grant Governance Charter",
+      "routing_destination": "Project: Institutional Grant Governance Charter",
+      "routing_reason": "The raw evidence includes a foundational governance charter defining authority and operational philosophy for grant work.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "INSTITUTIONAL GRANT GOVERNANCE CHARTER"
+    },
+    {
+      "item_label": "GRANT SOP Operational Implementation Layer",
+      "routing_destination": "Project: GRANT SOP Operational Implementation Layer",
+      "routing_reason": "The raw evidence includes an operationalization framework for executable checklists, templates, dashboards, and reporting.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "GRANT SOP OPERATIONAL IMPLEMENTATION LAYER"
+    },
+    {
+      "item_label": "Grant governance as institutional funding governance",
+      "routing_destination": "Concept: institutional funding governance maturity",
+      "routing_reason": "The evidence states the grant environment has matured from ad hoc support to institutional funding governance.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "ad-hoc proposal support → institutional funding governance"
+    },
+    {
+      "item_label": "SOP proliferation without a control spine",
+      "routing_destination": "Concept: SOP sprawl governance risk",
+      "routing_reason": "The evidence identifies lack of an authoritative index as the primary risk vector.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "SOP Proliferation Without a Control Spine"
+    },
+    {
+      "item_label": "AI tools are not authoritative decision agents",
+      "routing_destination": "Concept: AI non-authority in grant governance",
+      "routing_reason": "The charter defines AI as analytical, drafting, and synthesis support but not as an authoritative decision agent.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "They are not authoritative decision agents."
+    },
+    {
+      "item_label": "Grant governance and technical governance parallelism",
+      "routing_destination": "Concept: parallel grant and technical governance alignment",
+      "routing_reason": "The evidence requires grant governance to maintain narrative, evidence, and timeline alignment with technical projects.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Grant governance operates in parallel with technical project governance"
+    },
+    {
+      "item_label": "Umbrella template authority separation",
+      "routing_destination": "Concept: grant-specific versus umbrella template authority",
+      "routing_reason": "The evidence clarifies that this chat is scoped to GRANT governance, while umbrella templates belong elsewhere.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "this specific chat is scoped to the GRANT governance layer"
+    },
+    {
+      "item_label": "Governance operationalization",
+      "routing_destination": "Concept: measurable SOP operationalization",
+      "routing_reason": "The evidence says SOP compliance must become measurable and observable through structured operational controls.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "SOP compliance becomes measurable and observable."
+    },
+    {
+      "item_label": "GRANT SOP library",
+      "routing_destination": "Artifact: GRANT SOP library",
+      "routing_reason": "The evidence summarizes a comprehensive grant SOP stack across proposal lifecycle, portfolio governance, sponsor interface, risk, sustainability, compliance, and documentation.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Comprehensive GRANT SOP Library Built"
+    },
+    {
+      "item_label": "Institutional Grant Governance Charter document",
+      "routing_destination": "Artifact: Institutional Grant Governance Charter document",
+      "routing_reason": "The evidence contains the full charter text and an authoritative status declaration.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AUTHORITATIVE STATUS DECLARATION"
+    },
+    {
+      "item_label": "GRANT SOP Operational Implementation Layer document",
+      "routing_destination": "Artifact: GRANT SOP Operational Implementation Layer document",
+      "routing_reason": "The evidence contains the operational implementation layer through its ending marker.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "End of Operational Implementation Layer"
+    },
+    {
+      "item_label": "Opportunity Intake Checklist",
+      "routing_destination": "Artifact: Opportunity Intake Checklist",
+      "routing_reason": "The evidence defines the opportunity intake checklist and its output artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Opportunity Intake Checklist"
+    },
+    {
+      "item_label": "Proposal Development Checklist",
+      "routing_destination": "Artifact: Proposal Development Checklist",
+      "routing_reason": "The evidence defines the drafting-phase proposal development checklist and output artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Proposal Development Checklist"
+    },
+    {
+      "item_label": "Proposal Quality Assurance Checklist",
+      "routing_destination": "Artifact: Proposal Quality Assurance Checklist",
+      "routing_reason": "The evidence defines the pre-submission QA checklist and output artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Proposal Quality Assurance Checklist"
+    },
+    {
+      "item_label": "Submission Readiness Checklist",
+      "routing_destination": "Artifact: Submission Readiness Checklist",
+      "routing_reason": "The evidence defines the final submission readiness gate and output artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Submission Readiness Checklist"
+    },
+    {
+      "item_label": "Funding pipeline dashboard schema",
+      "routing_destination": "Artifact: Funding pipeline dashboard schema",
+      "routing_reason": "The evidence defines dashboard tracking fields, risk indicators, and portfolio analytics.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "FUNDING PIPELINE DASHBOARD SCHEMA"
+    },
+    {
+      "item_label": "Grant governance and technical project governance",
+      "routing_destination": "Overlap: grant governance and technical governance alignment",
+      "routing_reason": "The evidence says funding strategy must reflect technical implementation capacity.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Funding strategy must reflect actual implementation capacity."
+    },
+    {
+      "item_label": "AI provenance control and reviewer credibility",
+      "routing_destination": "Overlap: AI provenance and reviewer credibility",
+      "routing_reason": "The evidence connects documented AI involvement with reviewer and sponsor trust.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI involvement must be:"
+    },
+    {
+      "item_label": "Portfolio strategy and proposal lifecycle execution",
+      "routing_destination": "Overlap: portfolio strategy and proposal lifecycle execution",
+      "routing_reason": "The evidence requires individual proposals to align with portfolio strategy and risk management.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Individual proposals must align with portfolio strategy."
+    },
+    {
+      "item_label": "Grant-specific templates and umbrella template governance",
+      "routing_destination": "Overlap: grant template variants and umbrella template authority",
+      "routing_reason": "The evidence separates portfolio-specific grant templates from umbrella-layer master templates and shared formats.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Umbrella layer"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "GRANT SOP Master Index content",
+      "reason": "The Master Index is identified as the critical next step, but the actual index content is not included.",
+      "evidence_excerpt": "Create the GRANT SOP Master Index."
+    },
+    {
+      "item_label": "Individual SOP bodies",
+      "reason": "The raw evidence lists many SOP categories but does not include all underlying SOP documents.",
+      "evidence_excerpt": "near-complete operational SOP stack"
+    },
+    {
+      "item_label": "Operational tooling implementation state",
+      "reason": "The operational layer is drafted, but actual checklists, templates, dashboards, and repositories are not shown as implemented.",
+      "evidence_excerpt": "Otherwise SOPs remain conceptual."
+    },
+    {
+      "item_label": "Authority status of drafted charter in external repository",
+      "reason": "The charter text declares authority, but the raw evidence does not show where it was stored or formally adopted outside the chat.",
+      "evidence_excerpt": "All grant governance artifacts derive authority from this document."
+    },
+    {
+      "item_label": "Exact umbrella template repository location",
+      "reason": "The chat suggests likely umbrella locations but does not confirm the exact repository or directory.",
+      "evidence_excerpt": "Likely one of these:"
+    },
+    {
+      "item_label": "Funding pipeline dashboard implementation",
+      "reason": "Dashboard fields and metrics are specified conceptually, but no implemented dashboard artifact is shown.",
+      "evidence_excerpt": "Funding pipeline dashboard schema design"
+    }
+  ],
+  "created_at": "2026-06-10T03:31:32Z",
+  "schema_version": "mvs-1"
+}

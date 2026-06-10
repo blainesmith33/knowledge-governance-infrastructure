@@ -1,0 +1,211 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000008",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000008",
+  "manifest_id": "MANIFEST-CHAT-000008",
+  "raw_chat_filename": "CHAT-000008.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "ChatGPT-assisted grant governance environment",
+      "description": "A forensic-grade SOP framework for using ChatGPT as a structured grant development and funding strategy environment.",
+      "evidence_excerpt": "forensic-grade SOP framework for using ChatGPT as a structured grant development and funding strategy environment",
+      "confidence": "HIGH",
+      "notes": "The raw evidence identifies this as the primary objective."
+    },
+    {
+      "label": "GRANT operational portfolio layer",
+      "description": "A dedicated operational portfolio layer for grant work, distinct from umbrella governance and technical project governance.",
+      "evidence_excerpt": "Grant work is not umbrella governance.",
+      "confidence": "HIGH",
+      "notes": "The evidence says this corrected a structural ambiguity."
+    },
+    {
+      "label": "GRANT SOP Master Index",
+      "description": "A proposed authoritative control spine to organize SOPs, dependencies, lifecycle flow, and update tracking.",
+      "evidence_excerpt": "Create the GRANT SOP Master Index.",
+      "confidence": "HIGH",
+      "notes": "The raw evidence repeatedly identifies this as the critical next step."
+    },
+    {
+      "label": "Institutional Grant Governance Charter",
+      "description": "A foundational governance charter defining authority, operational philosophy, AI usage governance, portfolio strategy authority, compliance, archival authority, and change management.",
+      "evidence_excerpt": "INSTITUTIONAL GRANT GOVERNANCE CHARTER",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the full charter text."
+    },
+    {
+      "label": "GRANT SOP Operational Implementation Layer",
+      "description": "An operationalization framework converting grant SOPs into executable checklists, templates, dashboard fields, reporting structures, storage organization, and maturity progression.",
+      "evidence_excerpt": "GRANT SOP OPERATIONAL IMPLEMENTATION LAYER",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes the full operational implementation layer."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Grant governance as institutional funding governance",
+      "description": "The grant environment has moved from ad hoc proposal support to institutional funding governance.",
+      "evidence_excerpt": "ad-hoc proposal support → institutional funding governance",
+      "confidence": "HIGH",
+      "notes": "This is a key maturity assessment in the raw evidence."
+    },
+    {
+      "label": "SOP proliferation without a control spine",
+      "description": "A growing SOP library creates discoverability, dependency, version drift, and audit defensibility risks if not indexed.",
+      "evidence_excerpt": "SOP Proliferation Without a Control Spine",
+      "confidence": "HIGH",
+      "notes": "This is identified as the primary emerging risk vector."
+    },
+    {
+      "label": "AI tools are not authoritative decision agents",
+      "description": "AI may assist analysis, drafting, and synthesis but must not become the authority for grant decisions.",
+      "evidence_excerpt": "They are not authoritative decision agents.",
+      "confidence": "HIGH",
+      "notes": "This is explicitly stated in the charter AI usage governance section."
+    },
+    {
+      "label": "Grant governance and technical governance parallelism",
+      "description": "Grant governance operates in parallel with technical governance while maintaining narrative alignment, evidence consistency, and timeline synchronization.",
+      "evidence_excerpt": "Grant governance operates in parallel with technical project governance",
+      "confidence": "HIGH",
+      "notes": "The evidence emphasizes symmetry with deterministic infrastructure principles."
+    },
+    {
+      "label": "Umbrella template authority separation",
+      "description": "Grant-specific templates belong in the GRANT layer, while universal templates belong in umbrella governance or cross-project infrastructure.",
+      "evidence_excerpt": "this specific chat is scoped to the GRANT governance layer",
+      "confidence": "HIGH",
+      "notes": "The final exchange clarifies scope separation for template authority."
+    },
+    {
+      "label": "Governance operationalization",
+      "description": "SOP compliance should become measurable through checklists, standardized artifacts, documentation checkpoints, dashboards, and reporting structures.",
+      "evidence_excerpt": "SOP compliance becomes measurable and observable.",
+      "confidence": "HIGH",
+      "notes": "This is the core purpose of the operational implementation layer."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "GRANT SOP library",
+      "description": "A comprehensive SOP stack covering proposal lifecycle, funding strategy, portfolio governance, sponsor interface management, risk, sustainability, compliance, and documentation governance.",
+      "evidence_excerpt": "Comprehensive GRANT SOP Library Built",
+      "confidence": "HIGH",
+      "notes": "The raw evidence summarizes completed SOP coverage but does not include every individual SOP body."
+    },
+    {
+      "label": "Institutional Grant Governance Charter document",
+      "description": "A charter artifact establishing formal authority, philosophy, AI usage posture, portfolio strategy authority, compliance, archival authority, risk monitoring, and change management.",
+      "evidence_excerpt": "AUTHORITATIVE STATUS DECLARATION",
+      "confidence": "HIGH",
+      "notes": "The full charter text is present in the raw evidence."
+    },
+    {
+      "label": "GRANT SOP Operational Implementation Layer document",
+      "description": "An implementation artifact defining checklists, templates, dashboard schema fields, reporting structures, storage organization, enforcement mechanisms, and maturity progression.",
+      "evidence_excerpt": "End of Operational Implementation Layer",
+      "confidence": "HIGH",
+      "notes": "The full operational layer text is present in the raw evidence."
+    },
+    {
+      "label": "Opportunity Intake Checklist",
+      "description": "A required pre-proposal checklist covering opportunity documentation, strategic alignment, eligibility, sponsor priorities, risk screening, and feasibility.",
+      "evidence_excerpt": "Opportunity Intake Checklist",
+      "confidence": "HIGH",
+      "notes": "Output artifact is Opportunity Intake Record."
+    },
+    {
+      "label": "Proposal Development Checklist",
+      "description": "A drafting-phase checklist covering claim evidence, capability validation, AI content flagging, narrative coherence, and technical feasibility.",
+      "evidence_excerpt": "Proposal Development Checklist",
+      "confidence": "HIGH",
+      "notes": "Output artifact is Development Evidence Log."
+    },
+    {
+      "label": "Proposal Quality Assurance Checklist",
+      "description": "A pre-submission checklist covering claim verification, compliance, budget consistency, reviewer clarity, and cross-project alignment.",
+      "evidence_excerpt": "Proposal Quality Assurance Checklist",
+      "confidence": "HIGH",
+      "notes": "Output artifact is QA Certification Record."
+    },
+    {
+      "label": "Submission Readiness Checklist",
+      "description": "A final gate checklist covering version freeze, documentation completion, disclosure, sponsor protocol, and final approval authority.",
+      "evidence_excerpt": "Submission Readiness Checklist",
+      "confidence": "HIGH",
+      "notes": "Output artifact is Submission Authorization Record."
+    },
+    {
+      "label": "Funding pipeline dashboard schema",
+      "description": "A dashboard structure tracking sponsor agency, program, priority classification, proposal stage, probability, funding amount potential, resource commitment, risk indicators, and analytics.",
+      "evidence_excerpt": "FUNDING PIPELINE DASHBOARD SCHEMA",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes fields, risk indicators, and portfolio analytics."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Grant governance and technical project governance",
+      "description": "Grant governance must align narratives, evidence, and timelines with actual technical project status and implementation capacity.",
+      "evidence_excerpt": "Funding strategy must reflect actual implementation capacity.",
+      "confidence": "HIGH",
+      "notes": "This is central to credibility preservation."
+    },
+    {
+      "label": "AI provenance control and reviewer credibility",
+      "description": "AI usage must be documented where materially relevant and controlled to prevent unverifiable claims or obscured accountability.",
+      "evidence_excerpt": "AI involvement must be:",
+      "confidence": "HIGH",
+      "notes": "This connects AI governance with external reviewer and sponsor trust."
+    },
+    {
+      "label": "Portfolio strategy and proposal lifecycle execution",
+      "description": "Individual proposals must align with funding diversification, sponsor positioning, long-term posture, and risk exposure management.",
+      "evidence_excerpt": "Individual proposals must align with portfolio strategy.",
+      "confidence": "HIGH",
+      "notes": "This overlap connects operational proposal execution to portfolio-level governance."
+    },
+    {
+      "label": "Grant-specific templates and umbrella template governance",
+      "description": "Grant templates are portfolio-specific variants, while master templates and shared formats belong at the umbrella layer.",
+      "evidence_excerpt": "Umbrella layer",
+      "confidence": "HIGH",
+      "notes": "The final exchange explicitly distinguishes these layers."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "GRANT SOP Master Index content",
+      "reason": "The Master Index is identified as the critical next step, but the actual index content is not included.",
+      "evidence_excerpt": "Create the GRANT SOP Master Index."
+    },
+    {
+      "label": "Individual SOP bodies",
+      "reason": "The raw evidence lists many SOP categories but does not include all underlying SOP documents.",
+      "evidence_excerpt": "You now have a near-complete operational SOP stack"
+    },
+    {
+      "label": "Operational tooling implementation state",
+      "reason": "The operational layer is drafted, but actual checklists, templates, dashboards, and repositories are not shown as implemented.",
+      "evidence_excerpt": "Otherwise SOPs remain conceptual."
+    },
+    {
+      "label": "Authority status of drafted charter in external repository",
+      "reason": "The charter text declares authority, but the raw evidence does not show where it was stored or formally adopted outside the chat.",
+      "evidence_excerpt": "All grant governance artifacts derive authority from this document."
+    },
+    {
+      "label": "Exact umbrella template repository location",
+      "reason": "The chat suggests likely umbrella locations but does not confirm the exact repository or directory.",
+      "evidence_excerpt": "Likely one of these:"
+    },
+    {
+      "label": "Funding pipeline dashboard implementation",
+      "reason": "Dashboard fields and metrics are specified conceptually, but no implemented dashboard artifact is shown.",
+      "evidence_excerpt": "Funding pipeline dashboard schema design"
+    }
+  ],
+  "created_at": "2026-06-10T03:31:32Z",
+  "schema_version": "mvs-1"
+}
