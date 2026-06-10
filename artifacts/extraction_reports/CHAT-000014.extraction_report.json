@@ -1,0 +1,150 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000014",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000014",
+  "manifest_id": "MANIFEST-CHAT-000014",
+  "raw_chat_filename": "CHAT-000014.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "PhoneMirror Local Android Remote Control Infrastructure",
+      "description": "A possible standalone project for building a local Android remote-control system with viewing and touch control between phone and tablet.",
+      "evidence_excerpt": "PROJECT: PhoneMirror — Local Android Remote Control Infrastructure",
+      "confidence": "HIGH",
+      "notes": "The evidence frames this as the proper future project if revisited."
+    },
+    {
+      "label": "Phone Mirror Prototype Capture Layer",
+      "description": "A phase-zero prototype capture foundation based on MediaProjection and foreground service stabilization.",
+      "evidence_excerpt": "Phone Mirror — Prototype Capture Layer (Phase 0)",
+      "confidence": "HIGH",
+      "notes": "The evidence explicitly identifies this as the appropriate archive classification for current work."
+    },
+    {
+      "label": "MVP-Control v1",
+      "description": "A tightly scoped possible control MVP limited to same Wi-Fi, one-time pairing, 720p stream, tap and drag touch relay, open apps on both devices, and the user's phone and tablet only.",
+      "evidence_excerpt": "MVP-Control v1 (tight scope):",
+      "confidence": "MEDIUM",
+      "notes": "The evidence proposes this as a scope option but does not adopt it."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "View-only MVP",
+      "description": "A smaller phone-to-tablet display pipeline using MediaProjection, H.264 encoding, network transport, tablet decode, and display.",
+      "evidence_excerpt": "Scope A — View-only (phone → tablet)",
+      "confidence": "HIGH",
+      "notes": "The evidence distinguishes this from full control."
+    },
+    {
+      "label": "Full control remote desktop scope",
+      "description": "A larger tablet-to-phone control system requiring touch injection, control protocol, coordinate mapping, security, pairing, reliability, and permission handling.",
+      "evidence_excerpt": "Scope B — Full control (tablet → phone) (your actual goal)",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies this as the scope where complexity increases."
+    },
+    {
+      "label": "Scope drift without formal boundary",
+      "description": "The chat identifies that the work was treated as a small feature experiment despite actually being a remote desktop system.",
+      "evidence_excerpt": "What happened here is scope drift without a formal boundary.",
+      "confidence": "HIGH",
+      "notes": "This is the key governance-pressure concept in the raw evidence."
+    },
+    {
+      "label": "Build versus use existing tradeoff",
+      "description": "The evidence compares building a custom system against using existing remote-control tools such as scrcpy or commercial apps.",
+      "evidence_excerpt": "Pros / Cons: Build vs Use existing",
+      "confidence": "HIGH",
+      "notes": "The evidence provides explicit pros and cons."
+    },
+    {
+      "label": "Architecture-first restart",
+      "description": "If the project is revisited, the evidence recommends architecture first and no coding until architecture is frozen.",
+      "evidence_excerpt": "No coding until the architecture is frozen.",
+      "confidence": "HIGH",
+      "notes": "This is a proposed future discipline, not a completed decision record."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "ProjectionService.kt full replacement",
+      "description": "A proposed full Kotlin file replacement for ProjectionService, including foreground promotion, MediaProjection acquisition, and compatibility handling.",
+      "evidence_excerpt": "FULL REPLACEMENT — ProjectionService.kt",
+      "confidence": "HIGH",
+      "notes": "The raw evidence includes code content for the replacement."
+    },
+    {
+      "label": "Scope A versus Scope B breakdown",
+      "description": "A structured distinction between view-only mirroring and full remote-control implementation.",
+      "evidence_excerpt": "I should have framed this as two different scopes from the start:",
+      "confidence": "HIGH",
+      "notes": "The evidence provides the breakdown."
+    },
+    {
+      "label": "MVP-Control v1 constraints",
+      "description": "A proposed list of constraints for a local-only control MVP.",
+      "evidence_excerpt": "Same Wi-Fi only",
+      "confidence": "HIGH",
+      "notes": "The constraints are listed but not adopted."
+    },
+    {
+      "label": "Phone Mirror project parking summary",
+      "description": "A summary that identifies completed capture foundation work, missing remote-control subsystems, and the recommendation to park the effort as Phase 0.",
+      "evidence_excerpt": "Correct move",
+      "confidence": "HIGH",
+      "notes": "This is a handoff-style summary at the end of the chat."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Capture service and full remote-control system",
+      "description": "The evidence separates the MediaProjection capture service from the larger remote-control system involving streaming, tablet client, touch relay, accessibility injection, and network protocol.",
+      "evidence_excerpt": "That requires two independent subsystems:",
+      "confidence": "HIGH",
+      "notes": "This overlap is central to the scope clarification."
+    },
+    {
+      "label": "PhoneMirror and Android platform constraints",
+      "description": "The project overlaps with Android foreground services, MediaProjection permissions, AccessibilityService gesture injection, and OEM policy handling.",
+      "evidence_excerpt": "You will fight Android platform constraints continuously",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies these implementation constraints."
+    },
+    {
+      "label": "Prototype capture layer and future project governance",
+      "description": "The evidence says the current capture work should be archived as Phase 0 and future work should be treated as an actual project with scope, MVP constraints, architecture decisions, non-goals, milestones, and time boxing.",
+      "evidence_excerpt": "That’s a standalone project.",
+      "confidence": "HIGH",
+      "notes": "This overlap connects implementation status to future project governance."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Whether PhoneMirror becomes an active standalone project",
+      "reason": "The user says they will deal with it later, and the evidence recommends parking it.",
+      "evidence_excerpt": "I'll deal with this later."
+    },
+    {
+      "label": "Selected scope path",
+      "reason": "The evidence presents view-only MVP first versus control MVP immediately, but the user does not select either.",
+      "evidence_excerpt": "Pick one and I’ll lock the plan:"
+    },
+    {
+      "label": "Whether ProjectionService replacement was applied",
+      "reason": "The evidence includes a full replacement file but does not show that it was actually applied and tested after this chat.",
+      "evidence_excerpt": "Just replace ProjectionService.kt with the corrected full file below."
+    },
+    {
+      "label": "Streaming architecture choice",
+      "reason": "The evidence names WebRTC as fastest practical transport but does not lock a final transport decision.",
+      "evidence_excerpt": "Fastest practical transport: WebRTC"
+    },
+    {
+      "label": "Remote-control security and pairing model",
+      "reason": "The evidence identifies the need for security and pairing but does not define the model.",
+      "evidence_excerpt": "You need security / pairing so you don’t accidentally ship an open remote-control hole."
+    }
+  ],
+  "created_at": "2026-06-10T04:50:24Z",
+  "schema_version": "mvs-1"
+}

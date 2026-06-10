@@ -1,0 +1,10 @@
+{
+  "schema_version": "mvs-1",
+  "artifact_id": "MANIFEST-CHAT-000014",
+  "artifact_type": "chat_manifest",
+  "chat_id": "CHAT-000014",
+  "source_label": "Phone_Mirror Scope Boundary Review",
+  "raw_chat_path": "raw_chats/incoming/CHAT-000014.raw.txt",
+  "lifecycle_state": "REGISTERED",
+  "ownership_claim": "NONE"
+}

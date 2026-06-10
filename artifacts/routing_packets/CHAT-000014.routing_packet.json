@@ -1,0 +1,144 @@
+{
+  "artifact_id": "ROUTING-CHAT-000014",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000014",
+  "extraction_report_id": "EXTRACTION-CHAT-000014",
+  "review_record_id": "REVIEW-CHAT-000014",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "PhoneMirror Local Android Remote Control Infrastructure",
+      "routing_destination": "Project: PhoneMirror Local Android Remote Control Infrastructure",
+      "routing_reason": "The evidence names this as the proper future project if revisited.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "PROJECT: PhoneMirror — Local Android Remote Control Infrastructure"
+    },
+    {
+      "item_label": "Phone Mirror Prototype Capture Layer",
+      "routing_destination": "Subproject: Phone Mirror Prototype Capture Layer",
+      "routing_reason": "The evidence says the current work should be archived as a phase-zero capture layer.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Phone Mirror — Prototype Capture Layer (Phase 0)"
+    },
+    {
+      "item_label": "MVP-Control v1",
+      "routing_destination": "Subproject: MVP-Control v1",
+      "routing_reason": "The evidence proposes a constrained control MVP, but does not adopt it.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "MVP-Control v1 (tight scope):"
+    },
+    {
+      "item_label": "View-only MVP",
+      "routing_destination": "Concept: view-only MVP",
+      "routing_reason": "The evidence distinguishes view-only mirroring from full remote control.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Scope A — View-only (phone → tablet)"
+    },
+    {
+      "item_label": "Full control remote desktop scope",
+      "routing_destination": "Concept: full control remote desktop scope",
+      "routing_reason": "The evidence identifies full tablet-to-phone control as the larger actual goal.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Scope B — Full control (tablet → phone) (your actual goal)"
+    },
+    {
+      "item_label": "Scope drift without formal boundary",
+      "routing_destination": "Governance Pattern: scope drift without formal boundary",
+      "routing_reason": "The evidence explicitly identifies a scope boundary problem.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "What happened here is scope drift without a formal boundary."
+    },
+    {
+      "item_label": "Build versus use existing tradeoff",
+      "routing_destination": "Decision: build versus use existing",
+      "routing_reason": "The evidence compares building the system against using existing remote-control tools.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Pros / Cons: Build vs Use existing"
+    },
+    {
+      "item_label": "Architecture-first restart",
+      "routing_destination": "Governance Pattern: architecture-first restart",
+      "routing_reason": "The evidence recommends architecture-first treatment if the project is revisited.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "No coding until the architecture is frozen."
+    },
+    {
+      "item_label": "ProjectionService.kt full replacement",
+      "routing_destination": "Artifact: ProjectionService.kt full replacement",
+      "routing_reason": "The raw evidence includes a proposed full Kotlin file replacement.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "FULL REPLACEMENT — ProjectionService.kt"
+    },
+    {
+      "item_label": "Scope A versus Scope B breakdown",
+      "routing_destination": "Artifact: Scope A versus Scope B breakdown",
+      "routing_reason": "The evidence provides a structured breakdown of two different scopes.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "I should have framed this as two different scopes from the start:"
+    },
+    {
+      "item_label": "MVP-Control v1 constraints",
+      "routing_destination": "Artifact: MVP-Control v1 constraints",
+      "routing_reason": "The evidence lists constraints for a possible local-only control MVP.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Same Wi-Fi only"
+    },
+    {
+      "item_label": "Phone Mirror project parking summary",
+      "routing_destination": "Artifact: Phone Mirror project parking summary",
+      "routing_reason": "The evidence summarizes what is done, what is not built, and the recommendation to archive as Phase 0.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Correct move"
+    },
+    {
+      "item_label": "Capture service and full remote-control system",
+      "routing_destination": "Overlap: capture service and full remote-control system",
+      "routing_reason": "The evidence distinguishes the capture service from the larger remote-control system.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "That requires two independent subsystems:"
+    },
+    {
+      "item_label": "PhoneMirror and Android platform constraints",
+      "routing_destination": "Overlap: PhoneMirror and Android platform constraints",
+      "routing_reason": "The evidence links implementation difficulty to Android platform constraints.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "You will fight Android platform constraints continuously"
+    },
+    {
+      "item_label": "Prototype capture layer and future project governance",
+      "routing_destination": "Overlap: prototype capture layer and future project governance",
+      "routing_reason": "The evidence links the current prototype to a future need for defined project scope and architecture.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "That’s a standalone project."
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Whether PhoneMirror becomes an active standalone project",
+      "reason": "The user says they will deal with it later, and the evidence recommends parking it.",
+      "evidence_excerpt": "I'll deal with this later."
+    },
+    {
+      "item_label": "Selected scope path",
+      "reason": "The evidence presents view-only MVP first versus control MVP immediately, but the user does not select either.",
+      "evidence_excerpt": "Pick one and I’ll lock the plan:"
+    },
+    {
+      "item_label": "Whether ProjectionService replacement was applied",
+      "reason": "The evidence includes a full replacement file but does not show that it was actually applied and tested after this chat.",
+      "evidence_excerpt": "Just replace ProjectionService.kt with the corrected full file below."
+    },
+    {
+      "item_label": "Streaming architecture choice",
+      "reason": "The evidence names WebRTC as fastest practical transport but does not lock a final transport decision.",
+      "evidence_excerpt": "Fastest practical transport: WebRTC"
+    },
+    {
+      "item_label": "Remote-control security and pairing model",
+      "reason": "The evidence identifies the need for security and pairing but does not define the model.",
+      "evidence_excerpt": "You need security / pairing so you don’t accidentally ship an open remote-control hole."
+    }
+  ],
+  "created_at": "2026-06-10T04:50:24Z",
+  "schema_version": "mvs-1"
+}
