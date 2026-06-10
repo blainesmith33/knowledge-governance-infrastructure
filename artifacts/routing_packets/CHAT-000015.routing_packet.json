@@ -1,0 +1,144 @@
+{
+  "artifact_id": "ROUTING-CHAT-000015",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000015",
+  "extraction_report_id": "EXTRACTION-CHAT-000015",
+  "review_record_id": "REVIEW-CHAT-000015",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "30 ft by 22 ft shade barrier",
+      "routing_destination": "Project: 30 ft by 22 ft shade barrier",
+      "routing_reason": "The evidence describes a practical backyard shade barrier build and final design.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Below is the complete parts list for the 30 ft × 22 ft shade barrier based on the final design you settled on:"
+    },
+    {
+      "item_label": "Removable stake door",
+      "routing_destination": "Subproject: removable stake door",
+      "routing_reason": "The evidence identifies a door section using a PVC sleeve and removable stake.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "removable stake door"
+    },
+    {
+      "item_label": "Top tension line as primary structure",
+      "routing_destination": "Concept: top tension line as primary structure",
+      "routing_reason": "The evidence says the top wire rope is the real structure.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Your wire rope across the top is the real structure."
+    },
+    {
+      "item_label": "Frequent shade cloth attachment",
+      "routing_destination": "Process: frequent shade cloth attachment",
+      "routing_reason": "The evidence gives spacing guidance for zip ties along the top cable.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Zip-tie the cloth every 8–12 inches along the top cable."
+    },
+    {
+      "item_label": "Vertical slack for wind load",
+      "routing_destination": "Concept: vertical slack for wind load",
+      "routing_reason": "The evidence recommends slight vertical give to reduce wind-related tearing.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Leave ~1–2 inches of give so wind loads don’t rip grommets."
+    },
+    {
+      "item_label": "Guy line leverage",
+      "routing_destination": "Concept: guy line leverage",
+      "routing_reason": "The evidence explains why guy cable attachment should be high on the post.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Higher attachment point = better leverage against bending."
+    },
+    {
+      "item_label": "UV-rated fastening durability",
+      "routing_destination": "Concept: UV-rated fastening durability",
+      "routing_reason": "The evidence recommends UV-rated zip ties because ordinary zip ties become brittle in sun.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Cheap zip ties become brittle in sun within a year."
+    },
+    {
+      "item_label": "Full shade barrier parts list",
+      "routing_destination": "Artifact: full shade barrier parts list",
+      "routing_reason": "The evidence provides a final material summary and quantities.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Final Material Summary"
+    },
+    {
+      "item_label": "Guy cable attachment options",
+      "routing_destination": "Artifact: guy cable attachment options",
+      "routing_reason": "The evidence compares three hardware methods for connecting guy cable to a T-post.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "There are three common methods."
+    },
+    {
+      "item_label": "Recommended cable clamp loop method",
+      "routing_destination": "Artifact: recommended cable clamp loop method",
+      "routing_reason": "The evidence recommends using a cable clamp loop for this setup.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Use Method 1 (cable clamp loop)."
+    },
+    {
+      "item_label": "Estimated remaining material cost",
+      "routing_destination": "Artifact: estimated remaining material cost",
+      "routing_reason": "The evidence provides a rough remaining materials estimate.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Total remaining materials usually land around:"
+    },
+    {
+      "item_label": "Top cable and T-post structure",
+      "routing_destination": "Overlap: top cable and T-post structure",
+      "routing_reason": "The evidence describes how the top cable and posts share structural roles.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "10' stakes → main structure"
+    },
+    {
+      "item_label": "Guy cables and rear corner stability",
+      "routing_destination": "Overlap: guy cables and rear corner stability",
+      "routing_reason": "The evidence links rear corner guy cables to racking resistance.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "guy cables on rear corners → prevents racking"
+    },
+    {
+      "item_label": "House anchors and side pull resistance",
+      "routing_destination": "Overlap: house anchors and side pull resistance",
+      "routing_reason": "The evidence says the house anchor prevents sideways pull.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "house anchor → prevents sideways pull"
+    },
+    {
+      "item_label": "Door hardware and shade cloth movement",
+      "routing_destination": "Overlap: door hardware and shade cloth movement",
+      "routing_reason": "The evidence connects the removable stake door to preventing shade cloth bunching.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "so the cloth doesn't bunch up when you open it"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Exact door-smoothing trick",
+      "reason": "The evidence offers to show a trick for the door section but does not provide it.",
+      "evidence_excerpt": "I can also show you one trick that will make the door section you’re building with the removable stake work much smoother"
+    },
+    {
+      "item_label": "T-post anti-twist trick",
+      "reason": "The evidence mentions a farmer trick to keep T-posts from twisting but does not describe it.",
+      "evidence_excerpt": "a very useful trick farmers use to keep T-posts from twisting under cable tension"
+    },
+    {
+      "item_label": "Two wind-strength improvements",
+      "reason": "The evidence offers two small changes for wind strength but does not list them.",
+      "evidence_excerpt": "two small changes that will make this structure dramatically stronger in wind"
+    },
+    {
+      "item_label": "Final purchased material quantities",
+      "reason": "The parts list includes recommended quantities but does not confirm what was purchased.",
+      "evidence_excerpt": "Quantities include a little margin so you are not short during installation."
+    },
+    {
+      "item_label": "Actual final cost",
+      "reason": "The evidence provides a rough estimate, not a confirmed cost.",
+      "evidence_excerpt": "Estimated Cost (rough)"
+    }
+  ],
+  "created_at": "2026-06-10T04:57:48Z",
+  "schema_version": "mvs-1"
+}
