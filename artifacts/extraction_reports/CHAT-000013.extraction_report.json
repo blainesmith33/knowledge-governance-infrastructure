@@ -1,0 +1,157 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000013",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000013",
+  "manifest_id": "MANIFEST-CHAT-000013",
+  "raw_chat_filename": "CHAT-000013.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "Phone_Mirror",
+      "description": "A custom Android screen-mirror app intended to stream a Galaxy S21+ display to a Fire Tablet HD 10.",
+      "evidence_excerpt": "PHONE_MIRROR PROJECT — HAND-OFF SUMMARY",
+      "confidence": "HIGH",
+      "notes": "This is the central project named in the handoff."
+    },
+    {
+      "label": "Phone_Mirror sender app",
+      "description": "The Galaxy S21+ Android sender app using MediaProjection, a foreground service, and later network streaming.",
+      "evidence_excerpt": "Sender device (Galaxy S21+)",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies this as the active implementation area."
+    },
+    {
+      "label": "Phone_Mirror receiver app",
+      "description": "A future Fire Tablet receiver app expected to receive video, render decoded frames, and optionally send touch input back.",
+      "evidence_excerpt": "Receiver device (Fire Tablet)",
+      "confidence": "MEDIUM",
+      "notes": "The evidence says the receiver is expected eventually but is not implemented yet."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Android MediaProjection screen capture",
+      "description": "Using Android MediaProjection API to capture screen frames from the sender device.",
+      "evidence_excerpt": "Uses MediaProjection API",
+      "confidence": "HIGH",
+      "notes": "This is a core implementation concept."
+    },
+    {
+      "label": "Foreground service lifecycle compliance",
+      "description": "Android requires the projection service to call startForeground promptly after startForegroundService.",
+      "evidence_excerpt": "Context.startForegroundService() did not then call Service.startForeground()",
+      "confidence": "HIGH",
+      "notes": "The runtime blocker is explicitly tied to foreground service lifecycle timing."
+    },
+    {
+      "label": "MediaProjection sequencing",
+      "description": "The correct order is user approval, foreground service start, immediate foreground promotion, MediaProjection creation, then VirtualDisplay creation.",
+      "evidence_excerpt": "Correct order:",
+      "confidence": "HIGH",
+      "notes": "The evidence provides the desired sequencing."
+    },
+    {
+      "label": "Low-latency mirroring architecture",
+      "description": "The project aims toward wireless mirroring, low-latency interaction, and future control input passthrough.",
+      "evidence_excerpt": "Eventually support:",
+      "confidence": "HIGH",
+      "notes": "The evidence frames these as eventual capabilities."
+    },
+    {
+      "label": "Phase-based implementation",
+      "description": "The project separates sender stabilization, frame output, transport, and tablet receiver work into ordered phases.",
+      "evidence_excerpt": "Immediate Next Steps (Recommended Order)",
+      "confidence": "HIGH",
+      "notes": "The evidence provides a recommended sequence."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Phone_Mirror handoff summary",
+      "description": "A structured operational summary covering objective, architecture direction, completed work, blocking issue, next steps, risks, and status snapshot.",
+      "evidence_excerpt": "Below is a clean technical hand-off of the Phone-to-Tablet mirror app effort so far.",
+      "confidence": "HIGH",
+      "notes": "The raw evidence is itself a handoff artifact."
+    },
+    {
+      "label": "Logcat crash excerpt",
+      "description": "A runtime log excerpt showing ForegroundServiceDidNotStartInTimeException for com.blaine.phonemirror.ProjectionService.",
+      "evidence_excerpt": "FATAL EXCEPTION: main",
+      "confidence": "HIGH",
+      "notes": "The evidence contains the crash trace."
+    },
+    {
+      "label": "ProjectionService fix requirements",
+      "description": "A concrete list of requirements for notification channel creation, immediate startForeground, no conditional delays, and no async wait before foreground promotion.",
+      "evidence_excerpt": "ProjectionService implementation",
+      "confidence": "HIGH",
+      "notes": "The handoff identifies this as the immediate fix area."
+    },
+    {
+      "label": "Current status snapshot",
+      "description": "A concise status record listing project phase, build status, runtime status, primary blocker, and receiver-side status.",
+      "evidence_excerpt": "Current Status Snapshot",
+      "confidence": "HIGH",
+      "notes": "The evidence provides explicit status values."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Sender app and MediaProjection lifecycle",
+      "description": "The sender app depends on correct foreground service promotion before MediaProjection and VirtualDisplay initialization.",
+      "evidence_excerpt": "THEN create MediaProjection instance",
+      "confidence": "HIGH",
+      "notes": "This overlap links the sender implementation to Android lifecycle requirements."
+    },
+    {
+      "label": "Phone_Mirror and gaming use case",
+      "description": "The project objective connects phone-to-tablet mirroring to running games such as MTG Arena on the S21+ while using the tablet as a display.",
+      "evidence_excerpt": "Run games (ex: MTG Arena) on a Galaxy S21+",
+      "confidence": "HIGH",
+      "notes": "The use case is directly stated."
+    },
+    {
+      "label": "Transport layer and receiver app",
+      "description": "Future receiver work depends on a streaming transport protocol such as WebRTC or TCP MJPEG.",
+      "evidence_excerpt": "WebRTC (best latency)",
+      "confidence": "HIGH",
+      "notes": "The evidence links transport selection to later receiver implementation."
+    },
+    {
+      "label": "Android implementation and device policy friction",
+      "description": "The project is affected by Samsung OneUI service restrictions, FireOS fragmentation, and MediaProjection permission strictness.",
+      "evidence_excerpt": "Risk Factors / Known Friction Points",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies platform-specific friction."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Final transport protocol",
+      "reason": "The evidence lists WebRTC and TCP MJPEG as options but does not select one.",
+      "evidence_excerpt": "WebRTC (best latency)"
+    },
+    {
+      "label": "Receiver implementation details",
+      "reason": "The receiver tablet side is explicitly not started.",
+      "evidence_excerpt": "Receiver tablet side: Not started:"
+    },
+    {
+      "label": "Control input passthrough design",
+      "reason": "Control input passthrough is described as a future phase, not implemented or specified.",
+      "evidence_excerpt": "Control input passthrough (future phase)"
+    },
+    {
+      "label": "ProjectionService exact code fix",
+      "reason": "The evidence identifies required behavior but does not include the final replacement code.",
+      "evidence_excerpt": "I can produce a correct ProjectionService full file replacement"
+    },
+    {
+      "label": "Whether foreground service timing fix is complete",
+      "reason": "The evidence says the runtime status still crashes on foreground service timing.",
+      "evidence_excerpt": "Runtime status: Crashes on foreground service timing"
+    }
+  ],
+  "created_at": "2026-06-10T04:45:05Z",
+  "schema_version": "mvs-1"
+}
