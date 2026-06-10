@@ -1,0 +1,57 @@
+{
+  "artifact_id": "GOVFIND-000005",
+  "artifact_type": "governance_finding",
+  "source_chat_id": "CHAT-000006",
+  "purpose": "Record benchmark-governance, profile-authority, validation-authority, and automation-boundary concerns discovered during read-only content review without modifying KGI schemas, workflow, routing logic, or existing CHAT-000006 artifacts.",
+  "finding": "CHAT-000006 is broadly evidence-bound and schema-valid, but review identified governance risks surrounding benchmark authority, profile validation authority, optimization automation boundaries, metric selection, and v0 scope discipline.",
+  "observed_concerns": [
+    {
+      "concern": "The broad AI-assisted hardware-aware game optimization ecosystem is routed as a project even though the evidence distinguishes the larger ecosystem from the constrained Steam Deck v0 implementation.",
+      "evidence_excerpt": "optimize every game on every PC",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Evidence-backed personalized optimization may be better classified as a product principle, methodology, or value proposition rather than a standalone project.",
+      "evidence_excerpt": "The real product is:",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Optimization result profile appears as both concept and artifact, creating potential ambiguity between governance model, data structure, and concrete artifact.",
+      "evidence_excerpt": "Optimization Result Profile",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Benchmark authority is not explicitly governed. Benchmark route policy, reproducibility requirements, and acceptance criteria remain unresolved despite being foundational to profile validation.",
+      "evidence_excerpt": "Benchmark route policy",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Profile authority is underdefined. Community profiles are advisory until locally validated, but the authority model for locally validated profiles is not fully specified.",
+      "evidence_excerpt": "Can community profiles be authoritative?",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: proposal-and-approval optimization workflows could drift toward automatic tuning without preserving user authority boundaries.",
+      "evidence_excerpt": "avoiding blind auto-tuning",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: support for both Steam Deck LCD and OLED could expand before methodology and validation standards are locked.",
+      "evidence_excerpt": "Do not support both initially unless necessary.",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: optimization success could become centered on average FPS despite evidence explicitly identifying frame pacing, stutter behavior, thermals, and other metrics as critical.",
+      "evidence_excerpt": "Average FPS alone is insufficient.",
+      "source": "CHAT-000006 evidence and review finding"
+    },
+    {
+      "concern": "Validation authority remains unresolved because benchmark procedures, determinism thresholds, and acceptance metrics are not yet locked.",
+      "evidence_excerpt": "How reproducible must benchmark runs be?",
+      "source": "CHAT-000006 evidence and review finding"
+    }
+  ],
+  "status": "OPEN",
+  "schema_status": "UNVALIDATED_NO_SCHEMA_PRESENT",
+  "notes": "This note preserves the finding for future governance review only. It does not propose schema changes, taxonomy changes, workflow changes, or KGI redesign."
+}

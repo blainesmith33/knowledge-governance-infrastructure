@@ -1,0 +1,193 @@
+Good. Drift reconciliation is now clean and traceable.
+
+Exactly one next step — create canonical project directories for AFGI + DMIPI
+
+We will create the directories at the drive root, matching your existing pattern (ai-lab-infrastructure-program, deterministic-ai-infrastructure-diagnostics-platform). We’ll also scaffold them with the same top-level subfolders you already use, so migration/import is structured and consistent.
+
+Run this block:
+
+AUTH="/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521"
+
+# Canonical directories (grant-facing names in directory form)
+AFGI_DIR="$AUTH/ai-financial-governance-infrastructure"
+DMIPI_DIR="$AUTH/deterministic-media-integrity-processing-infrastructure"
+
+# Create both roots
+mkdir -p "$AFGI_DIR" "$DMIPI_DIR"
+
+# Standard scaffold function (mirrors ALIP/DAIDP style without over-prescribing)
+scaffold_project () {
+  local P="$1"
+
+  mkdir -p \
+    "$P/charter" \
+    "$P/project_index" \
+    "$P/governance" \
+    "$P/architecture" \
+    "$P/grants" \
+    "$P/intellectual_property" \
+    "$P/milestones" \
+    "$P/risk_register" \
+    "$P/documentation" \
+    "$P/schemas" \
+    "$P/logs" \
+    "$P/data" \
+    "$P/validation" \
+    "$P/operations" \
+    "$P/cross_project_interfaces"
+
+  # Minimal required top-level files for consistency
+  touch \
+    "$P/CURRENT_STATE.txt" \
+    "$P/PROJECT_STATUS.md"
+}
+
+scaffold_project "$AFGI_DIR"
+scaffold_project "$DMIPI_DIR"
+
+echo "=== Created canonical directories ==="
+ls -ld "$AFGI_DIR" "$DMIPI_DIR"
+
+echo
+echo "=== Top-level of AFGI ==="
+ls -la "$AFGI_DIR" | sed -n '1,80p'
+
+echo
+echo "=== Top-level of DMIPI ==="
+ls -la "$DMIPI_DIR" | sed -n '1,80p'
+
+Paste the output here.
+
+After that, we’ll write the two PROJECT_STATUS.md files to match your locked missions and names, and we’ll update the AFGI.md and DMIPI.md lock sheets to replace UNASSIGNED with these new canonical directories (with an accompanying Decision Record).
+
+ntegrity-processing-infrastructure
+
+=== Top-level of AFGI ===
+total 68
+drwxr-xr-x 17 deck deck 4096 Feb 17 14:01 .
+drwxr-xr-x  9 deck deck 4096 Feb 17 14:01 ..
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 architecture
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 charter
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 cross_project_interfaces
+-rw-r--r--  1 deck deck    0 Feb 17 14:01 CURRENT_STATE.txt
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 data
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 documentation
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 governance
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 grants
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 intellectual_property
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 logs
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 milestones
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 operations
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 project_index
+-rw-r--r--  1 deck deck    0 Feb 17 14:01 PROJECT_STATUS.md
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 risk_register
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 schemas
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 validation
+
+=== Top-level of DMIPI ===
+total 68
+drwxr-xr-x 17 deck deck 4096 Feb 17 14:01 .
+drwxr-xr-x  9 deck deck 4096 Feb 17 14:01 ..
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 architecture
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 charter
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 cross_project_interfaces
+-rw-r--r--  1 deck deck    0 Feb 17 14:01 CURRENT_STATE.txt
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 data
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 documentation
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 governance
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 grants
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 intellectual_property
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 logs
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 milestones
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 operations
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 project_index
+-rw-r--r--  1 deck deck    0 Feb 17 14:01 PROJECT_STATUS.md
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 risk_register
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 schemas
+drwxr-xr-x  2 deck deck 4096 Feb 17 14:01 validation
+(deck@steamdeck ~)$ 
+
+Good — canonical directories exist and the scaffold matches ALIP/DAIDP conventions. (Your pasted output clipped the “Created canonical directories” lines, but the top-level listings confirm both roots are present.)
+
+Exactly one next step — write AFGI PROJECT_STATUS.md (authoritative project header)
+
+Run this:
+
+P="/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/ai-financial-governance-infrastructure/PROJECT_STATUS.md"
+
+cat > "$P" << 'EOF'
+# AFGI — AI Financial Governance Infrastructure
+
+Status: ACTIVE (SCaffold Created)
+Authority: Project-local status file (non-authoritative vs _authoritative_program locks)
+
+## Formal Name
+AI Financial Governance Infrastructure (AFGI)
+
+## Mission
+To develop an auditable, governance-driven AI financial operations system that prepares, evaluates, and monitors actionable financial decisions while enforcing strict human authorization, deterministic execution, and resource-aware deployment across diverse operational environments.
+
+## Program Alignment
+Umbrella: Deterministic AI Governance & Infrastructure Research Initiative (DAIGRI)
+
+Core dependencies:
+- DAIDP (governance/diagnostics platform)
+- ALIP (laboratory validation environment)
+- Shared model registry: /models (as applicable)
+
+## Current State
+- Canonical directory created with standard scaffold.
+- Migration/import of legacy materials has not begun.
+- Project index and charter to be populated next.
+
+## Immediate Next Milestones
+- Create initial project index entry for AFGI.
+- Identify and stage legacy Imperium Aletheiae artifacts for migration.
+- Define cross-project interface touchpoints with DAIDP policy and audit artifacts.
+
+## Traceability
+Official identity, naming, and mission are locked under:
+- /run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/_authoritative_program/locks/
+EOF
+
+Then verify:
+
+sed -n '1,220p' /run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/ai-financial-governance-infrastructure/PROJECT_STATUS.md
+
+Paste the output here.
+
+After that, next step = DMIPI PROJECT_STATUS.md, then we’ll update the lock sheets to replace UNASSIGNED with the canonical directories (and record it via DR-0003).
+
+was this the chat we discussed what the names should be of my existing projects?
+
+Yes — this is the same thread where we:
+
+audited all project names together
+converted internal/codename-style names into grant-appropriate formal names
+locked the umbrella identity + project missions
+finalized these formal project names:
+
+Umbrella program
+
+Deterministic AI Governance & Infrastructure Research Initiative (DAIGRI)
+
+Projects
+
+ALIP — AI Laboratory & Infrastructure Program
+DAIDP — Deterministic AI Infrastructure Diagnostics Platform
+AFGI — AI Financial Governance Infrastructure (grant-ready replacement for Imperium Aletheiae)
+DMIPI — Deterministic Media Integrity & Processing Infrastructure (grant-ready replacement for Aletheia Forensis)
+
+We also:
+
+created locked mission statements
+created naming standards
+established authoritative project lock sheets
+created canonical directories for AFGI and DMIPI.
+
+If you want, next we can:
+
+audit naming consistency again before grants
+finalize “public vs internal codename” usage rules
+align folder naming with formal names
+or revisit any specific project naming concern.

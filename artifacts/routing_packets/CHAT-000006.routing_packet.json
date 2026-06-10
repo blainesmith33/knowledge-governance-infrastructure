@@ -1,0 +1,203 @@
+{
+  "artifact_id": "ROUTING-CHAT-000006",
+  "artifact_type": "routing_packet",
+  "chat_id": "CHAT-000006",
+  "extraction_report_id": "EXTRACTION-CHAT-000006",
+  "review_record_id": "REVIEW-CHAT-000006",
+  "routing_status": "PARTIALLY_ROUTED",
+  "routes": [
+    {
+      "item_label": "AI-assisted hardware-aware game optimization ecosystem",
+      "routing_destination": "Project: AI-assisted game optimization ecosystem",
+      "routing_reason": "The evidence identifies the broad project as a hardware-aware game optimization ecosystem centered on preferences and validated performance evidence.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI-assisted hardware-aware game optimization ecosystem"
+    },
+    {
+      "item_label": "Steam Deck single-game optimization v0",
+      "routing_destination": "Project: Steam Deck single-game optimization v0",
+      "routing_reason": "The evidence recommends a narrow first implementation using one controlled Steam Deck hardware target and one game.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "build a deterministic optimization framework around one controlled hardware target and one game"
+    },
+    {
+      "item_label": "Evidence-backed personalized optimization",
+      "routing_destination": "Project: evidence-backed personalized optimization",
+      "routing_reason": "The evidence identifies evidence-backed personalized optimization as the real product rather than AI simply changing settings.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "evidence-backed personalized optimization"
+    },
+    {
+      "item_label": "Performance-quality spectrum",
+      "routing_destination": "Concept: performance-quality optimization spectrum",
+      "routing_reason": "The evidence rejects a single optimal profile and supports multiple targets across performance, quality, battery, thermal, and cinematic preferences.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "What users really want is a performance–quality spectrum."
+    },
+    {
+      "item_label": "Subjective preference modeling",
+      "routing_destination": "Concept: subjective game-optimization preference modeling",
+      "routing_reason": "The evidence says user tolerance for stutter, blur, frame rate, image clarity, and settings priorities should shape optimization.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "The system should understand subjective tolerance."
+    },
+    {
+      "item_label": "Evidence-based optimization loop",
+      "routing_destination": "Concept: governed benchmark-and-approval optimization loop",
+      "routing_reason": "The evidence defines a controlled observe-diagnose-propose-approve-apply-benchmark-compare-store loop.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "observe → diagnose → propose → user approve → apply → benchmark → compare → store result"
+    },
+    {
+      "item_label": "Hardware profile separation",
+      "routing_destination": "Concept: hardware profile separation",
+      "routing_reason": "The evidence identifies a hardware profile as a separate structure from game capability and optimization result data.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "1. Hardware Profile"
+    },
+    {
+      "item_label": "Game capability profile separation",
+      "routing_destination": "Concept: game capability profile separation",
+      "routing_reason": "The evidence emphasizes knowing actual supported game settings rather than guessing blindly.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "what settings ARE actually available with each game"
+    },
+    {
+      "item_label": "Optimization result profile",
+      "routing_destination": "Concept: validated optimization result profile",
+      "routing_reason": "The evidence defines a recommendation profile bound to hardware, game, user target, measured performance, compatibility, and benchmark evidence.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "3. Optimization Result Profile"
+    },
+    {
+      "item_label": "Community profiles as advisory until locally validated",
+      "routing_destination": "Concept: advisory community profile authority",
+      "routing_reason": "The evidence states community profiles should remain advisory until local validation because similar hardware can perform differently.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "community profiles should probably be advisory until locally validated"
+    },
+    {
+      "item_label": "Steam Deck as controlled v0 hardware target",
+      "routing_destination": "Concept: Steam Deck controlled optimization target",
+      "routing_reason": "The evidence identifies Steam Deck as a strong first target due to constrained hardware, power/thermal limits, Proton complexity, and per-game tuning demand.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Starting with the Steam Deck OLED or Steam Deck is strategically strong"
+    },
+    {
+      "item_label": "Multiple optimization target profiles",
+      "routing_destination": "Artifact: optimization target profile set",
+      "routing_reason": "The evidence provides named target categories that can become reusable profile classes.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "multiple validated targets:"
+    },
+    {
+      "item_label": "Settings impact knowledge table",
+      "routing_destination": "Artifact: settings impact knowledge table",
+      "routing_reason": "The evidence includes an example table structure for setting cost, visual impact, and artifact tradeoffs.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Setting\tFPS Cost\tVisual Impact\tCommon Artifacts"
+    },
+    {
+      "item_label": "Hardware profile",
+      "routing_destination": "Artifact: hardware profile",
+      "routing_reason": "The evidence defines hardware profile as a structured data artifact for system identity and environment.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Hardware Profile"
+    },
+    {
+      "item_label": "Game capability profile",
+      "routing_destination": "Artifact: game capability profile",
+      "routing_reason": "The evidence defines game capability profile as a structured data artifact describing game-supported settings and procedures.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Game Capability Profile"
+    },
+    {
+      "item_label": "Optimization result profile",
+      "routing_destination": "Artifact: optimization result profile",
+      "routing_reason": "The evidence defines optimization result profile as a validated recommendation artifact.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Optimization Result Profile"
+    },
+    {
+      "item_label": "v0 subsystem architecture",
+      "routing_destination": "Artifact: v0 subsystem architecture",
+      "routing_reason": "The evidence provides a subsystem architecture list for the initial project scope.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Strong v0 Architecture"
+    },
+    {
+      "item_label": "Candidate first-game list",
+      "routing_destination": "Artifact: candidate first-game list",
+      "routing_reason": "The evidence lists candidate games and recommends Cyberpunk 2077 or Baldur's Gate 3 without final selection.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Good candidates:"
+    },
+    {
+      "item_label": "Game optimization and KGI-style governance",
+      "routing_destination": "Overlap: game optimization and governance",
+      "routing_reason": "The evidence directly links controlled optimization, evidence, user approval, and determinism to the user's governance philosophy.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "This aligns heavily with your broader governance/determinism philosophy."
+    },
+    {
+      "item_label": "Benchmarking framework and AI reasoning layer",
+      "routing_destination": "Overlap: benchmarking framework and AI preference reasoning",
+      "routing_reason": "The evidence combines measurable benchmarking with AI-assisted interpretation and tradeoff reasoning.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "AI assisting interpretation and tradeoff reasoning"
+    },
+    {
+      "item_label": "Steam Deck optimization and Linux/Proton complexity",
+      "routing_destination": "Overlap: Steam Deck optimization and Proton environment",
+      "routing_reason": "The evidence includes Linux, Steam Deck, Proton versions, and SteamOS considerations.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Proton versions (Linux/Steam Deck)"
+    },
+    {
+      "item_label": "Community profile sharing and local validation",
+      "routing_destination": "Overlap: community profile sharing and local validation",
+      "routing_reason": "The evidence describes shared profiles but requires local validation because identical hardware labels can still differ.",
+      "ownership_claim": "NONE",
+      "evidence_excerpt": "Users could download profiles"
+    }
+  ],
+  "unrouted_items": [
+    {
+      "item_label": "Steam Deck model selection",
+      "reason": "The evidence recommends locking Steam Deck LCD or OLED initially, but does not choose one.",
+      "evidence_excerpt": "Steam Deck LCD or"
+    },
+    {
+      "item_label": "First game selection",
+      "reason": "Cyberpunk 2077 or Baldur's Gate 3 are recommended, but no final game is selected.",
+      "evidence_excerpt": "My recommendation:"
+    },
+    {
+      "item_label": "Benchmark route policy",
+      "reason": "The evidence asks whether benchmark runs should use a fixed gameplay path, replay, or built-in benchmark, but does not decide.",
+      "evidence_excerpt": "Fixed gameplay path?"
+    },
+    {
+      "item_label": "Determinism threshold",
+      "reason": "The evidence says determinism policy should be locked early, but does not define reproducibility requirements.",
+      "evidence_excerpt": "How reproducible must benchmark runs be?"
+    },
+    {
+      "item_label": "Acceptance metrics thresholds",
+      "reason": "The evidence lists necessary metrics but does not define pass/fail thresholds.",
+      "evidence_excerpt": "Average FPS alone is insufficient."
+    },
+    {
+      "item_label": "AI automation authority",
+      "reason": "The evidence includes user approval in the loop, but later automation boundaries are not fully specified.",
+      "evidence_excerpt": "user approve → apply"
+    },
+    {
+      "item_label": "Community profile authority model details",
+      "reason": "The evidence asks whether community profiles can be authoritative and says they should probably be advisory, but does not define the full model.",
+      "evidence_excerpt": "Can community profiles be authoritative?"
+    }
+  ],
+  "created_at": "2026-06-10T02:23:39Z",
+  "schema_version": "mvs-1"
+}

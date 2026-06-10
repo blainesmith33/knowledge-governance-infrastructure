@@ -1,0 +1,47 @@
+{
+  "artifact_id": "GOVFIND-000004",
+  "artifact_type": "governance_finding",
+  "source_chat_id": "CHAT-000005",
+  "purpose": "Record authority-boundary and identity-governance concerns discovered during read-only content review without modifying KGI schemas, workflow, routing logic, or existing CHAT-000005 artifacts.",
+  "finding": "CHAT-000005 is broadly evidence-bound and schema-valid, but review identified authority-boundary risks involving project identity, filesystem identity, project-local status files, umbrella-program hierarchy, and public-versus-internal naming governance.",
+  "observed_concerns": [
+    {
+      "concern": "DAIGRI is identified in evidence as an umbrella program but is routed as a project, potentially flattening program/project hierarchy.",
+      "evidence_excerpt": "Umbrella program",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "ALIP and DAIDP are referenced primarily as dependencies and existing projects rather than direct work targets, yet appear in candidate_projects classification.",
+      "evidence_excerpt": "Core dependencies:",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "AFGI PROJECT_STATUS.md is described as a proposed authoritative project header even though the evidence explicitly defines PROJECT_STATUS.md as project-local and non-authoritative relative to authoritative program locks.",
+      "evidence_excerpt": "Authority: Project-local status file (non-authoritative vs _authoritative_program locks)",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: canonical filesystem directories could be mistaken for authoritative project identity sources.",
+      "evidence_excerpt": "Canonical directories (grant-facing names in directory form)",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: PROJECT_STATUS.md files could be treated as authoritative state rather than project-local status views.",
+      "evidence_excerpt": "Project-local status file",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "Drift risk: public grant-facing names and internal codenames may lose governance separation without explicit usage rules.",
+      "evidence_excerpt": "finalize “public vs internal codename” usage rules",
+      "source": "CHAT-000005 evidence and review finding"
+    },
+    {
+      "concern": "Completed versus planned actions require continued evidence discipline; lock-sheet updates, DR-0003, and DMIPI PROJECT_STATUS.md remain unverified.",
+      "evidence_excerpt": "next step = DMIPI PROJECT_STATUS.md",
+      "source": "CHAT-000005 evidence and review finding"
+    }
+  ],
+  "status": "OPEN",
+  "schema_status": "UNVALIDATED_NO_SCHEMA_PRESENT",
+  "notes": "This note preserves the finding for future governance review only. It does not propose schema changes, taxonomy changes, workflow changes, or KGI redesign."
+}
