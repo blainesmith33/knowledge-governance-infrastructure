@@ -1,0 +1,11 @@
+{
+  "artifact_id": "REVIEW-CHAT-000015",
+  "artifact_type": "review_record",
+  "chat_id": "CHAT-000015",
+  "extraction_report_id": "EXTRACTION-CHAT-000015",
+  "review_status": "APPROVED",
+  "reviewer": "HUMAN_REVIEW",
+  "review_notes": "Extraction report reviewed during pilot processing. Evidence binding present. Unknowns appropriately recorded, including the door-smoothing trick, T-post anti-twist trick, wind-strength improvements, final purchased quantities, and actual final cost. No evidence fabrication detected. The extraction preserves this chat as practical materials and installation planning rather than an authoritative procurement or completed build record. Approved for routing and archive processing.",
+  "created_at": "2026-06-10T04:57:48Z",
+  "schema_version": "mvs-1"
+}

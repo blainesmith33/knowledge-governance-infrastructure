@@ -1,0 +1,150 @@
+{
+  "artifact_id": "EXTRACTION-CHAT-000015",
+  "artifact_type": "extraction_report",
+  "chat_id": "CHAT-000015",
+  "manifest_id": "MANIFEST-CHAT-000015",
+  "raw_chat_filename": "CHAT-000015.raw.txt",
+  "extraction_status": "EXTRACTED",
+  "candidate_projects": [
+    {
+      "label": "30 ft by 22 ft shade barrier",
+      "description": "A backyard shade/privacy barrier using 10-foot T-posts, existing 6-foot stakes, top tension cable, house anchors, rear guy cables, shade cloth, and a removable stake door.",
+      "evidence_excerpt": "Below is the complete parts list for the 30 ft × 22 ft shade barrier based on the final design you settled on:",
+      "confidence": "HIGH",
+      "notes": "This is the central practical build described in the raw evidence."
+    },
+    {
+      "label": "Removable stake door",
+      "description": "A door section using a PVC sleeve and removable stake or steel rod so the shade cloth can open.",
+      "evidence_excerpt": "removable stake door",
+      "confidence": "HIGH",
+      "notes": "The evidence includes door hardware in the parts list."
+    }
+  ],
+  "candidate_concepts": [
+    {
+      "label": "Top tension line as primary structure",
+      "description": "The wire rope across the top carries the main structural load while posts hold the line in place.",
+      "evidence_excerpt": "Your wire rope across the top is the real structure.",
+      "confidence": "HIGH",
+      "notes": "This is a key design concept in the evidence."
+    },
+    {
+      "label": "Frequent shade cloth attachment",
+      "description": "Zip-tying shade cloth every 8 to 12 inches along the top cable keeps the edge straight and prevents scalloping.",
+      "evidence_excerpt": "Zip-tie the cloth every 8–12 inches along the top cable.",
+      "confidence": "HIGH",
+      "notes": "This is a practical installation rule."
+    },
+    {
+      "label": "Vertical slack for wind load",
+      "description": "Leaving 1 to 2 inches of vertical give reduces wind-load stress on grommets and fabric.",
+      "evidence_excerpt": "Leave ~1–2 inches of give so wind loads don’t rip grommets.",
+      "confidence": "HIGH",
+      "notes": "The evidence directly states the slack recommendation."
+    },
+    {
+      "label": "Guy line leverage",
+      "description": "Attaching guy cables near the top of the post provides better leverage against bending.",
+      "evidence_excerpt": "Higher attachment point = better leverage against bending.",
+      "confidence": "HIGH",
+      "notes": "This explains the guy cable attachment location."
+    },
+    {
+      "label": "UV-rated fastening durability",
+      "description": "Outdoor UV-rated black nylon zip ties are recommended because cheap zip ties become brittle in sun.",
+      "evidence_excerpt": "Cheap zip ties become brittle in sun within a year.",
+      "confidence": "HIGH",
+      "notes": "This is a materials durability concept."
+    }
+  ],
+  "candidate_artifacts": [
+    {
+      "label": "Full shade barrier parts list",
+      "description": "A material list covering T-posts, wire rope, turnbuckles, cable clamps, thimbles, ground anchors, lag eye bolts, door hardware, zip ties, optional bottom rope, tools, and estimated cost.",
+      "evidence_excerpt": "Final Material Summary",
+      "confidence": "HIGH",
+      "notes": "The raw evidence provides quantities and categories."
+    },
+    {
+      "label": "Guy cable attachment options",
+      "description": "A comparison of U-bolt cable clamp loops, T-post top brackets, and drilled hole plus eye bolt as ways to attach guy cables to corner posts.",
+      "evidence_excerpt": "There are three common methods.",
+      "confidence": "HIGH",
+      "notes": "The evidence recommends the cable clamp loop method for this setup."
+    },
+    {
+      "label": "Recommended cable clamp loop method",
+      "description": "A suggested guy line attachment method using a cable loop around the T-post, cable clamps, a turnbuckle, guy cable, and ground anchor.",
+      "evidence_excerpt": "Use Method 1 (cable clamp loop).",
+      "confidence": "HIGH",
+      "notes": "This is the selected recommendation within the chat."
+    },
+    {
+      "label": "Estimated remaining material cost",
+      "description": "A rough big-box or farm-store estimate of remaining materials, usually around $160 to $240.",
+      "evidence_excerpt": "Total remaining materials usually land around:",
+      "confidence": "MEDIUM",
+      "notes": "The evidence labels the cost as rough."
+    }
+  ],
+  "candidate_overlaps": [
+    {
+      "label": "Top cable and T-post structure",
+      "description": "The top cable carries tension while the 10-foot stakes serve as main structure and the 6-foot stakes keep the screen from bowing inward.",
+      "evidence_excerpt": "10' stakes → main structure",
+      "confidence": "HIGH",
+      "notes": "The evidence describes this load-sharing structure."
+    },
+    {
+      "label": "Guy cables and rear corner stability",
+      "description": "Rear corner guy cables prevent racking and use cable clamps, turnbuckles, and ground anchors.",
+      "evidence_excerpt": "guy cables on rear corners → prevents racking",
+      "confidence": "HIGH",
+      "notes": "This connects hardware choices to structural behavior."
+    },
+    {
+      "label": "House anchors and side pull resistance",
+      "description": "House anchors on the right side help prevent sideways pull in the shade barrier layout.",
+      "evidence_excerpt": "house anchor → prevents sideways pull",
+      "confidence": "HIGH",
+      "notes": "The evidence identifies the purpose of the house anchor."
+    },
+    {
+      "label": "Door hardware and shade cloth movement",
+      "description": "The removable stake door and optional trick for smoother opening are connected to preventing cloth bunching.",
+      "evidence_excerpt": "so the cloth doesn't bunch up when you open it",
+      "confidence": "MEDIUM",
+      "notes": "The trick is offered but not described in this chat."
+    }
+  ],
+  "unknowns": [
+    {
+      "label": "Exact door-smoothing trick",
+      "reason": "The evidence offers to show a trick for the door section but does not provide it.",
+      "evidence_excerpt": "I can also show you one trick that will make the door section you’re building with the removable stake work much smoother"
+    },
+    {
+      "label": "T-post anti-twist trick",
+      "reason": "The evidence mentions a farmer trick to keep T-posts from twisting but does not describe it.",
+      "evidence_excerpt": "a very useful trick farmers use to keep T-posts from twisting under cable tension"
+    },
+    {
+      "label": "Two wind-strength improvements",
+      "reason": "The evidence offers two small changes for wind strength but does not list them.",
+      "evidence_excerpt": "two small changes that will make this structure dramatically stronger in wind"
+    },
+    {
+      "label": "Final purchased material quantities",
+      "reason": "The parts list includes recommended quantities but does not confirm what was purchased.",
+      "evidence_excerpt": "Quantities include a little margin so you are not short during installation."
+    },
+    {
+      "label": "Actual final cost",
+      "reason": "The evidence provides a rough estimate, not a confirmed cost.",
+      "evidence_excerpt": "Estimated Cost (rough)"
+    }
+  ],
+  "created_at": "2026-06-10T04:57:48Z",
+  "schema_version": "mvs-1"
+}
