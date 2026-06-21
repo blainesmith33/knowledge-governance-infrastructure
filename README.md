@@ -1,29 +1,87 @@
 # Knowledge Governance Infrastructure (KGI)
 
-## Overview
+## Mission
 
-Knowledge Governance Infrastructure (KGI) is an evidence-driven framework for transforming AI conversations into structured, auditable knowledge artifacts.
+Knowledge Governance Infrastructure (KGI) is the knowledge layer of the blAIne ecosystem.
 
-The project explores how decisions, insights, project knowledge, governance records, and operational continuity can be preserved across long-running AI-assisted workflows.
+Its purpose is to preserve, govern, validate, and operationalize observations, decisions, evidence, and institutional knowledge generated through human and AI collaboration.
 
-Rather than treating conversations as disposable interactions, KGI treats them as evidence sources that can be reviewed, validated, governed, and incorporated into a persistent knowledge system.
+KGI exists to address a fundamental challenge:
+
+> How can knowledge remain trustworthy, traceable, and useful as conversations, projects, organizations, and systems evolve over time?
 
 ---
 
-## Purpose
+## Why KGI Exists
 
-KGI was created to address several recurring challenges in AI-assisted work:
+Modern work generates an extraordinary volume of information.
 
-- Knowledge loss across conversations
-- Decision drift over time
-- Project continuity failures
-- Inconsistent recall of prior work
-- Missing governance and validation records
-- Lack of traceability between conversations and outcomes
+Observations are made.
 
-The objective is not simply to store conversations.
+Ideas are discussed.
 
-The objective is to transform conversational history into governed knowledge that can be reviewed, validated, audited, and reused.
+Decisions are reached.
+
+Lessons are learned.
+
+Yet much of that knowledge is eventually lost.
+
+Conversations disappear.
+
+Context fragments.
+
+Projects lose continuity.
+
+Organizations repeatedly rediscover information they once possessed.
+
+As AI becomes increasingly integrated into human workflows, the challenge becomes even more significant. The volume of generated information grows, but the ability to preserve, govern, validate, and operationalize that information often does not.
+
+KGI exists to transform transient information into governed knowledge.
+
+---
+
+## Core Functions
+
+### Knowledge Preservation
+
+Preserve observations, evidence, discussions, decisions, and project history in durable forms that can be revisited and reused.
+
+### Knowledge Governance
+
+Provide governance structures that define how knowledge is reviewed, validated, approved, and maintained.
+
+### Knowledge Continuity
+
+Maintain continuity across:
+
+* Conversations
+* Projects
+* Repositories
+* Teams
+* Systems
+* Time
+
+### Knowledge Routing
+
+Ensure knowledge reaches the people, systems, and processes that require it.
+
+### Knowledge Traceability
+
+Maintain clear relationships between:
+
+```text
+Observation
+    ↓
+Evidence
+    ↓
+Understanding
+    ↓
+Decision
+    ↓
+Action
+```
+
+Knowledge should not exist as isolated conclusions. It should remain connected to the reasoning, evidence, and context that produced it.
 
 ---
 
@@ -31,107 +89,74 @@ The objective is to transform conversational history into governed knowledge tha
 
 ### Evidence Before Assertion
 
-Knowledge artifacts should be traceable to source evidence.
+Claims should be traceable to evidence whenever possible.
 
-### Human-Centered Governance
+### Governance Before Authority
 
-Humans remain responsible for review, validation, and approval of knowledge artifacts.
+Authority should emerge from legitimate governance processes rather than assumption or convenience.
 
-### Operational Continuity
+### Continuity Before Convenience
 
-Projects should maintain continuity across conversations, sessions, tools, and time.
+Short-term efficiency should not come at the expense of long-term understanding.
+
+### Human Oversight
+
+Humans remain responsible for review, accountability, legitimacy, and final authority.
 
 ### Transparency
 
-Transformation processes should be understandable and reviewable.
+Knowledge systems should be understandable, inspectable, and reviewable.
 
 ### Auditability
 
-Changes, decisions, and governance actions should be traceable.
-
----
-
-## Current Workflow
-
-The current implementation focuses on structured conversation processing.
-
-High-level workflow:
-
-1. Conversation Ingestion
-2. Artifact Extraction
-3. Governance Review
-4. Validation
-5. Knowledge Routing
-6. Project Integration
-7. Continuity Preservation
-
-Each stage produces artifacts that can be reviewed independently.
-
----
-
-## Repository Structure
-
-```text
-artifacts/
-    Generated knowledge artifacts
-
-docs/
-    Governance documents and project documentation
-
-manifests/
-    Processing manifests and workflow metadata
-
-raw_chats/
-    Source conversation materials
-
-schemas/
-    Artifact definitions and validation schemas
-
-scripts/
-    Processing and workflow automation
-```
-
----
-
-## Current Status
-
-KGI is currently operating as an active research and implementation project.
-
-Current areas of focus include:
-
-- Conversation processing workflows
-- Artifact governance models
-- Validation procedures
-- Knowledge routing mechanisms
-- Project continuity systems
-- Cross-project knowledge management
-- Human-in-the-loop review processes
+Changes, decisions, validations, and governance actions should be traceable.
 
 ---
 
 ## Relationship to blAIne
 
-KGI is a component of the broader blAIne ecosystem.
+KGI is a foundational component of the broader blAIne ecosystem.
 
-Within that ecosystem, KGI serves as the knowledge governance and continuity layer responsible for preserving, validating, organizing, and routing knowledge generated through AI-assisted work.
+```text
+blAIne
+├── The Human Capability Project (THCP)
+│   └── Human capability, agency, and governance
+│
+├── Knowledge Governance Infrastructure (KGI)
+│   └── Knowledge preservation, governance, and continuity
+│
+├── Personal Engineering Intelligence System (PEIS)
+│   └── Operational planning and execution
+│
+└── Future infrastructure initiatives
+```
+
+Within the ecosystem, KGI serves as the knowledge governance and continuity layer responsible for preserving, validating, organizing, and routing knowledge generated through human and AI collaboration.
+
+---
+
+## Areas of Development
+
+Current areas of work include:
+
+* Knowledge governance frameworks
+* Continuity systems
+* Structured observation workflows
+* Evidence management
+* Repository governance
+* Artifact generation
+* Decision traceability
+* Human-AI collaboration systems
+* Institutional memory systems
 
 ---
 
 ## Long-Term Vision
 
-The long-term vision of KGI is to support:
+The long-term vision of KGI is to support durable knowledge systems capable of preserving organizational memory, improving decision quality, strengthening governance, and enabling responsible AI-augmented work at scale.
 
-- Persistent organizational memory
-- Structured decision preservation
-- Knowledge governance systems
-- Evidence-based project continuity
-- Human-centered AI collaboration
-- Auditable AI-assisted workflows
+The objective is not simply to store information.
 
-The project explores how AI-generated information can move beyond transient conversations and become governed, operational knowledge.
+The objective is to build systems that help observations become knowledge, knowledge become understanding, and understanding remain available long after the original conversation has ended.
 
----
-
-## Website
-
-https://blaineai.me
+KGI is an exploration of how knowledge can remain durable, governable, and useful in an increasingly AI-augmented world.
