@@ -1,117 +1,261 @@
 # Knowledge Governance Infrastructure (KGI)
 
-## Mission
+> Evidence-centered infrastructure for transforming raw conversations, artifacts, observations, and decisions into validated, traceable, continuity-preserving knowledge under human authority.
 
-Knowledge Governance Infrastructure (KGI) is the knowledge layer of the blAIne ecosystem.
+## Overview
 
-Its purpose is to preserve, govern, validate, and operationalize observations, decisions, evidence, and institutional knowledge generated through human and AI collaboration.
+Knowledge Governance Infrastructure (KGI) is the knowledge governance and continuity layer of the broader blAIne ecosystem.
 
-KGI exists to address a fundamental challenge:
+KGI is designed to preserve source evidence, distinguish evidence from interpretation, govern how information is reviewed and routed, and maintain a traceable path from what was originally observed to what is eventually accepted as project knowledge.
+
+Its central question is:
 
 > How can knowledge remain trustworthy, traceable, and useful as conversations, projects, organizations, and systems evolve over time?
 
----
+KGI began with a practical problem: important project knowledge was distributed across long ChatGPT conversations. Those conversations contained definitions, decisions, requirements, rejected alternatives, implementation results, open questions, naming changes, and relationships between projects—but ordinary chat history provided no reliable way to govern what was authoritative, what belonged to which project, or what future work needed to preserve.
+
+The original **Chat Sorter** concept became KGI's first concrete implementation. Chat Sorter processes completed conversations as evidence-bearing source material. KGI is the larger infrastructure intended to turn that governed evidence into durable project knowledge, continuity, and ecosystem intelligence.
 
 ## Why KGI Exists
 
-Modern work generates an extraordinary volume of information.
+Modern human and AI collaboration generates information faster than most systems can govern it.
 
-Observations are made.
+Without a controlled knowledge lifecycle:
 
-Ideas are discussed.
+- Decisions become detached from their evidence and reasoning.
+- Project definitions drift across conversations.
+- rejected or superseded ideas can reappear as current requirements.
+- AI-generated summaries can gain more authority than their sources justify.
+- Information from one project can contaminate another.
+- Renamed or overlapping projects can be mistaken for unrelated work.
+- Handoffs preserve a continuation narrative but not necessarily the complete evidentiary record.
+- Valuable knowledge remains buried in completed conversations and disconnected artifacts.
 
-Decisions are reached.
+KGI addresses these failures by governing the process through which raw information may become trusted, reusable knowledge.
 
-Lessons are learned.
+## Evidence-to-Knowledge Model
 
-Yet much of that knowledge is eventually lost.
+KGI does not treat extracted statements, summaries, classifications, or model inferences as knowledge merely because they are useful or plausible.
 
-Conversations disappear.
-
-Context fragments.
-
-Projects lose continuity.
-
-Organizations repeatedly rediscover information they once possessed.
-
-As AI becomes increasingly integrated into human workflows, the challenge becomes even more significant. The volume of generated information grows, but the ability to preserve, govern, validate, and operationalize that information often does not.
-
-KGI exists to transform transient information into governed knowledge.
-
----
-
-## Core Functions
-
-### Knowledge Preservation
-
-Preserve observations, evidence, discussions, decisions, and project history in durable forms that can be revisited and reused.
-
-### Knowledge Governance
-
-Provide governance structures that define how knowledge is reviewed, validated, approved, and maintained.
-
-### Knowledge Continuity
-
-Maintain continuity across:
-
-* Conversations
-* Projects
-* Repositories
-* Teams
-* Systems
-* Time
-
-### Knowledge Routing
-
-Ensure knowledge reaches the people, systems, and processes that require it.
-
-### Knowledge Traceability
-
-Maintain clear relationships between:
+The intended progression is:
 
 ```text
-Observation
+Raw information
     ↓
-Evidence
+Preserved source evidence
     ↓
-Understanding
+Structured extraction
     ↓
-Decision
+Human review
     ↓
-Action
+Governed routing
+    ↓
+Project knowledge
+    ↓
+Continuity and ecosystem intelligence
 ```
 
-Knowledge should not exist as isolated conclusions. It should remain connected to the reasoning, evidence, and context that produced it.
+The first five stages have been implemented and validated through Chat Sorter. The accumulated project-knowledge, continuity, relationship, overlap, and ecosystem layers remain the next major stage of development.
 
----
+## Governing Authority Model
+
+KGI is defined as much by its authority boundaries as by its technical functions.
+
+### Source evidence remains authoritative as evidence
+
+Original source material is preserved rather than rewritten to match later interpretations. Derived artifacts may describe, classify, or evaluate a source, but they do not replace it.
+
+### AI output is interpretation, not truth
+
+AI may extract information, propose classifications, recommend routes, identify possible relationships, and raise review flags. Those outputs remain derived claims until reviewed.
+
+### Human review governs promotion
+
+Human review determines whether extracted material is accepted, corrected, narrowed, rejected, or left unresolved. The system does not silently convert model output into authoritative project knowledge.
+
+### Unknown is preferable to unsupported certainty
+
+When project identity, ownership, classification, or meaning cannot be established from evidence, KGI preserves the uncertainty instead of manufacturing a conclusion.
+
+### Routing does not establish ownership
+
+Routing means that reviewed material may be relevant to a destination. It does not prove that the destination owns the information, and it does not authorize automatic incorporation or reclassification.
+
+### Similarity does not authorize merging
+
+Potential duplication, renaming, overlap, and shared capabilities are reviewable relationships. KGI may surface them, but it must not autonomously merge projects or restructure the ecosystem.
+
+### Archiving does not make every interpretation authoritative
+
+An archived artifact chain establishes that the processing lifecycle was preserved and validated. It does not promote every statement within that chain to accepted knowledge.
+
+## Chat Sorter: The First KGI Implementation
+
+Chat Sorter is KGI's foundational evidence-ingestion and governance pipeline.
+
+Its minimum viable lifecycle is:
+
+```text
+RECEIVED → REGISTERED → EXTRACTED → REVIEWED → ROUTED → ARCHIVED
+```
+
+Each processed conversation receives a stable identifier, such as `CHAT-000001`, and produces a traceable chain of artifacts.
+
+| Artifact | Function | Authority status |
+|---|---|---|
+| Raw chat | Preserves the complete source conversation | Authoritative source evidence |
+| Manifest | Registers identity and initial provenance | Authoritative registration record |
+| Extraction report | Identifies candidate facts, decisions, requirements, questions, and relationships | Derived interpretation |
+| Review record | Records human acceptance, correction, narrowing, rejection, or unresolved status | Governing review record |
+| Routing packet | Directs reviewed material toward relevant destinations without claiming ownership | Governed routing record |
+| Archive record | Closes and preserves the validated processing chain | Lifecycle and provenance record |
+
+Schema validation checks the artifacts and their relationships for problems such as:
+
+- Missing required fields
+- Invalid identifiers
+- Broken lineage
+- Incorrect artifact types
+- Schema mismatches
+- Unsupported ownership claims
+- Missing source evidence
+- Incomplete lifecycle stages
+
+## Validated Foundation
+
+KGI has progressed beyond a purely conceptual framework.
+
+The first end-to-end pilot processed `CHAT-000001`, based on a conversation titled **Steam Deck LUKS2 Setup**. During that pilot:
+
+- The raw conversation was registered and preserved.
+- The manifest, extraction report, and review record were created and validated.
+- Processing halted when the active routing schema could not represent the required routing model.
+- The routing schema was reconciled rather than bypassed.
+- A routing packet was created with explicit no-ownership semantics.
+- The archive schema was reconciled and an archive record was created.
+- End-to-end validation passed across the complete artifact chain.
+- A negative test correctly failed when the required raw source was absent.
+
+The validated pilot was tagged `mvs-pilot-validated`.
+
+Processing later reached a 15-conversation checkpoint:
+
+- Conversations processed: `CHAT-000001` through `CHAT-000015`
+- Governance findings created: `GOVFIND-000001` through `GOVFIND-000009`
+- Checkpoint review: `GOVREVIEW-000002`
+- Checkpoint commit: `993fabc` (`Create 15-chat governance checkpoint review`)
+
+The governance findings were independently audited against their source conversations and intermediate artifacts. The audit found that the findings were generally evidence-bound, while also identifying places where concern labels were broader than the evidence justified.
+
+Governance findings are a supporting diagnostic artifact. They help expose recurring pressure involving taxonomy, classification, evidence, authority, validation, ethics, or scope, but producing findings is not KGI's primary purpose.
+
+## Current Project Status
+
+KGI is a **well-defined architecture with a validated foundational implementation**, not yet a complete knowledge-governance platform.
+
+### Implemented and validated
+
+- Project mission and governing principles
+- Immutable raw-conversation evidence model
+- Stable chat registration and manifests
+- Structured extraction reports
+- Human review records
+- Routing packets with explicit no-ownership semantics
+- Archive records and full artifact lineage
+- Schema-based artifact validation
+- End-to-end one-chat pilot
+- Negative validation testing
+- Processing through a 15-chat checkpoint
+- Governance-finding generation and independent audit
+
+### Architected but not yet implemented
+
+- Project Update Packets
+- Accumulated Project Knowledge Records
+- Continuity Records
+- Relationship Records
+- Overlap Records
+- Ecosystem Records and ecosystem mapping
+- Project rename and duplicate detection
+- Shared-subsystem discovery
+- Automated per-chat ingestion
+- Automated project knowledge updates
+- Production retrieval integration
+- Production user interface
+
+The next major milestone is not simply processing a larger number of chats. It is proving that reviewed, routed evidence can safely update durable project knowledge without creating false authority or cross-project contamination.
+
+## Planned Knowledge Architecture
+
+The post-routing architecture extends KGI from evidence processing into governed knowledge maintenance.
+
+### Project Update Packet
+
+A destination-specific packet containing reviewed evidence relevant to one project. It forms the bridge between routing and project knowledge without treating relevance as ownership.
+
+### Project Knowledge Record
+
+The durable, accumulated representation of what is known about a project, including status, context, provenance, review state, and links to supporting evidence. This is the first post-routing artifact planned for implementation.
+
+### Continuity Record
+
+A governed account of how a project changes across conversations and time, including:
+
+- New and superseded decisions
+- Changed requirements
+- Unresolved questions
+- Naming changes
+- Conflicting states
+- Drift risks
+- Missing continuation context
+
+### Relationship Record
+
+An evidence-backed, reviewable description of a relationship between projects, concepts, capabilities, or subsystems.
+
+### Overlap Record
+
+A review artifact for potential duplication, renaming, shared capabilities, or candidate subsystems. An overlap record raises a governed question; it does not merge projects automatically.
+
+### Ecosystem Record
+
+The proposed top-level representation of known projects, identities, relationships, renames, overlaps, recurring capabilities, shared systems, unresolved classifications, and the evidence supporting each asserted connection.
+
+## Continuity and Handoffs
+
+KGI distinguishes immediate continuation from durable knowledge governance.
+
+A governed handoff supports the next working conversation by recording current state, authority boundaries, open ambiguities, drift risks, repository status, and the next valid action. KGI's ingestion pipeline separately processes the complete source conversation and governs what may become durable project knowledge.
+
+A handoff is therefore useful for continuation, but it is not a substitute for evidence ingestion, review, routing, and provenance preservation.
 
 ## Core Principles
 
-### Evidence Before Assertion
+- **Evidence before assertion** — Claims should remain traceable to supporting evidence.
+- **Preservation before interpretation** — Source material and provenance must be secured before derived analysis is promoted.
+- **Governance before retrieval** — Information should be classified, reviewed, and traced before retrieval systems present it as trusted project knowledge.
+- **Human authority** — Humans remain responsible for legitimacy, review, accountability, and final authority.
+- **Explicit uncertainty** — Unknown, ambiguous, and contested states must remain visible.
+- **Project isolation** — Knowledge should not cross project boundaries without evidence-backed, reviewed routing.
+- **Transparency** — Artifacts, decisions, and transformations should remain inspectable.
+- **Auditability** — Changes, validations, review actions, and lineage should be reconstructable.
+- **Continuity** — Short-term convenience should not destroy long-term context or understanding.
 
-Claims should be traceable to evidence whenever possible.
+## What KGI Is Not
 
-### Governance Before Authority
+KGI is not:
 
-Authority should emerge from legitimate governance processes rather than assumption or convenience.
+- Merely a chat-sorting utility
+- A folder organizer or conventional note-taking system
+- A summary generator
+- An ungoverned retrieval or RAG database
+- An autonomous project manager
+- A system that treats AI interpretation as source evidence
+- A system that treats routing as ownership
+- A mechanism for silently merging or redefining projects
+- Primarily a governance-finding generator
 
-### Continuity Before Convenience
-
-Short-term efficiency should not come at the expense of long-term understanding.
-
-### Human Oversight
-
-Humans remain responsible for review, accountability, legitimacy, and final authority.
-
-### Transparency
-
-Knowledge systems should be understandable, inspectable, and reviewable.
-
-### Auditability
-
-Changes, decisions, validations, and governance actions should be traceable.
-
----
+Its role is to preserve and govern the chain from source evidence to reviewed knowledge while keeping provenance, uncertainty, and human authority visible.
 
 ## Relationship to blAIne
 
@@ -123,40 +267,28 @@ blAIne
 │   └── Human capability, agency, and governance
 │
 ├── Knowledge Governance Infrastructure (KGI)
-│   └── Knowledge preservation, governance, and continuity
+│   └── Evidence, knowledge governance, and continuity
 │
 ├── Personal Engineering Intelligence System (PEIS)
-│   └── Operational planning and execution
+│   └── Operational planning, execution, and improvement
 │
 └── Future infrastructure initiatives
 ```
 
-Within the ecosystem, KGI serves as the knowledge governance and continuity layer responsible for preserving, validating, organizing, and routing knowledge generated through human and AI collaboration.
-
----
-
-## Areas of Development
-
-Current areas of work include:
-
-* Knowledge governance frameworks
-* Continuity systems
-* Structured observation workflows
-* Evidence management
-* Repository governance
-* Artifact generation
-* Decision traceability
-* Human-AI collaboration systems
-* Institutional memory systems
-
----
+Within this ecosystem, KGI is responsible for determining how observations, conversations, decisions, and artifacts reach a sufficiently controlled, traceable, and reviewable state to support trusted reuse. Other systems may use governed knowledge for planning or action; KGI governs the knowledge foundation on which that use depends.
 
 ## Long-Term Vision
 
-The long-term vision of KGI is to support durable knowledge systems capable of preserving organizational memory, improving decision quality, strengthening governance, and enabling responsible AI-augmented work at scale.
+KGI is intended to support durable knowledge systems capable of:
 
-The objective is not simply to store information.
+- Preserving organizational and project memory
+- Maintaining continuity across people, conversations, repositories, systems, and time
+- Improving decision quality through evidence and traceability
+- Recovering forgotten knowledge
+- Detecting drift, renames, duplication, and unresolved conflicts
+- Discovering evidence-backed relationships and shared capabilities
+- Enabling responsible AI-augmented work without surrendering human authority
 
-The objective is to build systems that help observations become knowledge, knowledge become understanding, and understanding remain available long after the original conversation has ended.
+The objective is not simply to store more information.
 
-KGI is an exploration of how knowledge can remain durable, governable, and useful in an increasingly AI-augmented world.
+The objective is to govern how transient information becomes durable knowledge—and to ensure that knowledge remains understandable, auditable, appropriately bounded, and useful long after the original conversation has ended.
