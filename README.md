@@ -16,6 +16,10 @@ KGI began with a practical problem: important project knowledge was distributed 
 
 The original **Chat Sorter** concept became KGI's first concrete implementation. Chat Sorter processes completed conversations as evidence-bearing source material. KGI is the larger infrastructure intended to turn that governed evidence into durable project knowledge, continuity, and ecosystem intelligence.
 
+The canonical repository now contains the recovered and validated Chat Sorter implementation through the `CHAT-000015` checkpoint, together with its source evidence, manifests, lifecycle artifacts, governance findings, governance reviews, schemas, and validation tooling.
+
+---
+
 ## Why KGI Exists
 
 Modern human and AI collaboration generates information faster than most systems can govern it.
@@ -24,7 +28,7 @@ Without a controlled knowledge lifecycle:
 
 - Decisions become detached from their evidence and reasoning.
 - Project definitions drift across conversations.
-- rejected or superseded ideas can reappear as current requirements.
+- Rejected or superseded ideas can reappear as current requirements.
 - AI-generated summaries can gain more authority than their sources justify.
 - Information from one project can contaminate another.
 - Renamed or overlapping projects can be mistaken for unrelated work.
@@ -32,6 +36,8 @@ Without a controlled knowledge lifecycle:
 - Valuable knowledge remains buried in completed conversations and disconnected artifacts.
 
 KGI addresses these failures by governing the process through which raw information may become trusted, reusable knowledge.
+
+---
 
 ## Evidence-to-Knowledge Model
 
@@ -55,7 +61,11 @@ Project knowledge
 Continuity and ecosystem intelligence
 ```
 
-The first five stages have been implemented and validated through Chat Sorter. The accumulated project-knowledge, continuity, relationship, overlap, and ecosystem layers remain the next major stage of development.
+The first five stages have been implemented and validated through Chat Sorter.
+
+The accumulated project-knowledge, continuity, relationship, overlap, and ecosystem layers remain the next major stage of development.
+
+---
 
 ## Governing Authority Model
 
@@ -63,15 +73,21 @@ KGI is defined as much by its authority boundaries as by its technical functions
 
 ### Source evidence remains authoritative as evidence
 
-Original source material is preserved rather than rewritten to match later interpretations. Derived artifacts may describe, classify, or evaluate a source, but they do not replace it.
+Original source material is preserved rather than rewritten to match later interpretations.
+
+Raw conversation evidence is treated as immutable source evidence by governance policy: derived artifacts may describe, classify, or evaluate a source, but they do not replace or silently rewrite it.
 
 ### AI output is interpretation, not truth
 
-AI may extract information, propose classifications, recommend routes, identify possible relationships, and raise review flags. Those outputs remain derived claims until reviewed.
+AI may extract information, propose classifications, recommend routes, identify possible relationships, and raise review flags.
+
+Those outputs remain derived claims until reviewed.
 
 ### Human review governs promotion
 
-Human review determines whether extracted material is accepted, corrected, narrowed, rejected, or left unresolved. The system does not silently convert model output into authoritative project knowledge.
+Human review determines whether extracted material is accepted, corrected, narrowed, rejected, or left unresolved.
+
+The system does not silently convert model output into authoritative project knowledge.
 
 ### Unknown is preferable to unsupported certainty
 
@@ -79,15 +95,23 @@ When project identity, ownership, classification, or meaning cannot be establish
 
 ### Routing does not establish ownership
 
-Routing means that reviewed material may be relevant to a destination. It does not prove that the destination owns the information, and it does not authorize automatic incorporation or reclassification.
+Routing means that reviewed material may be relevant to a destination.
+
+It does not prove that the destination owns the information, and it does not authorize automatic incorporation or reclassification.
 
 ### Similarity does not authorize merging
 
-Potential duplication, renaming, overlap, and shared capabilities are reviewable relationships. KGI may surface them, but it must not autonomously merge projects or restructure the ecosystem.
+Potential duplication, renaming, overlap, and shared capabilities are reviewable relationships.
+
+KGI may surface them, but it must not autonomously merge projects or restructure the ecosystem.
 
 ### Archiving does not make every interpretation authoritative
 
-An archived artifact chain establishes that the processing lifecycle was preserved and validated. It does not promote every statement within that chain to accepted knowledge.
+An archived artifact chain establishes that the processing lifecycle was preserved and validated.
+
+It does not promote every statement within that chain to accepted knowledge.
+
+---
 
 ## Chat Sorter: The First KGI Implementation
 
@@ -110,7 +134,7 @@ Each processed conversation receives a stable identifier, such as `CHAT-000001`,
 | Routing packet | Directs reviewed material toward relevant destinations without claiming ownership | Governed routing record |
 | Archive record | Closes and preserves the validated processing chain | Lifecycle and provenance record |
 
-Schema validation checks the artifacts and their relationships for problems such as:
+Schema and lineage validation check the artifacts and their relationships for problems such as:
 
 - Missing required fields
 - Invalid identifiers
@@ -120,12 +144,116 @@ Schema validation checks the artifacts and their relationships for problems such
 - Unsupported ownership claims
 - Missing source evidence
 - Incomplete lifecycle stages
+- Routing without an approved review
+- Archive records that do not reference the correct lifecycle artifacts
+
+---
+
+## Repository Layout
+
+The canonical repository contains both KGI's governing documentation and the recovered Chat Sorter implementation.
+
+```text
+knowledge-governance-infrastructure/
+├── README.md
+├── requirements.txt
+├── docs/
+│   └── KGI_CHARTER.md
+│
+├── raw_chats/
+│   └── incoming/
+│       └── preserved source conversations
+│
+├── manifests/
+│   └── chat registration and provenance manifests
+│
+├── artifacts/
+│   ├── extraction_reports/
+│   ├── review_records/
+│   ├── routing_packets/
+│   └── archive_records/
+│
+├── governance_findings/
+│   └── evidence-backed governance findings
+│
+├── governance_reviews/
+│   └── checkpoint and governance review records
+│
+├── schemas/
+│   └── JSON schemas governing lifecycle artifacts
+│
+└── scripts/
+    ├── register_chat.py
+    ├── create_archive_record.py
+    └── validate_artifact.py
+```
+
+The repository deliberately preserves distinctions between:
+
+- source evidence;
+- registration/provenance;
+- derived extraction;
+- human review;
+- routing;
+- archival lifecycle state;
+- governance analysis; and
+- executable validation logic.
+
+Those distinctions are part of the KGI authority model, not merely a directory organization convention.
+
+---
+
+## Using the Current Implementation
+
+### Install dependencies
+
+The current Python dependency is declared in `requirements.txt`.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Validate a complete chat lifecycle
+
+For example:
+
+```bash
+python scripts/validate_artifact.py chain CHAT-000001
+```
+
+A successful validation prints:
+
+```text
+PASS
+```
+
+The chain validator checks the preserved raw source and any lifecycle artifacts present for that chat, including schema validity and lineage relationships.
+
+### Validate an individual artifact
+
+The validator also supports individual artifact validation:
+
+```bash
+python scripts/validate_artifact.py artifact <artifact_path>
+```
+
+For example:
+
+```bash
+python scripts/validate_artifact.py artifact manifests/CHAT-000001.manifest.json
+```
+
+The validator recognizes KGI manifest, extraction-report, review-record, routing-packet, and archive-record paths and applies the corresponding schema and identity requirements.
+
+---
 
 ## Validated Foundation
 
 KGI has progressed beyond a purely conceptual framework.
 
-The first end-to-end pilot processed `CHAT-000001`, based on a conversation titled **Steam Deck LUKS2 Setup**. During that pilot:
+The first end-to-end pilot processed `CHAT-000001`, based on a conversation titled **Steam Deck LUKS2 Setup**.
+
+During that pilot:
 
 - The raw conversation was registered and preserved.
 - The manifest, extraction report, and review record were created and validated.
@@ -143,11 +271,31 @@ Processing later reached a 15-conversation checkpoint:
 - Conversations processed: `CHAT-000001` through `CHAT-000015`
 - Governance findings created: `GOVFIND-000001` through `GOVFIND-000009`
 - Checkpoint review: `GOVREVIEW-000002`
-- Checkpoint commit: `993fabc` (`Create 15-chat governance checkpoint review`)
+- Historical checkpoint commit: `993fabc` (`Create 15-chat governance checkpoint review`)
 
-The governance findings were independently audited against their source conversations and intermediate artifacts. The audit found that the findings were generally evidence-bound, while also identifying places where concern labels were broader than the evidence justified.
+The governance findings were independently audited against their source conversations and intermediate artifacts.
+
+The audit found that the findings were generally evidence-bound, while also identifying places where concern labels were broader than the evidence justified.
 
 Governance findings are a supporting diagnostic artifact. They help expose recurring pressure involving taxonomy, classification, evidence, authority, validation, ethics, or scope, but producing findings is not KGI's primary purpose.
+
+### Canonical implementation validation
+
+During recovery and canonicalization of the historical Chat Sorter implementation, the reconstructed KGI repository was validated again as a combined canonical project state.
+
+The resulting repository passed the following checks:
+
+- All 15 schema-aware lifecycle chains validated successfully.
+- Complete lineage and required-file relationships passed.
+- All 91 JSON files parsed successfully.
+- All three Python scripts compiled successfully.
+- Generated Python bytecode/cache material was excluded from the canonical implementation.
+- The lifecycle validator was aligned with the field names defined by the active schemas.
+- No separate automated repository test suite is currently present.
+
+The canonical `main` branch therefore contains both the current KGI architecture/status documentation and the validated historical Chat Sorter implementation.
+
+---
 
 ## Current Project Status
 
@@ -156,17 +304,21 @@ KGI is a **well-defined architecture with a validated foundational implementatio
 ### Implemented and validated
 
 - Project mission and governing principles
-- Immutable raw-conversation evidence model
+- Source-evidence preservation model
 - Stable chat registration and manifests
 - Structured extraction reports
 - Human review records
 - Routing packets with explicit no-ownership semantics
 - Archive records and full artifact lineage
 - Schema-based artifact validation
+- Cross-artifact lineage validation
 - End-to-end one-chat pilot
 - Negative validation testing
 - Processing through a 15-chat checkpoint
-- Governance-finding generation and independent audit
+- Governance-finding generation
+- Independent governance-finding audit
+- Governance checkpoint reviews
+- Canonical recovery of the Chat Sorter implementation into the KGI repository
 
 ### Architected but not yet implemented
 
@@ -183,7 +335,11 @@ KGI is a **well-defined architecture with a validated foundational implementatio
 - Production retrieval integration
 - Production user interface
 
-The next major milestone is not simply processing a larger number of chats. It is proving that reviewed, routed evidence can safely update durable project knowledge without creating false authority or cross-project contamination.
+The next major milestone is not simply processing a larger number of chats.
+
+It is proving that reviewed, routed evidence can safely update durable project knowledge without creating false authority or cross-project contamination.
+
+---
 
 ## Planned Knowledge Architecture
 
@@ -191,11 +347,15 @@ The post-routing architecture extends KGI from evidence processing into governed
 
 ### Project Update Packet
 
-A destination-specific packet containing reviewed evidence relevant to one project. It forms the bridge between routing and project knowledge without treating relevance as ownership.
+A destination-specific packet containing reviewed evidence relevant to one project.
+
+It forms the bridge between routing and project knowledge without treating relevance as ownership.
 
 ### Project Knowledge Record
 
-The durable, accumulated representation of what is known about a project, including status, context, provenance, review state, and links to supporting evidence. This is the first post-routing artifact planned for implementation.
+The durable, accumulated representation of what is known about a project, including status, context, provenance, review state, and links to supporting evidence.
+
+This is the first post-routing artifact planned for implementation.
 
 ### Continuity Record
 
@@ -215,19 +375,27 @@ An evidence-backed, reviewable description of a relationship between projects, c
 
 ### Overlap Record
 
-A review artifact for potential duplication, renaming, shared capabilities, or candidate subsystems. An overlap record raises a governed question; it does not merge projects automatically.
+A review artifact for potential duplication, renaming, shared capabilities, or candidate subsystems.
+
+An overlap record raises a governed question; it does not merge projects automatically.
 
 ### Ecosystem Record
 
 The proposed top-level representation of known projects, identities, relationships, renames, overlaps, recurring capabilities, shared systems, unresolved classifications, and the evidence supporting each asserted connection.
 
+---
+
 ## Continuity and Handoffs
 
 KGI distinguishes immediate continuation from durable knowledge governance.
 
-A governed handoff supports the next working conversation by recording current state, authority boundaries, open ambiguities, drift risks, repository status, and the next valid action. KGI's ingestion pipeline separately processes the complete source conversation and governs what may become durable project knowledge.
+A governed handoff supports the next working conversation by recording current state, authority boundaries, open ambiguities, drift risks, repository status, and the next valid action.
+
+KGI's ingestion pipeline separately processes the complete source conversation and governs what may become durable project knowledge.
 
 A handoff is therefore useful for continuation, but it is not a substitute for evidence ingestion, review, routing, and provenance preservation.
+
+---
 
 ## Core Principles
 
@@ -240,6 +408,8 @@ A handoff is therefore useful for continuation, but it is not a substitute for e
 - **Transparency** — Artifacts, decisions, and transformations should remain inspectable.
 - **Auditability** — Changes, validations, review actions, and lineage should be reconstructable.
 - **Continuity** — Short-term convenience should not destroy long-term context or understanding.
+
+---
 
 ## What KGI Is Not
 
@@ -256,6 +426,8 @@ KGI is not:
 - Primarily a governance-finding generator
 
 Its role is to preserve and govern the chain from source evidence to reviewed knowledge while keeping provenance, uncertainty, and human authority visible.
+
+---
 
 ## Relationship to blAIne
 
@@ -275,7 +447,11 @@ blAIne
 └── Future infrastructure initiatives
 ```
 
-Within this ecosystem, KGI is responsible for determining how observations, conversations, decisions, and artifacts reach a sufficiently controlled, traceable, and reviewable state to support trusted reuse. Other systems may use governed knowledge for planning or action; KGI governs the knowledge foundation on which that use depends.
+Within this ecosystem, KGI is responsible for determining how observations, conversations, decisions, and artifacts reach a sufficiently controlled, traceable, and reviewable state to support trusted reuse.
+
+Other systems may use governed knowledge for planning or action; KGI governs the knowledge foundation on which that use depends.
+
+---
 
 ## Long-Term Vision
 
