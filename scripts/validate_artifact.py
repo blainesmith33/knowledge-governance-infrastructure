@@ -157,17 +157,15 @@ def validate_chain(chat_id, require_all=False):
         raise ValueError("manifest raw_chat_path mismatch")
 
     if "extraction_report" in present:
-        if present["extraction_report"].get("manifest_artifact_id") != manifest_id:
-            raise ValueError("extraction manifest_artifact_id mismatch")
+        if present["extraction_report"].get("manifest_id") != manifest_id:
+            raise ValueError("extraction manifest_id mismatch")
 
     if "review_record" in present:
         review = present["review_record"]
         if "extraction_report" not in present:
             raise ValueError("review exists without extraction report")
-        if review.get("manifest_artifact_id") != manifest_id:
-            raise ValueError("review manifest_artifact_id mismatch")
-        if review.get("extraction_artifact_id") != extraction_id:
-            raise ValueError("review extraction_artifact_id mismatch")
+        if review.get("extraction_report_id") != extraction_id:
+            raise ValueError("review extraction_report_id mismatch")
 
     if "routing_packet" in present:
         routing = present["routing_packet"]
@@ -176,25 +174,23 @@ def validate_chain(chat_id, require_all=False):
             raise ValueError("routing exists without review record")
         if review.get("review_status") != "APPROVED":
             raise ValueError("routing exists without approved review")
-        if routing.get("manifest_artifact_id") != manifest_id:
-            raise ValueError("routing manifest_artifact_id mismatch")
-        if routing.get("extraction_artifact_id") != extraction_id:
-            raise ValueError("routing extraction_artifact_id mismatch")
-        if routing.get("review_artifact_id") != review_id:
-            raise ValueError("routing review_artifact_id mismatch")
+        if routing.get("extraction_report_id") != extraction_id:
+            raise ValueError("routing extraction_report_id mismatch")
+        if routing.get("review_record_id") != review_id:
+            raise ValueError("routing review_record_id mismatch")
 
     if "archive_record" in present:
         archive = present["archive_record"]
         if "routing_packet" not in present:
             raise ValueError("archive exists without routing packet")
-        if archive.get("manifest_artifact_id") != manifest_id:
-            raise ValueError("archive manifest_artifact_id mismatch")
-        if archive.get("extraction_artifact_id") != extraction_id:
-            raise ValueError("archive extraction_artifact_id mismatch")
-        if archive.get("review_artifact_id") != review_id:
-            raise ValueError("archive review_artifact_id mismatch")
-        if archive.get("routing_artifact_id") != routing_id:
-            raise ValueError("archive routing_artifact_id mismatch")
+        if archive.get("manifest_id") != manifest_id:
+            raise ValueError("archive manifest_id mismatch")
+        if archive.get("extraction_report_id") != extraction_id:
+            raise ValueError("archive extraction_report_id mismatch")
+        if archive.get("review_record_id") != review_id:
+            raise ValueError("archive review_record_id mismatch")
+        if archive.get("routing_packet_id") != routing_id:
+            raise ValueError("archive routing_packet_id mismatch")
 
     return present
 
