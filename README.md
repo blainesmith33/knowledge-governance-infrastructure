@@ -16,7 +16,7 @@ KGI began with a practical problem: important project knowledge was distributed 
 
 The original **Chat Sorter** concept became KGI's first concrete implementation. Chat Sorter processes completed conversations as evidence-bearing source material. KGI is the larger infrastructure intended to turn that governed evidence into durable project knowledge, continuity, and ecosystem intelligence.
 
-The canonical repository now contains the recovered and validated Chat Sorter implementation through the `CHAT-000015` checkpoint, together with its source evidence, manifests, lifecycle artifacts, governance findings, governance reviews, schemas, and validation tooling.
+The canonical repository contains the recovered Chat Sorter implementation and its artifacts through the `CHAT-000015` checkpoint, together with source evidence, manifests, lifecycle artifacts, governance findings, governance reviews, schemas, and validation tooling. Historical validation claims are qualified below.
 
 ---
 
@@ -61,7 +61,7 @@ Project knowledge
 Continuity and ecosystem intelligence
 ```
 
-The first five stages have been implemented and validated through Chat Sorter.
+The first five stages have been implemented in the Chat Sorter pilot; see the historical validation evidence and limitations below.
 
 The accumulated project-knowledge, continuity, relationship, overlap, and ecosystem layers remain the next major stage of development.
 
@@ -107,7 +107,7 @@ KGI may surface them, but it must not autonomously merge projects or restructure
 
 ### Archiving does not make every interpretation authoritative
 
-An archived artifact chain establishes that the processing lifecycle was preserved and validated.
+An archived artifact chain records the processing lifecycle and preserves its provenance. Schema and lineage checks are implemented in the validator; historical run claims are qualified below.
 
 It does not promote every statement within that chain to accepted knowledge.
 
@@ -247,7 +247,7 @@ The validator recognizes KGI manifest, extraction-report, review-record, routing
 
 ---
 
-## Validated Foundation
+## Foundational Implementation and Historical Validation Claims
 
 KGI has progressed beyond a purely conceptual framework.
 
@@ -256,22 +256,22 @@ The first end-to-end pilot processed `CHAT-000001`, based on a conversation titl
 During that pilot:
 
 - The raw conversation was registered and preserved.
-- The manifest, extraction report, and review record were created and validated.
+- The manifest, extraction report, and review record were created; historical project records report that these artifacts were validated.
 - Processing halted when the active routing schema could not represent the required routing model.
 - The routing schema was reconciled rather than bypassed.
 - A routing packet was created with explicit no-ownership semantics.
 - The archive schema was reconciled and an archive record was created.
-- End-to-end validation passed across the complete artifact chain.
+- Historical project records report that end-to-end validation passed across the complete artifact chain; this review did not reproduce that run.
 - A negative test correctly failed when the required raw source was absent.
 
-The validated pilot was tagged `mvs-pilot-validated`.
+The pilot was tagged `mvs-pilot-validated`; that tag and the historical validation claim are project records, not a run reproduced during this review.
 
 Processing later reached a 15-conversation checkpoint:
 
 - Conversations processed: `CHAT-000001` through `CHAT-000015`
 - Governance findings created: `GOVFIND-000001` through `GOVFIND-000009`
 - Checkpoint review: `GOVREVIEW-000002`
-- Historical checkpoint commit: `993fabc` (`Create 15-chat governance checkpoint review`)
+- Historical checkpoint commit: `97b8bccc67adbb283c6c35c82e7a955c2117441f` (`Create 15-chat governance checkpoint review`)
 
 The governance findings were independently audited against their source conversations and intermediate artifacts.
 
@@ -281,27 +281,19 @@ Governance findings are a supporting diagnostic artifact. They help expose recur
 
 ### Canonical implementation validation
 
-During recovery and canonicalization of the historical Chat Sorter implementation, the reconstructed KGI repository was validated again as a combined canonical project state.
+During recovery and canonicalization of the historical Chat Sorter implementation, the project recorded a validator-alignment change in commit `5f8e3c7c80f563c6221cb214ab9852b8f622fb8a`. The repository contains 15 lifecycle artifact chains and a validator that checks schemas, required files, and lineage.
 
-The resulting repository passed the following checks:
+The previous README stated that all 15 chains, all 91 JSON files, and all three Python scripts had passed validation/compilation. I did not find a retained run log or other standalone result record for those aggregate checks during this review, and I did not rerun them. Treat those aggregate results as historical project-reported claims rather than independently verified results. The repository also has no separate automated repository test suite.
 
-- All 15 schema-aware lifecycle chains validated successfully.
-- Complete lineage and required-file relationships passed.
-- All 91 JSON files parsed successfully.
-- All three Python scripts compiled successfully.
-- Generated Python bytecode/cache material was excluded from the canonical implementation.
-- The lifecycle validator was aligned with the field names defined by the active schemas.
-- No separate automated repository test suite is currently present.
-
-The canonical `main` branch therefore contains both the current KGI architecture/status documentation and the validated historical Chat Sorter implementation.
+The one-chat pilot has a dedicated historical commit (`524ce44d3c7fb2f4c075b3200509b2a2d87c40c7`) whose message records the validated workflow; the current repository includes the pilot artifacts and validator, but this review did not reproduce that run.
 
 ---
 
 ## Current Project Status
 
-KGI is a **well-defined architecture with a validated foundational implementation**, not yet a complete knowledge-governance platform.
+KGI is a **well-defined architecture with a foundational lifecycle implementation and a historically reported pilot validation**, not yet a complete knowledge-governance platform. The aggregate validation claims above were not independently reproduced in this review.
 
-### Implemented and validated
+### Implemented; validation evidence is historical or limited
 
 - Project mission and governing principles
 - Source-evidence preservation model
@@ -312,13 +304,13 @@ KGI is a **well-defined architecture with a validated foundational implementatio
 - Archive records and full artifact lineage
 - Schema-based artifact validation
 - Cross-artifact lineage validation
-- End-to-end one-chat pilot
-- Negative validation testing
-- Processing through a 15-chat checkpoint
+- One-chat pilot artifact chain, with historical validation recorded in commit `524ce44d3c7fb2f4c075b3200509b2a2d87c40c7`; not rerun in this review
+- Processing artifacts through a 15-chat checkpoint; checkpoint review remains `OPEN`
+- A validator for artifact schemas and lifecycle lineage; aggregate 15-chain validation is not independently verified here
 - Governance-finding generation
 - Independent governance-finding audit
 - Governance checkpoint reviews
-- Canonical recovery of the Chat Sorter implementation into the KGI repository
+- Canonical recovery of the Chat Sorter implementation into the KGI repository (commit `5f8e3c7c80f563c6221cb214ab9852b8f622fb8a` aligns validator lineage checks with active schemas)
 
 ### Architected but not yet implemented
 
@@ -468,3 +460,13 @@ KGI is intended to support durable knowledge systems capable of:
 The objective is not simply to store more information.
 
 The objective is to govern how transient information becomes durable knowledge—and to ensure that knowledge remains understandable, auditable, appropriately bounded, and useful long after the original conversation has ended.
+
+---
+
+## Development history and contribution context
+
+KGI began with Blaine’s practical problem of handling a large, mixed body of conversations without losing project-specific decisions or allowing context to bleed between projects. The source conversations show him expanding the scope beyond chat organization toward a governed knowledge lifecycle and ecosystem view, then setting constraints around source preservation, evidence, human review, routing, uncertainty, and ownership. [Conversation: `raw_chats/source_exports/Chat Triage and Extraction_6a27b0a9-2ddc-83e8-989c-d887f9c72dcc.raw.json`, active-branch messages 15 and 30; `raw_chats/source_exports/KGI Governance Audit 2_6a28f815-946c-83e8-a7b4-5ff76ad539a3.raw.json`, active-branch messages 71, 75, and 83. Blaine also stated that THA came after many of the projects, so the later THA lens should not be retroactively described as their original design basis: `Chat Triage and Extraction`, active-branch message 113.]
+
+ChatGPT assisted with turning these requirements into schemas, Python scripts, artifact records, validation workflows, and documentation. The source records also show Blaine reviewing the outputs, correcting project boundaries, challenging overclassification, and asking that findings be checked against the original raw evidence. This is evidence of project direction and critical review; it is not a claim that Blaine independently wrote every implementation detail.
+
+The 15-chat checkpoint artifacts and historical pilot-validation claim described above are repository records, not a test run performed for this README update. No separate automated repository test suite is present. The project has a foundational lifecycle implementation with a historically reported pilot validation; major knowledge-accumulation and retrieval work remains planned.
